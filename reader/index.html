@@ -79,15 +79,35 @@ figure .sr-only{position:absolute;overflow:hidden;clip-path:inset(50%);width:1px
   #memory-spin-triangle .spin-links text{font-size:11px}
 }
 @media print{figure{break-inside:avoid}}
+
+.search:not([hidden]){display:flex;flex-wrap:wrap;align-items:center;gap:.65rem;margin:1.5rem 0;
+  font:14px/1.4 system-ui,sans-serif}
+.search label{width:100%;font-weight:650}
+.search input,.search button{font:inherit;color:var(--text);border:1px solid var(--soft);
+  border-radius:.35rem;padding:.7rem;background:var(--paper)}
+.search input{flex:1 1 16rem;min-width:0}
+.search button{cursor:pointer;background:var(--tint)}
+.search output{color:var(--soft)}
+article:has(#library) td{overflow-wrap:anywhere;min-width:6rem}
+article:has(#library) td:first-child{width:50%}
+@media(max-width:590px){
+  article:has(#library) table,article:has(#library) tbody,article:has(#library) tr:not([hidden]),
+  article:has(#library) td{display:block}
+  article:has(#library) thead{display:none}
+  article:has(#library) td,article:has(#library) td:first-child{width:100%;padding:.25rem 0;border:0}
+  article:has(#library) td:first-child{margin-top:.8rem}
+  article:has(#library) td:nth-child(3){border-bottom:1px solid var(--line);padding-bottom:.8rem}
+}
+@media print{.search:not([hidden]){display:none}}
 </style>
 </head>
 <body>
 <div class="cover">
 <nav id="contents" aria-label="Contents">
 <div class="book">Memory &amp; Meaning</div>
-<div class="navpart"><a class="mainlink" href="#start">Start here</a></div><div class="navpart"><a class="mainlink" href="#research">Research programme</a><a href="#research-the-question">The question</a><a href="#research-what-counts-as-evidence">What counts as evidence</a><a href="#research-mathematical-model-and-testable-alternatives">Mathematical model and testable alternatives</a><a href="#research-evidence-ledger">Evidence ledger</a><a href="#research-study-0-build-a-benchmark-that-can-expose-failure">Study 0 · Build a benchmark that can expose failure</a><a href="#research-study-1-from-geometry-to-translation">Study 1 · From geometry to translation</a><a href="#research-study-2-retrieval-trajectories-and-causal-tests">Study 2 · Retrieval, trajectories and causal tests</a><a href="#research-study-3-translation-across-people-and-measurement-systems">Study 3 · Translation across people and measurement systems</a><a href="#research-study-4-does-coupled-state-change-what-can-be-translated">Study 4 · Does coupled state change what can be translated?</a><a href="#research-study-5-local-maps-topology-and-missing-distinctions">Study 5 · Local maps, topology and missing distinctions</a><a href="#research-inference-and-decisions">Inference and decisions</a><a href="#research-milestones-people-and-costs">Milestones, people and costs</a><a href="#research-reproducibility-contract">Reproducibility contract</a></div><div class="navpart"><a class="mainlink" href="#figures">Four experiments</a><a href="#figures-which-way-is-bank">Which way is “bank”?</a><a href="#figures-which-points-determine-the-convex-hull">Which points determine the convex hull?</a><a href="#figures-when-do-three-memories-leave-a-hole">When do three memories leave a hole?</a><a href="#figures-can-every-pair-agree">Can every pair agree?</a></div><div class="navpart"><a class="mainlink" href="#core">Weekly syllabus</a><a href="#core-bridge-arithmetic-to-coordinates">Bridge · Arithmetic to coordinates</a><a href="#core-term-1-signs-programmes-and-experiments">Signs, programmes and experiments</a><a href="#core-term-2-linear-algebra-and-representational-geometry">Linear algebra and representational geometry</a><a href="#core-term-3-change-learning-and-dynamical-systems">Change, learning and dynamical systems</a><a href="#core-term-4-probability-inference-and-predictive-models">Probability, inference and predictive models</a><a href="#core-term-5-neural-computation-memory-and-glia">Neural computation, memory and glia</a><a href="#core-term-6-language-models-and-cross-system-alignment">Language models and cross-system alignment</a><a href="#core-term-7-geometry-topology-and-dynamics">Geometry, topology and dynamics</a><a href="#core-choosing-a-specialist-route">Choosing a specialist route</a></div><div class="navpart"><a class="mainlink" href="#studios">Studios &amp; capstone</a><a href="#studios-a-meaning-in-context-and-human-recordings">A · Meaning in context and human recordings</a><a href="#studios-b-associative-computation-and-model-interventions">B · Associative computation and model interventions</a><a href="#studios-c-local-geometry-topology-and-transport">C · Local geometry, topology and transport</a><a href="#studios-d-neurons-synapses-and-astrocytic-state">D · Neurons, synapses and astrocytic state</a><a href="#studios-capstone-weeks-97-108">Capstone · Weeks 97–108</a></div><div class="navpart"><a class="mainlink" href="#labs">Practical guide</a><a href="#labs-run-your-first-lab">Run your first lab</a><a href="#labs-common-vocabulary">Common vocabulary</a><a href="#labs-lab-sequence">Lab sequence</a><a href="#labs-worked-examination-clinic">Worked examination clinic</a><a href="#labs-replication-briefs">Replication briefs</a><a href="#labs-copyable-research-forms">Copyable research forms</a></div><div class="navpart"><a class="mainlink" href="#answers">Answer book</a></div>
+<div class="navpart"><a class="mainlink" href="#start">Start here</a></div><div class="navpart"><a class="mainlink" href="#research">Research programme</a><a href="#research-the-question">The question</a><a href="#research-what-counts-as-evidence">What counts as evidence</a><a href="#research-mathematical-model-and-testable-alternatives">Mathematical model and testable alternatives</a><a href="#research-evidence-ledger">Evidence ledger</a><a href="#research-study-0-build-a-benchmark-that-can-expose-failure">Study 0 · Build a benchmark that can expose failure</a><a href="#research-study-1-from-geometry-to-translation">Study 1 · From geometry to translation</a><a href="#research-study-2-retrieval-trajectories-and-causal-tests">Study 2 · Retrieval, trajectories and causal tests</a><a href="#research-study-3-translation-across-people-and-measurement-systems">Study 3 · Translation across people and measurement systems</a><a href="#research-study-4-does-coupled-state-change-what-can-be-translated">Study 4 · Does coupled state change what can be translated?</a><a href="#research-study-5-local-maps-topology-and-missing-distinctions">Study 5 · Local maps, topology and missing distinctions</a><a href="#research-inference-and-decisions">Inference and decisions</a><a href="#research-milestones-people-and-costs">Milestones, people and costs</a><a href="#research-reproducibility-contract">Reproducibility contract</a></div><div class="navpart"><a class="mainlink" href="#figures">Four experiments</a><a href="#figures-which-way-is-bank">Which way is “bank”?</a><a href="#figures-which-points-determine-the-convex-hull">Which points determine the convex hull?</a><a href="#figures-when-do-three-memories-leave-a-hole">When do three memories leave a hole?</a><a href="#figures-can-every-pair-agree">Can every pair agree?</a></div><div class="navpart"><a class="mainlink" href="#core">Weekly syllabus</a><a href="#core-bridge-arithmetic-to-coordinates">Bridge · Arithmetic to coordinates</a><a href="#core-term-1-signs-programmes-and-experiments">Signs, programmes and experiments</a><a href="#core-term-2-linear-algebra-and-representational-geometry">Linear algebra and representational geometry</a><a href="#core-term-3-change-learning-and-dynamical-systems">Change, learning and dynamical systems</a><a href="#core-term-4-probability-inference-and-predictive-models">Probability, inference and predictive models</a><a href="#core-term-5-neural-computation-memory-and-glia">Neural computation, memory and glia</a><a href="#core-term-6-language-models-and-cross-system-alignment">Language models and cross-system alignment</a><a href="#core-term-7-geometry-topology-and-dynamics">Geometry, topology and dynamics</a><a href="#core-choosing-a-specialist-route">Choosing a specialist route</a></div><div class="navpart"><a class="mainlink" href="#studios">Studios &amp; capstone</a><a href="#studios-a-meaning-in-context-and-human-recordings">A · Meaning in context and human recordings</a><a href="#studios-b-associative-computation-and-model-interventions">B · Associative computation and model interventions</a><a href="#studios-c-local-geometry-topology-and-transport">C · Local geometry, topology and transport</a><a href="#studios-d-neurons-synapses-and-astrocytic-state">D · Neurons, synapses and astrocytic state</a><a href="#studios-capstone-weeks-97-108">Capstone · Weeks 97–108</a></div><div class="navpart"><a class="mainlink" href="#labs">Practical guide</a><a href="#labs-run-your-first-lab">Run your first lab</a><a href="#labs-common-vocabulary">Common vocabulary</a><a href="#labs-lab-sequence">Lab sequence</a><a href="#labs-worked-examination-clinic">Worked examination clinic</a><a href="#labs-replication-briefs">Replication briefs</a><a href="#labs-copyable-research-forms">Copyable research forms</a></div><div class="navpart"><a class="mainlink" href="#library">Resource library</a><a href="#library-papers-and-thesis">Papers and thesis</a><a href="#library-courses">Courses</a><a href="#library-lectures-and-class-sessions">Lectures and class sessions</a><a href="#library-tutorials">Tutorials</a><a href="#library-books-and-readings">Books and readings</a><a href="#library-exercises">Exercises</a><a href="#library-data-models-and-code">Data, models and code</a><a href="#library-guides-and-documentation">Guides and documentation</a></div><div class="navpart"><a class="mainlink" href="#answers">Answer book</a></div>
 </nav>
-<main><article><h1 id="start">Memory and Meaning</h1><div class="feature"><a href="#research">Research questions</a><a href="#figures">Four experiments</a><a href="#core">Start the course</a><a href="#labs">Run a lab</a></div>
+<main><article><h1 id="start">Memory and Meaning</h1><div class="feature"><a href="#research">Research questions</a><a href="#figures">Four experiments</a><a href="#core">Start the course</a><a href="#labs">Run a lab</a><a href="#library">Resource library</a></div>
 <h2 id="start-from-a-first-equation-to-an-original-research-contribution">From a first equation to an original research contribution</h2>
 <p><strong>Can a translation carry what a concept does from one nervous system or model to another?</strong> A rotation can preserve every dot product while placing each memory at unfamiliar coordinates. A speaker can choose the right word while drawing a different distinction from a listener. This course teaches how to tell those cases apart.</p>
 <p>This is a proposed research and teaching programme for independent study or a cohort. The schedule assumes no university mathematics, programming, neuroscience or formal linguistics. It is paced for a part-time learner. The courses linked throughout supply selected public lessons. The exercises, synthetic examples, pacing, thresholds and assessment system here are original course design choices.</p>
@@ -2214,7 +2234,1214 @@ if __name__ == "__main__":
 </tr>
 </tbody>
 </table></div>
-<p><strong>Defence prompts.</strong> Which transformation would leave your score unchanged while destroying the ability to use the representation? Where could future information enter? Which groups were actually independent? What does your best control explain? What would change your conclusion? What could another student reproduce tomorrow?</p><p class="return"><a href="#contents">Contents ↑</a></p></article><article><h1 id="answers">Answer book and reference runs</h1>
+<p><strong>Defence prompts.</strong> Which transformation would leave your score unchanged while destroying the ability to use the representation? Where could future information enter? Which groups were actually independent? What does your best control explain? What would change your conclusion? What could another student reproduce tomorrow?</p><p class="return"><a href="#contents">Contents ↑</a></p></article><article><h1 id="library">Resource library</h1><div class="search" hidden=""><label for="find-work">Search the library</label><input id="find-work" placeholder="Title, author or week code" type="search"/><button type="button">Clear</button><output aria-live="polite" for="find-work"></output></div>
+<p>Browse <strong>212 resources</strong>, including <strong>35 papers</strong>, <strong>1 thesis</strong> and <strong>62 lectures and class sessions</strong>. Follow a title to its source or a week code back to the lesson. Further reading includes material beyond the assigned lessons.</p>
+<p>Dates refer to the listed edition, preprint or conference. Hosted material may require access through the publisher. Alternate links lead to the same work.</p>
+<h2 id="library-papers-and-thesis">Papers and thesis</h2>
+<h3>Associative memory and attention</h3>
+<div class="tablebox" tabindex="0"><table>
+<thead>
+<tr>
+<th>Source</th>
+<th>Credit or type</th>
+<th>Used in</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC346238/">Neural networks and physical systems with emergent collective computational abilities</a><span data-search="J J Hopfield doi:10.1073/pnas.79.8.2554 Associative memory and attention" hidden=""></span></td>
+<td>J J Hopfield (1982)</td>
+<td><a href="#research-evidence-ledger">Evidence ledger</a>, <a href="#week-W54">W54</a></td>
+</tr>
+<tr>
+<td><a href="https://journals.aps.org/prl/abstract/10.1103/PhysRevLett.55.1530">Storing Infinite Numbers of Patterns in a Spin-Glass Model of Neural Networks</a><span data-search="Daniel J. Amit Hanoch Gutfreund H. Sompolinsky doi:10.1103/PhysRevLett.55.1530 Associative memory and attention" hidden=""></span></td>
+<td>Daniel J. Amit et al. (1985)</td>
+<td><a href="#research-evidence-ledger">Evidence ledger</a>, <a href="#week-W55">W55</a></td>
+</tr>
+<tr>
+<td><a href="https://arxiv.org/abs/0805.1308">Algebraic Topology of Spin Glasses</a><span data-search="Tohru Koma arXiv:0805.1308 Associative memory and attention" hidden=""></span></td>
+<td>Tohru Koma (2008)</td>
+<td>Further reading</td>
+</tr>
+<tr>
+<td><a href="https://arxiv.org/abs/1606.01164">Dense Associative Memory for Pattern Recognition</a><span data-search="Dmitry Krotov John J Hopfield arXiv:1606.01164 Associative memory and attention" hidden=""></span> · <a href="https://arxiv.org/pdf/1606.01164">PDF</a></td>
+<td>Dmitry Krotov &amp; John J Hopfield (2016)</td>
+<td><a href="#research-evidence-ledger">Evidence ledger</a>, <a href="#week-W56">W56</a>, <a href="#week-B04">B04</a></td>
+</tr>
+<tr>
+<td><a href="https://arxiv.org/abs/1706.03762">Attention Is All You Need</a><span data-search="Ashish Vaswani Noam Shazeer Niki Parmar Jakob Uszkoreit Llion Jones Aidan N. Gomez Lukasz Kaiser Illia Polosukhin arXiv:1706.03762 Associative memory and attention" hidden=""></span></td>
+<td>Ashish Vaswani et al. (2017)</td>
+<td><a href="#research-mathematical-model-and-testable-alternatives">Mathematical model and testable alternatives</a>, <a href="#week-W63">W63</a></td>
+</tr>
+<tr>
+<td><a href="https://arxiv.org/abs/2008.02217">Hopfield Networks is All You Need</a><span data-search="Hubert Ramsauer Bernhard Schäfl Johannes Lehner Philipp Seidl Michael Widrich Thomas Adler Lukas Gruber Markus Holzleitner Milena Pavlović Geir Kjetil Sandve Victor Greiff David Kreil Michael Kopp Günter Klambauer Johannes Brandstetter Sepp Hochreiter arXiv:2008.02217 Associative memory and attention" hidden=""></span></td>
+<td>Hubert Ramsauer et al. (2020)</td>
+<td><a href="#research-mathematical-model-and-testable-alternatives">Mathematical model and testable alternatives</a>, <a href="#week-W57">W57</a>, <a href="#week-B01">B01</a>, <a href="#week-B04">B04</a>, <a href="#labs-replication-briefs">Replication briefs</a></td>
+</tr>
+<tr>
+<td><a href="https://arxiv.org/abs/2107.06446">Hierarchical Associative Memory</a><span data-search="Dmitry Krotov arXiv:2107.06446 Associative memory and attention" hidden=""></span></td>
+<td>Dmitry Krotov (2021)</td>
+<td>Further reading</td>
+</tr>
+<tr>
+<td><a href="https://arxiv.org/abs/2008.06996">Large Associative Memory Problem in Neurobiology and Machine Learning</a><span data-search="Dmitry Krotov John Hopfield arXiv:2008.06996 Associative memory and attention" hidden=""></span> · <a href="https://arxiv.org/html/2008.06996v3">HTML</a> · <a href="https://arxiv.org/pdf/2008.06996">PDF</a></td>
+<td>Dmitry Krotov &amp; John Hopfield (2021)</td>
+<td><a href="#research-mathematical-model-and-testable-alternatives">Mathematical model and testable alternatives</a>, <a href="#week-W56">W56</a>, <a href="#week-W57">W57</a>, <a href="#week-B01">B01</a>, <a href="#week-B02">B02</a>, <a href="#week-B12">B12</a>, <a href="#week-D03">D03</a>, <a href="#lab-07">Lab 07</a>, <a href="#labs-replication-briefs">Replication briefs</a></td>
+</tr>
+</tbody>
+</table></div>
+<h3>Brain and model alignment</h3>
+<div class="tablebox" tabindex="0"><table>
+<thead>
+<tr>
+<th>Source</th>
+<th>Credit or type</th>
+<th>Used in</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><a href="https://www.frontiersin.org/journals/systems-neuroscience/articles/10.3389/neuro.06.004.2008/full">Representational similarity analysis - connecting the branches of systems neuroscience</a><span data-search="Nikolaus Kriegeskorte Marieke Mur Peter A Bandettini doi:10.3389/neuro.06.004.2008 Brain and model alignment" hidden=""></span></td>
+<td>Nikolaus Kriegeskorte et al. (2008)</td>
+<td><a href="#research-study-1-from-geometry-to-translation">Study 1</a>, <a href="#week-W22">W22</a>, <a href="#week-W66">W66</a>, <a href="#week-A04">A04</a></td>
+</tr>
+<tr>
+<td><a href="https://proceedings.mlr.press/v97/kornblith19a.html">Similarity of Neural Network Representations Revisited</a><span data-search="Simon Kornblith Mohammad Norouzi Honglak Lee Geoffrey Hinton Brain and model alignment" hidden=""></span></td>
+<td>Simon Kornblith et al. (2019)</td>
+<td><a href="#research-study-1-from-geometry-to-translation">Study 1</a>, <a href="#week-W66">W66</a>, <a href="#week-B10">B10</a></td>
+</tr>
+<tr>
+<td><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC7266639/">Hyperalignment: Modeling shared information encoded in idiosyncratic cortical topographies</a><span data-search="James V Haxby J Swaroop Guntupalli Samuel A Nastase Ma Feilong doi:10.7554/eLife.56601 Brain and model alignment" hidden=""></span></td>
+<td>James V Haxby et al. (2020)</td>
+<td><a href="#research-study-1-from-geometry-to-translation">Study 1</a>, <a href="#week-W67">W67</a>, <a href="#week-A09">A09</a>, <a href="#week-C10">C10</a></td>
+</tr>
+<tr>
+<td><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC10760997/">Generalized Shape Metrics on Neural Representations</a><span data-search="Alex H Williams Erin Kunz Simon Kornblith Scott W Linderman Brain and model alignment" hidden=""></span></td>
+<td>Alex H Williams et al. (2021)</td>
+<td><a href="#research-study-1-from-geometry-to-translation">Study 1</a>, <a href="#week-W19">W19</a>, <a href="#week-W23">W23</a>, <a href="#week-W73">W73</a>, <a href="#week-B05">B05</a>, <a href="#week-C01">C01</a>, <a href="#week-C102">C102</a></td>
+</tr>
+<tr>
+<td><a href="https://arxiv.org/abs/2106.07682">Revisiting Model Stitching to Compare Neural Representations</a><span data-search="Yamini Bansal Preetum Nakkiran Boaz Barak arXiv:2106.07682 Brain and model alignment" hidden=""></span></td>
+<td>Yamini Bansal et al. (2021)</td>
+<td>Further reading</td>
+</tr>
+<tr>
+<td><a href="https://www.nature.com/articles/s41583-021-00448-6">Two views on the cognitive brain</a><span data-search="David L. Barack John W. Krakauer doi:10.1038/s41583-021-00448-6 Brain and model alignment" hidden=""></span> · <a href="https://pubmed.ncbi.nlm.nih.gov/33859408/">PubMed</a></td>
+<td>David L. Barack &amp; John W. Krakauer (2021)</td>
+<td><a href="#research-the-question">The question</a></td>
+</tr>
+<tr>
+<td><a href="https://arxiv.org/abs/2209.15430">Relative representations enable zero-shot latent space communication</a><span data-search="Luca Moschella Valentino Maiorca Marco Fumero Antonio Norelli Francesco Locatello Emanuele Rodolà arXiv:2209.15430 Brain and model alignment" hidden=""></span></td>
+<td>Luca Moschella et al. (2022)</td>
+<td><a href="#research-study-1-from-geometry-to-translation">Study 1</a>, <a href="#week-W24">W24</a>, <a href="#week-W68">W68</a>, <a href="#week-B09">B09</a>, <a href="#labs-replication-briefs">Replication briefs</a></td>
+</tr>
+<tr>
+<td><a href="https://arxiv.org/abs/2306.10168">Beyond Geometry: Comparing the Temporal Structure of Computation in Neural Circuits with Dynamical Similarity Analysis</a><span data-search="Mitchell Ostrow Adam Eisen Leo Kozachkov Ila Fiete arXiv:2306.10168 Brain and model alignment" hidden=""></span></td>
+<td>Mitchell Ostrow et al. (2023)</td>
+<td><a href="#research-mathematical-model-and-testable-alternatives">Mathematical model and testable alternatives</a>, <a href="#research-study-2-retrieval-trajectories-and-causal-tests">Study 2</a>, <a href="#week-W72">W72</a>, <a href="#week-W83">W83</a>, <a href="#week-W84">W84</a>, <a href="#week-B08">B08</a></td>
+</tr>
+<tr>
+<td><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC11427153/">A shared model-based linguistic space for transmitting our thoughts from brain to brain in natural conversations</a><span data-search="Zaid Zada Ariel Goldstein Sebastian Michelmann Erez Simony Amy Price Liat Hasenfratz Emily Barham Asieh Zadbood Werner Doyle Daniel Friedman Patricia Dugan Lucia Melloni Sasha Devore Adeen Flinker Orrin Devinsky Samuel A Nastase Uri Hasson doi:10.1016/j.neuron.2024.06.025 Brain and model alignment" hidden=""></span></td>
+<td>Zaid Zada et al. (2024)</td>
+<td><a href="#research-evidence-ledger">Evidence ledger</a>, <a href="#week-W71">W71</a>, <a href="#week-A10">A10</a></td>
+</tr>
+<tr>
+<td><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC10980748/">Alignment of brain embeddings and artificial contextual embeddings in natural language points to common geometric patterns</a><span data-search="Ariel Goldstein Avigail Grinstein-Dabush Mariano Schain Haocheng Wang Zhuoqiao Hong Bobbi Aubrey Samuel A Nastase Zaid Zada Eric Ham Amir Feder Harshvardhan Gazula Eliav Buchnik Werner Doyle Sasha Devore Patricia Dugan Roi Reichart Daniel Friedman Michael Brenner Avinatan Hassidim Orrin Devinsky Adeen Flinker Uri Hasson doi:10.1038/s41467-024-46631-y Brain and model alignment" hidden=""></span></td>
+<td>Ariel Goldstein et al. (2024)</td>
+<td><a href="#research-evidence-ledger">Evidence ledger</a>, <a href="#research-study-3-translation-across-people-and-measurement-systems">Study 3</a>, <a href="#week-W49">W49</a>, <a href="#week-W71">W71</a>, <a href="#week-A04">A04</a>, <a href="#week-A05">A05</a>, <a href="#week-A06">A06</a>, <a href="#week-A12">A12</a>, <a href="#week-D10">D10</a>, <a href="#labs-replication-briefs">Replication briefs</a></td>
+</tr>
+<tr>
+<td><a href="https://proceedings.mlr.press/v236/geiger24a">Finding Alignments Between Interpretable Causal Variables and Distributed Neural Representations</a><span data-search="Atticus Geiger Zhengxuan Wu Christopher Potts Thomas Icard Noah Goodman Brain and model alignment" hidden=""></span></td>
+<td>Atticus Geiger et al. (2024)</td>
+<td><a href="#research-evidence-ledger">Evidence ledger</a>, <a href="#research-study-2-retrieval-trajectories-and-causal-tests">Study 2</a>, <a href="#week-W70">W70</a>, <a href="#week-B07">B07</a>, <a href="#week-B12">B12</a>, <a href="#week-D11">D11</a></td>
+</tr>
+<tr>
+<td><a href="https://www.nature.com/articles/s41598-024-65604-1">Gromov–Wasserstein unsupervised alignment reveals structural correspondences between the color similarity structures of humans and large language models</a><span data-search="Genji Kawakita Ariel Zeleznikow-Johnston Naotsugu Tsuchiya Masafumi Oizumi doi:10.1038/s41598-024-65604-1 Brain and model alignment" hidden=""></span></td>
+<td>Genji Kawakita et al. (2024)</td>
+<td><a href="#research-evidence-ledger">Evidence ledger</a>, <a href="#week-W76">W76</a>, <a href="#week-C03">C03</a>, <a href="#week-C12">C12</a>, <a href="#labs-replication-briefs">Replication briefs</a></td>
+</tr>
+<tr>
+<td><a href="https://www.nature.com/articles/s41593-025-02031-z">A neural manifold view of the brain</a><span data-search="Matthew G. Perich Devika Narain Juan A. Gallego doi:10.1038/s41593-025-02031-z Brain and model alignment" hidden=""></span></td>
+<td>Matthew G. Perich et al. (2025)</td>
+<td><a href="#week-W74">W74</a></td>
+</tr>
+<tr>
+<td><a href="https://papers.neurips.cc/paper_files/paper/2025/hash/4569a868e7aa891248832ec08445d071-Abstract-Conference.html">Transferring Linear Features Across Language Models With Model Stitching</a><span data-search="Alan Chen Jack Merullo Alessandro Stolfo Ellie Pavlick doi:10.52202/085713-1621 Brain and model alignment" hidden=""></span></td>
+<td>Alan Chen et al. (2025)</td>
+<td><a href="#research-evidence-ledger">Evidence ledger</a>, <a href="#research-study-2-retrieval-trajectories-and-causal-tests">Study 2</a>, <a href="#week-W69">W69</a>, <a href="#week-W72">W72</a>, <a href="#week-B06">B06</a></td>
+</tr>
+<tr>
+<td><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC12059663/">Unsupervised alignment reveals structural commonalities and differences in neural representations of natural scenes across individuals and brain areas</a><span data-search="Ken Takeda Kota Abe Jun Kitazono Masafumi Oizumi doi:10.1016/j.isci.2025.112427 Brain and model alignment" hidden=""></span></td>
+<td>Ken Takeda et al. (2025)</td>
+<td><a href="#research-evidence-ledger">Evidence ledger</a>, <a href="#week-W67">W67</a>, <a href="#week-W77">W77</a>, <a href="#week-A09">A09</a>, <a href="#week-C03">C03</a></td>
+</tr>
+</tbody>
+</table></div>
+<h3>Language and lexical meaning</h3>
+<div class="tablebox" tabindex="0"><table>
+<thead>
+<tr>
+<th>Source</th>
+<th>Credit or type</th>
+<th>Used in</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><a href="https://arxiv.org/abs/1808.09121">WiC: the Word-in-Context Dataset for Evaluating Context-Sensitive Meaning Representations</a><span data-search="Mohammad Taher Pilehvar Jose Camacho-Collados arXiv:1808.09121 Language and lexical meaning" hidden=""></span></td>
+<td>Mohammad Taher Pilehvar &amp; Jose Camacho-Collados (2018)</td>
+<td><a href="#research-study-0-build-a-benchmark-that-can-expose-failure">Study 0</a>, <a href="#week-W06">W06</a>, <a href="#week-W11">W11</a>, <a href="#week-W72">W72</a>, <a href="#week-A01">A01</a>, <a href="#week-A03">A03</a>, <a href="#lab-02">Lab 02</a></td>
+</tr>
+<tr>
+<td><a href="https://www.nature.com/articles/s41562-025-02387-z">Evidence for the representation of non-hierarchical structures in language</a><span data-search="Yngwie A. Nielsen Morten H. Christiansen doi:10.1038/s41562-025-02387-z Language and lexical meaning" hidden=""></span> · <a href="https://csl-lab.psych.cornell.edu/files/2026/03/2026-nc-NHB.pdf">PDF</a> · <a href="https://doi.org/10.1038/s41562-025-02387-z">DOI</a></td>
+<td>Yngwie A. Nielsen &amp; Morten H. Christiansen (2026)</td>
+<td>Further reading</td>
+</tr>
+</tbody>
+</table></div>
+<h3>Neurons and astrocytes</h3>
+<div class="tablebox" tabindex="0"><table>
+<thead>
+<tr>
+<th>Source</th>
+<th>Credit or type</th>
+<th>Used in</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC10990637/">A conceptual framework for astrocyte function</a><span data-search="Ciaran Murphy-Royal ShiNung Ching Thomas Papouin doi:10.1038/s41593-023-01448-8 Neurons and astrocytes" hidden=""></span></td>
+<td>Ciaran Murphy-Royal et al. (2023)</td>
+<td><a href="#research-evidence-ledger">Evidence ledger</a>, <a href="#research-study-4-does-coupled-state-change-what-can-be-translated">Study 4</a>, <a href="#week-W58">W58</a>, <a href="#week-D06">D06</a></td>
+</tr>
+<tr>
+<td><a href="https://www.nature.com/articles/s41586-024-08170-w">Learning-associated astrocyte ensembles regulate memory recall</a><span data-search="Michael R. Williamson Wookbong Kwon Junsung Woo Yeunjung Ko Ehson Maleki Kwanha Yu Sanjana Murali Debosmita Sardar Benjamin Deneen doi:10.1038/s41586-024-08170-w Neurons and astrocytes" hidden=""></span></td>
+<td>Michael R. Williamson et al. (2025)</td>
+<td><a href="#research-evidence-ledger">Evidence ledger</a>, <a href="#research-study-4-does-coupled-state-change-what-can-be-translated">Study 4</a>, <a href="#week-W59">W59</a>, <a href="#week-D01">D01</a>, <a href="#week-D12">D12</a></td>
+</tr>
+<tr>
+<td><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC12130835/">Neuron–astrocyte associative memory</a><span data-search="Leo Kozachkov Jean-Jacques Slotine Dmitry Krotov doi:10.1073/pnas.2417788122 Neurons and astrocytes" hidden=""></span> · <a href="https://doi.org/10.1073/pnas.2417788122">DOI</a></td>
+<td>Leo Kozachkov et al. (2025)</td>
+<td><a href="#research-evidence-ledger">Evidence ledger</a>, <a href="#research-study-4-does-coupled-state-change-what-can-be-translated">Study 4</a>, <a href="#week-W58">W58</a>, <a href="#week-W60">W60</a>, <a href="#week-D02">D02</a>, <a href="#week-D03">D03</a>, <a href="#week-D04">D04</a>, <a href="#week-D05">D05</a>, <a href="#week-D09">D09</a>, <a href="#week-D12">D12</a>, <a href="#labs-replication-briefs">Replication briefs</a></td>
+</tr>
+<tr>
+<td><a href="https://www.nature.com/articles/s41586-025-09619-2">The astrocytic ensemble acts as a multiday trace to stabilize memory</a><span data-search="Ken-ichi Dewa Kodai Kaseda Aoi Kuwahara Hideaki Kubotera Ayato Yamasaki Natsumi Awata Atsuko Komori Mika A. Holtz Atsushi Kasai Henrik Skibbe Norio Takata Tatsushi Yokoyama Makoto Tsuda Genri Numata Shun Nakamura Eiki Takimoto Masayuki Sakamoto Minako Ito Takahiro Masuda Jun Nagai doi:10.1038/s41586-025-09619-2 Neurons and astrocytes" hidden=""></span></td>
+<td>Ken-ichi Dewa et al. (2025)</td>
+<td><a href="#research-evidence-ledger">Evidence ledger</a>, <a href="#research-study-4-does-coupled-state-change-what-can-be-translated">Study 4</a>, <a href="#week-W59">W59</a>, <a href="#week-D01">D01</a>, <a href="#week-D08">D08</a>, <a href="#week-D12">D12</a></td>
+</tr>
+</tbody>
+</table></div>
+<h3>Topology and geometry</h3>
+<div class="tablebox" tabindex="0"><table>
+<thead>
+<tr>
+<th>Source</th>
+<th>Credit or type</th>
+<th>Used in</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC2565599/">Cell Groups Reveal Structure of Stimulus Space</a><span data-search="Carina Curto Vladimir Itskov doi:10.1371/journal.pcbi.1000205 Topology and geometry" hidden=""></span></td>
+<td>Carina Curto &amp; Vladimir Itskov (2008)</td>
+<td><a href="#research-study-5-local-maps-topology-and-missing-distinctions">Study 5</a>, <a href="#week-W78">W78</a></td>
+</tr>
+<tr>
+<td><a href="https://math.uchicago.edu/~may/REU2014/REUPapers/Li%2CScarlett.pdf">Brouwer’s Fixed Point Theorem: The Walrasian Auctioneer</a><span data-search="Scarlett Li Topology and geometry" hidden=""></span></td>
+<td>Scarlett Li (2014)</td>
+<td>Further reading</td>
+</tr>
+<tr>
+<td><a href="https://arxiv.org/abs/1710.04019">An introduction to Topological Data Analysis: fundamental and practical aspects for data scientists</a><span data-search="Frédéric Chazal Bertrand Michel arXiv:1710.04019 Topology and geometry" hidden=""></span></td>
+<td>Frédéric Chazal &amp; Bertrand Michel (2017)</td>
+<td><a href="#research-study-5-local-maps-topology-and-missing-distinctions">Study 5</a>, <a href="#week-W78">W78</a>, <a href="#week-W79">W79</a>, <a href="#week-W80">W80</a>, <a href="#week-W84">W84</a>, <a href="#week-C05">C05</a>, <a href="#week-C06">C06</a>, <a href="#week-C12">C12</a></td>
+</tr>
+<tr>
+<td><a href="https://arxiv.org/abs/1808.01513">Toward a Spectral Theory of Cellular Sheaves</a><span data-search="Jakob Hansen Robert Ghrist doi:10.1007/s41468-019-00038-7 arXiv:1808.01513 Topology and geometry" hidden=""></span></td>
+<td>Jakob Hansen &amp; Robert Ghrist (2018)</td>
+<td><a href="#research-study-5-local-maps-topology-and-missing-distinctions">Study 5</a>, <a href="#week-W82">W82</a>, <a href="#week-W84">W84</a>, <a href="#week-C08">C08</a>, <a href="#week-C09">C09</a>, <a href="#week-C11">C11</a></td>
+</tr>
+<tr>
+<td><a href="https://www.jakobhansen.org/publications/thesis.pdf">Laplacians of Cellular Sheaves: Theory and Applications</a><span data-search="Jakob Hansen Topology and geometry" hidden=""></span> · <a href="https://www.jakobhansen.org/publications/thesis.pdf#page=37">p. 37</a></td>
+<td>Jakob Hansen (2020)</td>
+<td><a href="#week-W55">W55</a>, <a href="#week-W81">W81</a>, <a href="#week-C08">C08</a></td>
+</tr>
+<tr>
+<td><a href="https://arxiv.org/abs/2011.00918">Representations of Energy Landscapes by Sublevelset Persistent Homology: An Example With n-Alkanes</a><span data-search="Joshua Mirth Yanqin Zhai Johnathan Bush Enrique G Alvarado Howie Jordan Mark Heim Bala Krishnamoorthy Markus Pflaum Aurora Clark Yang Zhang Henry Adams doi:10.1063/5.0036747 arXiv:2011.00918 Topology and geometry" hidden=""></span></td>
+<td>Joshua Mirth et al. (2020)</td>
+<td><a href="#research-study-5-local-maps-topology-and-missing-distinctions">Study 5</a>, <a href="#week-W80">W80</a>, <a href="#week-C07">C07</a></td>
+</tr>
+<tr>
+<td><a href="https://arxiv.org/abs/2203.03571">A Unified View on the Functorial Nerve Theorem and Its Variations</a><span data-search="Ulrich Bauer Michael Kerber Fabian Roll Alexander Rolle doi:10.1016/j.exmath.2023.04.005 arXiv:2203.03571 Topology and geometry" hidden=""></span> · <a href="https://www.sciencedirect.com/science/article/pii/S0723086923000415">Journal</a></td>
+<td>Ulrich Bauer et al. (2023)</td>
+<td>Further reading</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="library-courses">Courses</h2>
+<div class="tablebox" tabindex="0"><table>
+<thead>
+<tr>
+<th>Source</th>
+<th>Credit or type</th>
+<th>Used in</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><a href="https://cs50.harvard.edu/python/">Harvard CS50P · Introduction to Programming with Python</a><span data-search="" hidden=""></span></td>
+<td>Course</td>
+<td><a href="#labs-run-your-first-lab">Run your first lab</a></td>
+</tr>
+<tr>
+<td><a href="https://ocw.mit.edu/courses/18-01sc-single-variable-calculus-fall-2010/">MIT 18.01SC · Single Variable Calculus</a><span data-search="" hidden=""></span></td>
+<td>Course</td>
+<td>Further reading</td>
+</tr>
+<tr>
+<td><a href="https://ocw.mit.edu/courses/18-05-introduction-to-probability-and-statistics-spring-2022/">MIT 18.05 · Introduction to Probability and Statistics</a><span data-search="" hidden=""></span></td>
+<td>Course</td>
+<td>Further reading</td>
+</tr>
+<tr>
+<td><a href="https://ocw.mit.edu/courses/18-06sc-linear-algebra-fall-2011/">MIT 18.06SC · Linear Algebra</a><span data-search="" hidden=""></span></td>
+<td>Course</td>
+<td>Further reading</td>
+</tr>
+<tr>
+<td><a href="https://ocw.mit.edu/courses/24-900-introduction-to-linguistics-spring-2022/">MIT 24.900 · Introduction to Linguistics</a><span data-search="" hidden=""></span></td>
+<td>Course</td>
+<td>Further reading</td>
+</tr>
+<tr>
+<td><a href="https://ocw.mit.edu/courses/9-40-introduction-to-neural-computation-spring-2018/">MIT 9.40 · Introduction to Neural Computation</a><span data-search="" hidden=""></span></td>
+<td>Course</td>
+<td>Further reading</td>
+</tr>
+<tr>
+<td><a href="https://compneuro.neuromatch.io/tutorials/intro.html">Neuromatch Academy · Computational Neuroscience</a><span data-search="" hidden=""></span></td>
+<td>Course</td>
+<td>Further reading</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="library-lectures-and-class-sessions">Lectures and class sessions</h2>
+<div class="tablebox" tabindex="0"><table>
+<thead>
+<tr>
+<th>Source</th>
+<th>Credit or type</th>
+<th>Used in</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><a href="https://cs50.harvard.edu/python/weeks/1/">CS50P · Conditionals</a><span data-search="" hidden=""></span></td>
+<td>Lecture</td>
+<td><a href="#week-W02">W02</a></td>
+</tr>
+<tr>
+<td><a href="https://cs50.harvard.edu/python/weeks/3/">CS50P · Exceptions</a><span data-search="" hidden=""></span></td>
+<td>Lecture</td>
+<td><a href="#week-W04">W04</a></td>
+</tr>
+<tr>
+<td><a href="https://cs50.harvard.edu/python/weeks/6/">CS50P · File I/O</a><span data-search="" hidden=""></span></td>
+<td>Lecture</td>
+<td><a href="#week-W08">W08</a></td>
+</tr>
+<tr>
+<td><a href="https://cs50.harvard.edu/python/weeks/0/">CS50P · Functions, Variables</a><span data-search="" hidden=""></span></td>
+<td>Lecture</td>
+<td><a href="#week-W01">W01</a></td>
+</tr>
+<tr>
+<td><a href="https://cs50.harvard.edu/python/weeks/4/">CS50P · Libraries</a><span data-search="" hidden=""></span></td>
+<td>Lecture</td>
+<td><a href="#week-W07">W07</a></td>
+</tr>
+<tr>
+<td><a href="https://cs50.harvard.edu/python/weeks/2/">CS50P · Loops</a><span data-search="" hidden=""></span></td>
+<td>Lecture</td>
+<td><a href="#week-W03">W03</a></td>
+</tr>
+<tr>
+<td><a href="https://cs50.harvard.edu/python/weeks/5/">CS50P · Unit Tests</a><span data-search="" hidden=""></span></td>
+<td>Lecture</td>
+<td><a href="#week-W07">W07</a></td>
+</tr>
+<tr>
+<td><a href="https://ocw.mit.edu/courses/15-773-hands-on-deep-learning-spring-2024/resources/15773-sp24-lecture-1-version-3_mp4/">MIT 15.773 · 1: Introduction to Neural Networks and Deep Learning, Training Deep NNs</a><span data-search="" hidden=""></span></td>
+<td>Lecture</td>
+<td><a href="#week-W61">W61</a></td>
+</tr>
+<tr>
+<td><a href="https://ocw.mit.edu/courses/15-773-hands-on-deep-learning-spring-2024/resources/15773-sp24-lecture-5-version-2_mp4/">MIT 15.773 · 5: Deep Learning for Natural Language – The Basics</a><span data-search="" hidden=""></span></td>
+<td>Lecture</td>
+<td><a href="#week-W62">W62</a></td>
+</tr>
+<tr>
+<td><a href="https://ocw.mit.edu/courses/15-773-hands-on-deep-learning-spring-2024/resources/15773-sp24-lecture-6-version-2_mp4/">MIT 15.773 · 6: Deep Learning for Natural Language – Embeddings</a><span data-search="" hidden=""></span></td>
+<td>Lecture</td>
+<td><a href="#week-W62">W62</a></td>
+</tr>
+<tr>
+<td><a href="https://ocw.mit.edu/courses/15-773-hands-on-deep-learning-spring-2024/resources/15773-sp24-lecture-7-version-2_mp4/">MIT 15.773 · 7: Deep Learning for Natural Language – Transformers</a><span data-search="" hidden=""></span></td>
+<td>Lecture</td>
+<td><a href="#week-W63">W63</a></td>
+</tr>
+<tr>
+<td><a href="https://ocw.mit.edu/courses/15-773-hands-on-deep-learning-spring-2024/resources/15773-sp24-lecture-8-version-2_mp4/">MIT 15.773 · 8: Deep Learning for Natural Language – Transformers, Self-Supervised Learning</a><span data-search="" hidden=""></span></td>
+<td>Lecture</td>
+<td><a href="#week-W64">W64</a></td>
+</tr>
+<tr>
+<td><a href="https://ocw.mit.edu/courses/18-01sc-single-variable-calculus-fall-2010/pages/unit-3-the-definite-integral-and-its-applications/part-a-definition-of-the-definite-integral-and-first-fundamental-theorem/">MIT 18.01SC · Part A: Definition of the Definite Integral and First Fundamental Theorem</a><span data-search="" hidden=""></span></td>
+<td>Lecture</td>
+<td><a href="#week-W28">W28</a></td>
+</tr>
+<tr>
+<td><a href="https://ocw.mit.edu/courses/18-01sc-single-variable-calculus-fall-2010/pages/unit-2-applications-of-differentiation/part-b-optimization-related-rates-and-newtons-method/">MIT 18.01SC · Part B: Optimization, Related Rates and Newton's Method</a><span data-search="" hidden=""></span></td>
+<td>Lecture</td>
+<td><a href="#week-W31">W31</a></td>
+</tr>
+<tr>
+<td><a href="https://ocw.mit.edu/courses/18-01sc-single-variable-calculus-fall-2010/pages/unit-3-the-definite-integral-and-its-applications/part-c-average-value-probability-and-numerical-integration/">MIT 18.01SC · Part C: Average Value, Probability and Numerical Integration</a><span data-search="" hidden=""></span></td>
+<td>Lecture</td>
+<td><a href="#week-W28">W28</a></td>
+</tr>
+<tr>
+<td><a href="https://ocw.mit.edu/courses/18-01sc-single-variable-calculus-fall-2010/pages/1.-differentiation/part-a-definition-and-basic-rules/session-11-chain-rule/">MIT 18.01SC · Session 11: Chain Rule</a><span data-search="" hidden=""></span></td>
+<td>Lecture</td>
+<td><a href="#week-W26">W26</a></td>
+</tr>
+<tr>
+<td><a href="https://ocw.mit.edu/courses/18-01sc-single-variable-calculus-fall-2010/pages/1.-differentiation/part-b-implicit-differentiation-and-inverse-functions/session-17-the-exponential-function-its-derivative-and-its-inverse/">MIT 18.01SC · Session 17: The Exponential Function, its Derivative, and its Inverse</a><span data-search="" hidden=""></span></td>
+<td>Lecture</td>
+<td><a href="#week-W27">W27</a></td>
+</tr>
+<tr>
+<td><a href="https://ocw.mit.edu/courses/18-01sc-single-variable-calculus-fall-2010/pages/1.-differentiation/part-a-definition-and-basic-rules/session-1-introduction-to-derivatives/">MIT 18.01SC · Session 1: Introduction to Derivatives</a><span data-search="" hidden=""></span></td>
+<td>Lecture</td>
+<td><a href="#week-W25">W25</a></td>
+</tr>
+<tr>
+<td><a href="https://ocw.mit.edu/courses/18-01sc-single-variable-calculus-fall-2010/pages/1.-differentiation/part-a-definition-and-basic-rules/session-4-limits-and-continuity/">MIT 18.01SC · Session 4: Limits and Continuity</a><span data-search="" hidden=""></span></td>
+<td>Lecture</td>
+<td><a href="#week-W25">W25</a></td>
+</tr>
+<tr>
+<td><a href="https://ocw.mit.edu/courses/18-01sc-single-variable-calculus-fall-2010/pages/1.-differentiation/part-a-definition-and-basic-rules/session-6-calculating-derivatives/">MIT 18.01SC · Session 6: Calculating Derivatives</a><span data-search="" hidden=""></span></td>
+<td>Lecture</td>
+<td><a href="#week-W26">W26</a></td>
+</tr>
+<tr>
+<td><a href="https://ocw.mit.edu/courses/18-01sc-single-variable-calculus-fall-2010/pages/1.-differentiation/part-a-definition-and-basic-rules/session-9-product-rule/">MIT 18.01SC · Session 9: Product Rule</a><span data-search="" hidden=""></span></td>
+<td>Lecture</td>
+<td><a href="#week-W26">W26</a></td>
+</tr>
+<tr>
+<td><a href="https://ocw.mit.edu/courses/18-02sc-multivariable-calculus-fall-2010/pages/2.-partial-derivatives/part-a-functions-of-two-variables-tangent-approximation-and-optimization/">MIT 18.02SC · Part A: Functions of Two Variables, Tangent Approximation and Optimization</a><span data-search="" hidden=""></span></td>
+<td>Lecture</td>
+<td><a href="#week-W29">W29</a></td>
+</tr>
+<tr>
+<td><a href="https://ocw.mit.edu/courses/18-02sc-multivariable-calculus-fall-2010/pages/2.-partial-derivatives/part-b-chain-rule-gradient-and-directional-derivatives/">MIT 18.02SC · Part B: Chain Rule, Gradient and Directional Derivatives</a><span data-search="" hidden=""></span></td>
+<td>Lecture</td>
+<td><a href="#week-W30">W30</a>, <a href="#week-W75">W75</a></td>
+</tr>
+<tr>
+<td><a href="https://ocw.mit.edu/courses/18-03sc-differential-equations-fall-2011/pages/unit-i-first-order-differential-equations/first-order-autonomous-differential-equations/">MIT 18.03SC · Autonomous Equations</a><span data-search="" hidden=""></span></td>
+<td>Lecture</td>
+<td><a href="#week-W33">W33</a></td>
+</tr>
+<tr>
+<td><a href="https://ocw.mit.edu/courses/18-03sc-differential-equations-fall-2011/pages/unit-i-first-order-differential-equations/basic-de-and-separable-equations/">MIT 18.03SC · Basic DE's</a><span data-search="" hidden=""></span></td>
+<td>Lecture</td>
+<td><a href="#week-W32">W32</a></td>
+</tr>
+<tr>
+<td><a href="https://ocw.mit.edu/courses/18-03sc-differential-equations-fall-2011/pages/unit-iv-first-order-systems/limitations-of-the-linear-limit-cycles-and-chaos/">MIT 18.03SC · Limit Cycles and Chaos</a><span data-search="" hidden=""></span></td>
+<td>Lecture</td>
+<td><a href="#week-W36">W36</a></td>
+</tr>
+<tr>
+<td><a href="https://ocw.mit.edu/courses/18-03sc-differential-equations-fall-2011/pages/unit-iv-first-order-systems/linearization-near-critical-points/">MIT 18.03SC · Linearization</a><span data-search="" hidden=""></span></td>
+<td>Lecture</td>
+<td><a href="#week-W34">W34</a></td>
+</tr>
+<tr>
+<td><a href="https://ocw.mit.edu/courses/18-03sc-differential-equations-fall-2011/pages/unit-iv-first-order-systems/nonlinear-systems/">MIT 18.03SC · Nonlinear Systems</a><span data-search="" hidden=""></span></td>
+<td>Lecture</td>
+<td><a href="#week-W35">W35</a></td>
+</tr>
+<tr>
+<td><a href="https://ocw.mit.edu/courses/18-03sc-differential-equations-fall-2011/pages/unit-i-first-order-differential-equations/numerical-methods/">MIT 18.03SC · Numerical Methods</a><span data-search="" hidden=""></span></td>
+<td>Lecture</td>
+<td><a href="#week-W32">W32</a></td>
+</tr>
+<tr>
+<td><a href="https://ocw.mit.edu/courses/18-03sc-differential-equations-fall-2011/pages/unit-iv-first-order-systems/qualitative-behavior-phase-portraits/">MIT 18.03SC · Phase Portraits</a><span data-search="" hidden=""></span></td>
+<td>Lecture</td>
+<td><a href="#week-W34">W34</a></td>
+</tr>
+<tr>
+<td><a href="https://ocw.mit.edu/courses/18-06sc-linear-algebra-fall-2011/pages/positive-definite-matrices-and-applications/change-of-basis-image-compression/">MIT 18.06SC · Change of Basis, Image Compression</a><span data-search="" hidden=""></span></td>
+<td>Lecture</td>
+<td><a href="#week-W17">W17</a></td>
+</tr>
+<tr>
+<td><a href="https://ocw.mit.edu/courses/18-06sc-linear-algebra-fall-2011/pages/ax-b-and-the-four-subspaces/column-space-and-nullspace/">MIT 18.06SC · Column Space and Nullspace</a><span data-search="" hidden=""></span></td>
+<td>Lecture</td>
+<td><a href="#week-W16">W16</a></td>
+</tr>
+<tr>
+<td><a href="https://ocw.mit.edu/courses/18-06sc-linear-algebra-fall-2011/pages/least-squares-determinants-and-eigenvalues/diagonalization-and-powers-of-a/">MIT 18.06SC · Diagonalization and Powers of A</a><span data-search="" hidden=""></span></td>
+<td>Lecture</td>
+<td><a href="#week-W20">W20</a></td>
+</tr>
+<tr>
+<td><a href="https://ocw.mit.edu/courses/18-06sc-linear-algebra-fall-2011/pages/least-squares-determinants-and-eigenvalues/eigenvalues-and-eigenvectors/">MIT 18.06SC · Eigenvalues and Eigenvectors</a><span data-search="" hidden=""></span></td>
+<td>Lecture</td>
+<td><a href="#week-W20">W20</a></td>
+</tr>
+<tr>
+<td><a href="https://ocw.mit.edu/courses/18-06sc-linear-algebra-fall-2011/pages/ax-b-and-the-four-subspaces/elimination-with-matrices/">MIT 18.06SC · Elimination with Matrices</a><span data-search="" hidden=""></span></td>
+<td>Lecture</td>
+<td><a href="#week-W16">W16</a></td>
+</tr>
+<tr>
+<td><a href="https://ocw.mit.edu/courses/18-06sc-linear-algebra-fall-2011/pages/ax-b-and-the-four-subspaces/graphs-networks-incidence-matrices/">MIT 18.06SC · Graphs, Networks, Incidence Matrices</a><span data-search="" hidden=""></span></td>
+<td>Lecture</td>
+<td><a href="#week-W81">W81</a></td>
+</tr>
+<tr>
+<td><a href="https://ocw.mit.edu/courses/18-06sc-linear-algebra-fall-2011/pages/ax-b-and-the-four-subspaces/independence-basis-and-dimension/">MIT 18.06SC · Independence, Basis and Dimension</a><span data-search="" hidden=""></span></td>
+<td>Lecture</td>
+<td><a href="#week-W17">W17</a></td>
+</tr>
+<tr>
+<td><a href="https://ocw.mit.edu/courses/18-06sc-linear-algebra-fall-2011/pages/positive-definite-matrices-and-applications/linear-transformations-and-their-matrices/">MIT 18.06SC · Linear Transformations and their Matrices</a><span data-search="" hidden=""></span></td>
+<td>Lecture</td>
+<td><a href="#week-W15">W15</a></td>
+</tr>
+<tr>
+<td><a href="https://ocw.mit.edu/courses/18-06sc-linear-algebra-fall-2011/pages/ax-b-and-the-four-subspaces/multiplication-and-inverse-matrices/">MIT 18.06SC · Multiplication and Inverse Matrices</a><span data-search="" hidden=""></span></td>
+<td>Lecture</td>
+<td><a href="#week-W15">W15</a></td>
+</tr>
+<tr>
+<td><a href="https://ocw.mit.edu/courses/18-06sc-linear-algebra-fall-2011/pages/least-squares-determinants-and-eigenvalues/orthogonal-matrices-and-gram-schmidt/">MIT 18.06SC · Orthogonal Matrices and Gram-Schmidt</a><span data-search="" hidden=""></span></td>
+<td>Lecture</td>
+<td><a href="#week-W19">W19</a>, <a href="#week-B03">B03</a></td>
+</tr>
+<tr>
+<td><a href="https://ocw.mit.edu/courses/18-06sc-linear-algebra-fall-2011/pages/least-squares-determinants-and-eigenvalues/orthogonal-vectors-and-subspaces/">MIT 18.06SC · Orthogonal Vectors and Subspaces</a><span data-search="" hidden=""></span></td>
+<td>Lecture</td>
+<td><a href="#week-W14">W14</a></td>
+</tr>
+<tr>
+<td><a href="https://ocw.mit.edu/courses/18-06sc-linear-algebra-fall-2011/pages/positive-definite-matrices-and-applications/positive-definite-matrices-and-minima/">MIT 18.06SC · Positive Definite Matrices and Minima</a><span data-search="" hidden=""></span></td>
+<td>Lecture</td>
+<td><a href="#week-W30">W30</a></td>
+</tr>
+<tr>
+<td><a href="https://ocw.mit.edu/courses/18-06sc-linear-algebra-fall-2011/pages/least-squares-determinants-and-eigenvalues/projection-matrices-and-least-squares/">MIT 18.06SC · Projection Matrices and Least Squares</a><span data-search="" hidden=""></span></td>
+<td>Lecture</td>
+<td><a href="#week-W18">W18</a></td>
+</tr>
+<tr>
+<td><a href="https://ocw.mit.edu/courses/18-06sc-linear-algebra-fall-2011/pages/least-squares-determinants-and-eigenvalues/projections-onto-subspaces/">MIT 18.06SC · Projections onto Subspaces</a><span data-search="" hidden=""></span></td>
+<td>Lecture</td>
+<td><a href="#week-W18">W18</a></td>
+</tr>
+<tr>
+<td><a href="https://ocw.mit.edu/courses/18-06sc-linear-algebra-fall-2011/pages/positive-definite-matrices-and-applications/singular-value-decomposition/">MIT 18.06SC · Singular Value Decomposition</a><span data-search="" hidden=""></span></td>
+<td>Lecture</td>
+<td><a href="#week-W21">W21</a></td>
+</tr>
+<tr>
+<td><a href="https://ocw.mit.edu/courses/18-06sc-linear-algebra-fall-2011/pages/ax-b-and-the-four-subspaces/the-geometry-of-linear-equations/">MIT 18.06SC · The Geometry of Linear Equations</a><span data-search="" hidden=""></span></td>
+<td>Lecture</td>
+<td><a href="#week-W13">W13</a></td>
+</tr>
+<tr>
+<td><a href="https://ocw.mit.edu/courses/24-900-introduction-to-linguistics-spring-2022/resources/ocw_24900_lecture11_2022mar10/">MIT 24.900 · Lecture 11: Syntax (Part 1)</a><span data-search="" hidden=""></span></td>
+<td>Lecture</td>
+<td><a href="#week-W04">W04</a></td>
+</tr>
+<tr>
+<td><a href="https://ocw.mit.edu/courses/24-900-introduction-to-linguistics-spring-2022/resources/ocw_24900_lecture17_2022apr07/">MIT 24.900 · Lecture 17: Syntax (Part 7), Semantics (Part 1)</a><span data-search="" hidden=""></span></td>
+<td>Lecture</td>
+<td><a href="#week-W04">W04</a></td>
+</tr>
+<tr>
+<td><a href="https://ocw.mit.edu/courses/24-900-introduction-to-linguistics-spring-2022/resources/ocw_24900_lecture18_2022apr12/">MIT 24.900 · Lecture 18: Semantics (Part 2)</a><span data-search="" hidden=""></span></td>
+<td>Lecture</td>
+<td><a href="#week-W05">W05</a></td>
+</tr>
+<tr>
+<td><a href="https://ocw.mit.edu/courses/24-900-introduction-to-linguistics-spring-2022/resources/ocw_24900_lecture19_2022apr14/">MIT 24.900 · Lecture 19: Semantics (Part 3)</a><span data-search="" hidden=""></span></td>
+<td>Lecture</td>
+<td><a href="#week-W05">W05</a></td>
+</tr>
+<tr>
+<td><a href="https://ocw.mit.edu/courses/24-900-introduction-to-linguistics-spring-2022/resources/ocw_24900_lecture20_2022apr19/">MIT 24.900 · Lecture 20: Semantics (Part 4)</a><span data-search="" hidden=""></span></td>
+<td>Lecture</td>
+<td><a href="#week-W05">W05</a></td>
+</tr>
+<tr>
+<td><a href="https://ocw.mit.edu/courses/24-900-introduction-to-linguistics-spring-2022/resources/ocw_24900_lecture22_2022spr26/">MIT 24.900 · Lecture 22: Dialects</a><span data-search="" hidden=""></span></td>
+<td>Lecture</td>
+<td><a href="#week-W06">W06</a></td>
+</tr>
+<tr>
+<td><a href="https://ocw.mit.edu/courses/24-900-introduction-to-linguistics-spring-2022/resources/ocw_24900_lecture02_2022feb03-fixed/">MIT 24.900 · Lecture 2: Morphology (Part 1)</a><span data-search="" hidden=""></span></td>
+<td>Lecture</td>
+<td><a href="#week-W03">W03</a></td>
+</tr>
+<tr>
+<td><a href="https://ocw.mit.edu/courses/9-40-introduction-to-neural-computation-spring-2018/resources/overview-and-ionic-currents/">MIT 9.40 · 1. Overview and Ionic Currents</a><span data-search="" hidden=""></span></td>
+<td>Lecture</td>
+<td><a href="#week-W49">W49</a></td>
+</tr>
+<tr>
+<td><a href="https://ocw.mit.edu/courses/9-40-introduction-to-neural-computation-spring-2018/resources/10/">MIT 9.40 · 10. Time Series</a><span data-search="" hidden=""></span></td>
+<td>Lecture</td>
+<td><a href="#week-W52">W52</a>, <a href="#week-A07">A07</a></td>
+</tr>
+<tr>
+<td><a href="https://ocw.mit.edu/courses/9-40-introduction-to-neural-computation-spring-2018/resources/17/">MIT 9.40 · 17. Principal Components Analysis</a><span data-search="" hidden=""></span></td>
+<td>Lecture</td>
+<td><a href="#week-W21">W21</a></td>
+</tr>
+<tr>
+<td><a href="https://ocw.mit.edu/courses/9-40-introduction-to-neural-computation-spring-2018/resources/18/">MIT 9.40 · 18. Recurrent Networks</a><span data-search="" hidden=""></span></td>
+<td>Lecture</td>
+<td><a href="#week-W53">W53</a></td>
+</tr>
+<tr>
+<td><a href="https://ocw.mit.edu/courses/9-40-introduction-to-neural-computation-spring-2018/resources/19/">MIT 9.40 · 19. Neural Integrators</a><span data-search="" hidden=""></span></td>
+<td>Lecture</td>
+<td><a href="#week-W53">W53</a></td>
+</tr>
+<tr>
+<td><a href="https://ocw.mit.edu/courses/9-40-introduction-to-neural-computation-spring-2018/resources/20/">MIT 9.40 · 20. Hopfield Networks</a><span data-search="" hidden=""></span></td>
+<td>Lecture</td>
+<td><a href="#week-W54">W54</a></td>
+</tr>
+<tr>
+<td><a href="https://ocw.mit.edu/courses/9-40-introduction-to-neural-computation-spring-2018/resources/3/">MIT 9.40 · 3. Nernst Potential and Integrate and Fire Models</a><span data-search="" hidden=""></span></td>
+<td>Lecture</td>
+<td><a href="#week-W50">W50</a></td>
+</tr>
+<tr>
+<td><a href="https://ocw.mit.edu/courses/9-40-introduction-to-neural-computation-spring-2018/resources/7/">MIT 9.40 · 7. Synapses</a><span data-search="" hidden=""></span></td>
+<td>Lecture</td>
+<td><a href="#week-W51">W51</a></td>
+</tr>
+<tr>
+<td><a href="https://ocw.mit.edu/courses/9-40-introduction-to-neural-computation-spring-2018/resources/8/">MIT 9.40 · 8. Spike Trains</a><span data-search="" hidden=""></span></td>
+<td>Lecture</td>
+<td><a href="#week-W52">W52</a></td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="library-tutorials">Tutorials</h2>
+<div class="tablebox" tabindex="0"><table>
+<thead>
+<tr>
+<th>Source</th>
+<th>Credit or type</th>
+<th>Used in</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><a href="https://swcarpentry.github.io/git-novice/04-changes.html">Carpentries · 4. Tracking Changes</a><span data-search="" hidden=""></span></td>
+<td>Tutorial</td>
+<td><a href="#week-W08">W08</a></td>
+</tr>
+<tr>
+<td><a href="https://compneuro.neuromatch.io/tutorials/W0D4_Calculus/chapter_title.html">Neuromatch · Calculus (W0D4)</a><span data-search="" hidden=""></span></td>
+<td>Tutorial</td>
+<td><a href="#week-W29">W29</a></td>
+</tr>
+<tr>
+<td><a href="https://compneuro.neuromatch.io/tutorials/W0D3_LinearAlgebra/chapter_title.html">Neuromatch · Linear Algebra (W0D3)</a><span data-search="" hidden=""></span></td>
+<td>Tutorial</td>
+<td><a href="#week-P07">P07</a>, <a href="#week-W13">W13</a></td>
+</tr>
+<tr>
+<td><a href="https://compneuro.neuromatch.io/tutorials/W1D3_GeneralizedLinearModels/student/W1D3_Tutorial1.html">Neuromatch · Tutorial 1: GLMs for Encoding</a><span data-search="" hidden=""></span></td>
+<td>Tutorial</td>
+<td><a href="#week-A08">A08</a></td>
+</tr>
+<tr>
+<td><a href="https://compneuro.neuromatch.io/tutorials/W2D3_LinearSystems/student/W2D3_Tutorial1.html">Neuromatch · Tutorial 1: Linear dynamical systems</a><span data-search="" hidden=""></span></td>
+<td>Tutorial</td>
+<td><a href="#week-W33">W33</a>, <a href="#week-W83">W83</a></td>
+</tr>
+<tr>
+<td><a href="https://compneuro.neuromatch.io/tutorials/W2D5_DynamicalSystems/student/W2D5_Tutorial1.html">Neuromatch · Tutorial 1: Neural Rate Models</a><span data-search="" hidden=""></span></td>
+<td>Tutorial</td>
+<td><a href="#week-W35">W35</a></td>
+</tr>
+<tr>
+<td><a href="https://compneuro.neuromatch.io/tutorials/W2D4_BiologicalNeuronModels/student/W2D4_Tutorial1.html">Neuromatch · Tutorial 1: The Leaky Integrate-and-Fire (LIF) Neuron Model</a><span data-search="" hidden=""></span></td>
+<td>Tutorial</td>
+<td><a href="#week-W50">W50</a></td>
+</tr>
+<tr>
+<td><a href="https://compneuro.neuromatch.io/tutorials/W1D3_GeneralizedLinearModels/student/W1D3_Tutorial2.html">Neuromatch · Tutorial 2: Classifiers and regularizers</a><span data-search="" hidden=""></span></td>
+<td>Tutorial</td>
+<td><a href="#week-W46">W46</a></td>
+</tr>
+<tr>
+<td><a href="https://compneuro.neuromatch.io/tutorials/W1D2_ModelFitting/student/W1D2_Tutorial2.html">Neuromatch · Tutorial 2: Linear regression with MLE</a><span data-search="" hidden=""></span></td>
+<td>Tutorial</td>
+<td><a href="#week-W45">W45</a></td>
+</tr>
+<tr>
+<td><a href="https://compneuro.neuromatch.io/tutorials/W1D4_DimensionalityReduction/student/W1D4_Tutorial2.html">Neuromatch · Tutorial 2: Principal Component Analysis</a><span data-search="" hidden=""></span></td>
+<td>Tutorial</td>
+<td><a href="#week-W21">W21</a></td>
+</tr>
+<tr>
+<td><a href="https://compneuro.neuromatch.io/tutorials/W2D5_DynamicalSystems/student/W2D5_Tutorial2.html">Neuromatch · Tutorial 2: Wilson-Cowan Model</a><span data-search="" hidden=""></span></td>
+<td>Tutorial</td>
+<td><a href="#week-W53">W53</a></td>
+</tr>
+<tr>
+<td><a href="https://compneuro.neuromatch.io/tutorials/W1D2_ModelFitting/student/W1D2_Tutorial3.html">Neuromatch · Tutorial 3: Confidence intervals and bootstrapping</a><span data-search="" hidden=""></span></td>
+<td>Tutorial</td>
+<td><a href="#week-W44">W44</a>, <a href="#week-C100">C100</a></td>
+</tr>
+<tr>
+<td><a href="https://compneuro.neuromatch.io/tutorials/W1D4_DimensionalityReduction/student/W1D4_Tutorial3.html">Neuromatch · Tutorial 3: Dimensionality Reduction &amp; Reconstruction</a><span data-search="" hidden=""></span></td>
+<td>Tutorial</td>
+<td><a href="#week-W22">W22</a></td>
+</tr>
+<tr>
+<td><a href="https://compneuro.neuromatch.io/tutorials/W2D4_BiologicalNeuronModels/student/W2D4_Tutorial3.html">Neuromatch · Tutorial 3: Synaptic transmission - Models of static and dynamic synapses</a><span data-search="" hidden=""></span></td>
+<td>Tutorial</td>
+<td><a href="#week-D07">D07</a></td>
+</tr>
+<tr>
+<td><a href="https://compneuro.neuromatch.io/tutorials/W2D3_LinearSystems/student/W2D3_Tutorial4.html">Neuromatch · Tutorial 4: Autoregressive models</a><span data-search="" hidden=""></span></td>
+<td>Tutorial</td>
+<td><a href="#week-W36">W36</a>, <a href="#week-A07">A07</a>, <a href="#week-D10">D10</a></td>
+</tr>
+<tr>
+<td><a href="https://compneuro.neuromatch.io/tutorials/W1D4_DimensionalityReduction/student/W1D4_Tutorial4.html">Neuromatch · Tutorial 4: Nonlinear Dimensionality Reduction</a><span data-search="" hidden=""></span></td>
+<td>Tutorial</td>
+<td><a href="#week-W74">W74</a></td>
+</tr>
+<tr>
+<td><a href="https://compneuro.neuromatch.io/tutorials/W1D2_ModelFitting/student/W1D2_Tutorial6.html">Neuromatch · Tutorial 6: Model Selection: Cross-validation</a><span data-search="" hidden=""></span></td>
+<td>Tutorial</td>
+<td><a href="#week-W47">W47</a>, <a href="#week-C11">C11</a></td>
+</tr>
+<tr>
+<td><a href="https://pythonot.github.io/auto_examples/gromov/plot_gromov.html">POT · Gromov-Wasserstein example</a><span data-search="" hidden=""></span></td>
+<td>Tutorial</td>
+<td><a href="#week-W77">W77</a>, <a href="#week-C02">C02</a></td>
+</tr>
+<tr>
+<td><a href="https://pythonot.github.io/auto_examples/unbalanced-partial/plot_partial_wass_and_gromov.html">POT · Partial Wasserstein and Gromov-Wasserstein example</a><span data-search="" hidden=""></span></td>
+<td>Tutorial</td>
+<td><a href="#week-B11">B11</a>, <a href="#week-C04">C04</a></td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="library-books-and-readings">Books and readings</h2>
+<div class="tablebox" tabindex="0"><table>
+<thead>
+<tr>
+<th>Source</th>
+<th>Credit or type</th>
+<th>Used in</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><a href="https://d2l.ai/chapter_attention/queries-keys-values.html">D2L · 10.1 Queries, Keys, and Values</a><span data-search="" hidden=""></span></td>
+<td>Reading</td>
+<td><a href="#week-W63">W63</a></td>
+</tr>
+<tr>
+<td><a href="https://d2l.ai/chapter_attention/attention-scoring.html">D2L · 10.2 Attention Scoring and Masking</a><span data-search="" hidden=""></span></td>
+<td>Reading</td>
+<td><a href="#week-W63">W63</a></td>
+</tr>
+<tr>
+<td><a href="https://d2l.ai/chapter_attention/multihead-attention.html">D2L · 10.3 Self-Attention and Multiple Heads</a><span data-search="" hidden=""></span></td>
+<td>Reading</td>
+<td><a href="#week-W64">W64</a></td>
+</tr>
+<tr>
+<td><a href="https://d2l.ai/chapter_transformers/transformer-block.html">D2L · 11.1 The Transformer Block</a><span data-search="" hidden=""></span></td>
+<td>Reading</td>
+<td><a href="#week-W64">W64</a>, <a href="#week-B08">B08</a></td>
+</tr>
+<tr>
+<td><a href="https://d2l.ai/chapter_linear-classification/softmax-regression.html">D2L · 3.1 Softmax Regression</a><span data-search="" hidden=""></span></td>
+<td>Reading</td>
+<td><a href="#week-W31">W31</a>, <a href="#week-W46">W46</a></td>
+</tr>
+<tr>
+<td><a href="https://d2l.ai/chapter_multilayer-perceptrons/mlp.html">D2L · 4.1 Multilayer Perceptrons</a><span data-search="" hidden=""></span></td>
+<td>Reading</td>
+<td><a href="#week-W61">W61</a></td>
+</tr>
+<tr>
+<td><a href="https://d2l.ai/chapter_multilayer-perceptrons/backprop.html">D2L · 4.3 Backpropagation</a><span data-search="" hidden=""></span></td>
+<td>Reading</td>
+<td><a href="#week-W61">W61</a></td>
+</tr>
+<tr>
+<td><a href="https://d2l.ai/chapter_recurrent-neural-networks/text-sequence.html">D2L · 8.2 From Text to Tokens</a><span data-search="" hidden=""></span></td>
+<td>Reading</td>
+<td><a href="#week-W62">W62</a></td>
+</tr>
+<tr>
+<td><a href="https://neuronaldynamics.epfl.ch/online/Ch1.S1.html">EPFL · 1.1 Elements of Neuronal Systems</a><span data-search="" hidden=""></span></td>
+<td>Reading</td>
+<td><a href="#week-W49">W49</a></td>
+</tr>
+<tr>
+<td><a href="https://neuronaldynamics.epfl.ch/online/Ch17.S1.html">EPFL · 17.1 Associations and memory</a><span data-search="" hidden=""></span></td>
+<td>Reading</td>
+<td><a href="#week-W56">W56</a></td>
+</tr>
+<tr>
+<td><a href="https://neuronaldynamics.epfl.ch/online/Ch17.S2.html">EPFL · 17.2 Hopfield Model</a><span data-search="" hidden=""></span></td>
+<td>Reading</td>
+<td><a href="#week-W54">W54</a></td>
+</tr>
+<tr>
+<td><a href="https://neuronaldynamics.epfl.ch/online/Ch3.S1.html">EPFL · 3.1 Synapses</a><span data-search="" hidden=""></span></td>
+<td>Reading</td>
+<td><a href="#week-W51">W51</a></td>
+</tr>
+<tr>
+<td><a href="https://neuronaldynamics.epfl.ch/online/Ch7.S2.html">EPFL · 7.2 Mean Firing Rate</a><span data-search="" hidden=""></span></td>
+<td>Reading</td>
+<td><a href="#week-W52">W52</a></td>
+</tr>
+<tr>
+<td><a href="https://fnst600.opened.ca/wp-content/uploads/sites/3247/2021/08/Saussure.pdf">Ferdinand de Saussure · Course in General Linguistics — Linguistic value</a><span data-search="" hidden=""></span> · <a href="https://fnst600.opened.ca/wp-content/uploads/sites/3247/2021/08/Saussure.pdf#page=8">p. 8</a></td>
+<td>Reading</td>
+<td><a href="#research-the-question">The question</a>, <a href="#week-W02">W02</a>, <a href="#week-A01">A01</a></td>
+</tr>
+<tr>
+<td><a href="https://openlab.citytech.cuny.edu/langecomd3504sp2020/files/2018/09/Saussure_GeneralLinguistics_exc.pdf">Ferdinand de Saussure · Course in General Linguistics — The linguistic sign</a><span data-search="" hidden=""></span></td>
+<td>Reading</td>
+<td><a href="#research-the-question">The question</a>, <a href="#week-W01">W01</a></td>
+</tr>
+<tr>
+<td><a href="https://neuronaldynamics.epfl.ch/online/index.html">Gerstner et al. · Neuronal Dynamics</a><span data-search="" hidden=""></span></td>
+<td>Book</td>
+<td>Further reading</td>
+</tr>
+<tr>
+<td><a href="https://www.hsph.harvard.edu/miguel-hernan/causal-inference-book/">Hernán &amp; Robins · Causal Inference: What If</a><span data-search="" hidden=""></span></td>
+<td>Book</td>
+<td><a href="#week-W70">W70</a>, <a href="#week-B07">B07</a></td>
+</tr>
+<tr>
+<td><a href="https://mml-book.github.io/">Mathematics for Machine Learning</a><span data-search="" hidden=""></span></td>
+<td>Book</td>
+<td><a href="#week-W14">W14</a>, <a href="#week-W67">W67</a>, <a href="#week-W74">W74</a>, <a href="#week-W75">W75</a>, <a href="#week-D04">D04</a></td>
+</tr>
+<tr>
+<td><a href="https://ocw.mit.edu/courses/18-05-introduction-to-probability-and-statistics-spring-2022/resources/mit18_05_s22_class10-prep-b_pdf/">MIT 18.05 · Class 10b Reading: Maximum Likelihood Estimates</a><span data-search="" hidden=""></span></td>
+<td>Reading</td>
+<td><a href="#week-W42">W42</a></td>
+</tr>
+<tr>
+<td><a href="https://ocw.mit.edu/courses/18-05-introduction-to-probability-and-statistics-spring-2022/resources/mit18_05_s22_class17-prep-b_pdf/">MIT 18.05 · Class 17b Reading: NHST I</a><span data-search="" hidden=""></span></td>
+<td>Reading</td>
+<td><a href="#week-W43">W43</a></td>
+</tr>
+<tr>
+<td><a href="https://ocw.mit.edu/courses/18-05-introduction-to-probability-and-statistics-spring-2022/resources/mit18_05_s22_class02-prep_pdf/">MIT 18.05 · Class 2 Reading: Probability: Terminology and Examples</a><span data-search="" hidden=""></span></td>
+<td>Reading</td>
+<td><a href="#week-W37">W37</a></td>
+</tr>
+<tr>
+<td><a href="https://ocw.mit.edu/courses/18-05-introduction-to-probability-and-statistics-spring-2022/resources/mit18_05_s22_class24-prep_pdf/">MIT 18.05 · Class 24 Reading: Bootstrap Confidence Intervals</a><span data-search="" hidden=""></span></td>
+<td>Reading</td>
+<td><a href="#week-W44">W44</a></td>
+</tr>
+<tr>
+<td><a href="https://ocw.mit.edu/courses/18-05-introduction-to-probability-and-statistics-spring-2022/resources/mit18_05_s22_class26-prep_pdf/">MIT 18.05 · Class 26 Reading: Linear Regression</a><span data-search="" hidden=""></span></td>
+<td>Reading</td>
+<td><a href="#week-W45">W45</a></td>
+</tr>
+<tr>
+<td><a href="https://ocw.mit.edu/courses/18-05-introduction-to-probability-and-statistics-spring-2022/resources/mit18_05_s22_class03-prep_pdf/">MIT 18.05 · Class 3 Reading: Conditional Probability, Independence, Bayes’ Theorem</a><span data-search="" hidden=""></span></td>
+<td>Reading</td>
+<td><a href="#week-W38">W38</a></td>
+</tr>
+<tr>
+<td><a href="https://ocw.mit.edu/courses/18-05-introduction-to-probability-and-statistics-spring-2022/resources/mit18_05_s22_class04-prep-b_pdf/">MIT 18.05 · Class 4b Reading: Expected Value of Discrete Random Variables</a><span data-search="" hidden=""></span></td>
+<td>Reading</td>
+<td><a href="#week-W39">W39</a></td>
+</tr>
+<tr>
+<td><a href="https://ocw.mit.edu/courses/18-05-introduction-to-probability-and-statistics-spring-2022/resources/mit18_05_s22_class05-prep-a_pdf/">MIT 18.05 · Class 5a Reading: Variance of Discrete Random Variables</a><span data-search="" hidden=""></span></td>
+<td>Reading</td>
+<td><a href="#week-W39">W39</a></td>
+</tr>
+<tr>
+<td><a href="https://ocw.mit.edu/courses/18-05-introduction-to-probability-and-statistics-spring-2022/resources/mit18_05_s22_class06-prep-b_pdf/">MIT 18.05 · Class 6b Reading: Central Limit Theorem</a><span data-search="" hidden=""></span></td>
+<td>Reading</td>
+<td><a href="#week-W40">W40</a></td>
+</tr>
+<tr>
+<td><a href="https://ocw.mit.edu/courses/18-05-introduction-to-probability-and-statistics-spring-2022/resources/mit18_05_s22_class07-prep-b_pdf/">MIT 18.05 · Class 7b Reading: Covariance and Correlation</a><span data-search="" hidden=""></span></td>
+<td>Reading</td>
+<td><a href="#week-W41">W41</a></td>
+</tr>
+<tr>
+<td><a href="https://courses.csail.mit.edu/6.042/spring18/mcs.pdf">MIT · Mathematics for Computer Science</a><span data-search="" hidden=""></span></td>
+<td>Book</td>
+<td><a href="#week-W09">W09</a>, <a href="#week-W73">W73</a>, <a href="#week-C01">C01</a></td>
+</tr>
+<tr>
+<td><a href="https://openstax.org/books/elementary-algebra-2e/pages/1-1-introduction-to-whole-numbers">OpenStax · 1.1 Introduction to Whole Numbers</a><span data-search="" hidden=""></span></td>
+<td>Reading</td>
+<td><a href="#start-placement-without-credentials">Placement without credentials</a>, <a href="#core-bridge-arithmetic-to-coordinates">Bridge</a></td>
+</tr>
+<tr>
+<td><a href="https://openstax.org/books/elementary-algebra-2e/pages/1-2-use-the-language-of-algebra">OpenStax · 1.2 Use the Language of Algebra</a><span data-search="" hidden=""></span></td>
+<td>Reading</td>
+<td><a href="#week-P01">P01</a></td>
+</tr>
+<tr>
+<td><a href="https://openstax.org/books/elementary-algebra-2e/pages/1-3-add-and-subtract-integers">OpenStax · 1.3 Add and Subtract Integers</a><span data-search="" hidden=""></span></td>
+<td>Reading</td>
+<td><a href="#week-P01">P01</a></td>
+</tr>
+<tr>
+<td><a href="https://openstax.org/books/elementary-algebra-2e/pages/1-4-multiply-and-divide-integers">OpenStax · 1.4 Multiply and Divide Integers</a><span data-search="" hidden=""></span></td>
+<td>Reading</td>
+<td><a href="#week-P01">P01</a></td>
+</tr>
+<tr>
+<td><a href="https://openstax.org/books/elementary-algebra-2e/pages/1-5-visualize-fractions">OpenStax · 1.5 Visualize Fractions</a><span data-search="" hidden=""></span></td>
+<td>Reading</td>
+<td><a href="#week-P02">P02</a></td>
+</tr>
+<tr>
+<td><a href="https://openstax.org/books/elementary-algebra-2e/pages/1-6-add-and-subtract-fractions">OpenStax · 1.6 Add and Subtract Fractions</a><span data-search="" hidden=""></span></td>
+<td>Reading</td>
+<td><a href="#week-P02">P02</a></td>
+</tr>
+<tr>
+<td><a href="https://openstax.org/books/elementary-algebra-2e/pages/1-7-decimals">OpenStax · 1.7 Decimals</a><span data-search="" hidden=""></span></td>
+<td>Reading</td>
+<td><a href="#week-P02">P02</a></td>
+</tr>
+<tr>
+<td><a href="https://openstax.org/books/elementary-algebra-2e/pages/preface">OpenStax · elementary algebra</a><span data-search="" hidden=""></span></td>
+<td>Reading</td>
+<td><a href="#week-P03">P03</a></td>
+</tr>
+<tr>
+<td><a href="https://openstax.org/books/college-algebra-2e/pages/6-key-concepts">OpenStax · Exponentials and logarithms</a><span data-search="" hidden=""></span></td>
+<td>Reading</td>
+<td><a href="#week-P06">P06</a>, <a href="#week-P08">P08</a>, <a href="#week-W27">W27</a></td>
+</tr>
+<tr>
+<td><a href="https://openstax.org/books/college-algebra-2e/pages/3-1-functions-and-function-notation">OpenStax · Functions</a><span data-search="" hidden=""></span></td>
+<td>Reading</td>
+<td><a href="#week-P04">P04</a></td>
+</tr>
+<tr>
+<td><a href="https://openstax.org/books/algebra-and-trigonometry-2e/pages/7-3-unit-circle">OpenStax · Unit circle</a><span data-search="" hidden=""></span></td>
+<td>Reading</td>
+<td><a href="#week-P07">P07</a></td>
+</tr>
+<tr>
+<td><a href="https://optimaltransport.github.io/book/">Peyré &amp; Cuturi · Computational Optimal Transport</a><span data-search="" hidden=""></span></td>
+<td>Book</td>
+<td><a href="#week-W76">W76</a>, <a href="#week-C02">C02</a></td>
+</tr>
+<tr>
+<td><a href="https://stacks.math.columbia.edu/tag/006S">The Stacks Project · 6.7 Sheaves</a><span data-search="" hidden=""></span></td>
+<td>Reading</td>
+<td><a href="#research-study-5-local-maps-topology-and-missing-distinctions">Study 5</a>, <a href="#week-W81">W81</a>, <a href="#week-C09">C09</a></td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="library-exercises">Exercises</h2>
+<div class="tablebox" tabindex="0"><table>
+<thead>
+<tr>
+<th>Source</th>
+<th>Credit or type</th>
+<th>Used in</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><a href="https://cs50.harvard.edu/python/psets/0/">CS50P set 0</a><span data-search="" hidden=""></span></td>
+<td>Practice</td>
+<td><a href="#week-W01">W01</a></td>
+</tr>
+<tr>
+<td><a href="https://cs50.harvard.edu/python/psets/1/">CS50P set 1</a><span data-search="" hidden=""></span></td>
+<td>Practice</td>
+<td><a href="#week-W02">W02</a></td>
+</tr>
+<tr>
+<td><a href="https://cs50.harvard.edu/python/psets/2/">CS50P set 2</a><span data-search="" hidden=""></span></td>
+<td>Practice</td>
+<td><a href="#week-W03">W03</a></td>
+</tr>
+<tr>
+<td><a href="https://cs50.harvard.edu/python/psets/5/">CS50P set 5</a><span data-search="" hidden=""></span></td>
+<td>Practice</td>
+<td><a href="#week-W07">W07</a></td>
+</tr>
+<tr>
+<td><a href="https://cs50.harvard.edu/python/psets/6/">CS50P set 6</a><span data-search="" hidden=""></span></td>
+<td>Practice</td>
+<td><a href="#week-W08">W08</a></td>
+</tr>
+<tr>
+<td><a href="https://ocw.mit.edu/courses/18-01sc-single-variable-calculus-fall-2010/pages/1.-differentiation/part-a-definition-and-basic-rules/problem-set-1/">MIT 18.01SC · Problem Set 1</a><span data-search="" hidden=""></span></td>
+<td>Practice</td>
+<td><a href="#week-W26">W26</a></td>
+</tr>
+<tr>
+<td><a href="https://ocw.mit.edu/courses/18-05-introduction-to-probability-and-statistics-spring-2022/resources/mit18_05_s22_class11_pset_pdf/">MIT 18.05 · Class 11 In-class Problems</a><span data-search="" hidden=""></span></td>
+<td>Practice</td>
+<td><a href="#week-W42">W42</a></td>
+</tr>
+<tr>
+<td><a href="https://ocw.mit.edu/courses/18-05-introduction-to-probability-and-statistics-spring-2022/resources/mit18_05_s22_class18_pset_pdf/">MIT 18.05 · Class 18 In-class Problems</a><span data-search="" hidden=""></span></td>
+<td>Practice</td>
+<td><a href="#week-W43">W43</a></td>
+</tr>
+<tr>
+<td><a href="https://ocw.mit.edu/courses/18-05-introduction-to-probability-and-statistics-spring-2022/resources/mit18_05_s22_class02_pset_pdf/">MIT 18.05 · Class 2 In-class Problems</a><span data-search="" hidden=""></span></td>
+<td>Practice</td>
+<td><a href="#week-W37">W37</a></td>
+</tr>
+<tr>
+<td><a href="https://ocw.mit.edu/courses/18-05-introduction-to-probability-and-statistics-spring-2022/resources/mit18_05_s22_class24_pset_pdf/">MIT 18.05 · Class 24 In-class Problems</a><span data-search="" hidden=""></span></td>
+<td>Practice</td>
+<td><a href="#week-W44">W44</a>, <a href="#week-A11">A11</a></td>
+</tr>
+<tr>
+<td><a href="https://ocw.mit.edu/courses/18-05-introduction-to-probability-and-statistics-spring-2022/resources/mit18_05_s22_class26_pset_pdf/">MIT 18.05 · Class 26 In-class Problems</a><span data-search="" hidden=""></span></td>
+<td>Practice</td>
+<td><a href="#week-W45">W45</a></td>
+</tr>
+<tr>
+<td><a href="https://ocw.mit.edu/courses/18-05-introduction-to-probability-and-statistics-spring-2022/resources/mit18_05_s22_class03_pset_pdf/">MIT 18.05 · Class 3 In-class Problems</a><span data-search="" hidden=""></span></td>
+<td>Practice</td>
+<td><a href="#week-W38">W38</a></td>
+</tr>
+<tr>
+<td><a href="https://ocw.mit.edu/courses/18-05-introduction-to-probability-and-statistics-spring-2022/resources/mit18_05_s22_class04_pset_pdf/">MIT 18.05 · Class 4 In-class Problems</a><span data-search="" hidden=""></span></td>
+<td>Practice</td>
+<td><a href="#week-W39">W39</a></td>
+</tr>
+<tr>
+<td><a href="https://ocw.mit.edu/courses/18-05-introduction-to-probability-and-statistics-spring-2022/resources/mit18_05_s22_class06b_pset_pdf/">MIT 18.05 · Class 6b In-class Problems</a><span data-search="" hidden=""></span></td>
+<td>Practice</td>
+<td><a href="#week-W40">W40</a></td>
+</tr>
+<tr>
+<td><a href="https://ocw.mit.edu/courses/18-05-introduction-to-probability-and-statistics-spring-2022/resources/mit18_05_s22_class07_pset_pdf/">MIT 18.05 · Class 7 In-class Problems</a><span data-search="" hidden=""></span></td>
+<td>Practice</td>
+<td><a href="#week-W41">W41</a></td>
+</tr>
+<tr>
+<td><a href="https://ocw.mit.edu/courses/24-900-introduction-to-linguistics-spring-2022/pages/problem-set-4/">MIT 24.900 · Problem Set 4</a><span data-search="" hidden=""></span></td>
+<td>Practice</td>
+<td><a href="#week-W12">W12</a></td>
+</tr>
+<tr>
+<td><a href="https://ocw.mit.edu/courses/9-40-introduction-to-neural-computation-spring-2018/resources/mit9_40s18_pset2/">MIT 9.40 · Problem set 2 (ZIP)</a><span data-search="" hidden=""></span></td>
+<td>Practice</td>
+<td><a href="#week-W50">W50</a></td>
+</tr>
+<tr>
+<td><a href="https://ocw.mit.edu/courses/9-40-introduction-to-neural-computation-spring-2018/resources/mit9_40s18_pset3/">MIT 9.40 · Problem set 3</a><span data-search="" hidden=""></span></td>
+<td>Practice</td>
+<td><a href="#week-W51">W51</a></td>
+</tr>
+<tr>
+<td><a href="https://ocw.mit.edu/courses/9-40-introduction-to-neural-computation-spring-2018/resources/mit9_40s18_pset7/">MIT 9.40 · Problem set 7 (ZIP)</a><span data-search="" hidden=""></span></td>
+<td>Practice</td>
+<td><a href="#week-W60">W60</a></td>
+</tr>
+<tr>
+<td><a href="https://openstax.org/books/elementary-algebra-2e/pages/1-practice-test">OpenStax · Ch 1 practice test</a><span data-search="" hidden=""></span></td>
+<td>Practice</td>
+<td><a href="#week-P02">P02</a></td>
+</tr>
+<tr>
+<td><a href="https://openstax.org/books/elementary-algebra-2e/pages/2-practice-test">OpenStax · Ch 2 practice test</a><span data-search="" hidden=""></span></td>
+<td>Practice</td>
+<td><a href="#week-P03">P03</a></td>
+</tr>
+<tr>
+<td><a href="https://openstax.org/books/elementary-algebra-2e/pages/4-practice-test">OpenStax · Ch 4 practice test</a><span data-search="" hidden=""></span></td>
+<td>Practice</td>
+<td><a href="#week-P04">P04</a>, <a href="#week-P08">P08</a></td>
+</tr>
+<tr>
+<td><a href="https://openstax.org/books/elementary-algebra-2e/pages/5-practice-test">OpenStax · Ch 5 practice test</a><span data-search="" hidden=""></span></td>
+<td>Practice</td>
+<td><a href="#week-P05">P05</a></td>
+</tr>
+<tr>
+<td><a href="https://openstax.org/books/elementary-algebra-2e/pages/6-practice-test">OpenStax · Ch 6 practice test</a><span data-search="" hidden=""></span></td>
+<td>Practice</td>
+<td><a href="#week-P06">P06</a></td>
+</tr>
+<tr>
+<td><a href="https://openstax.org/books/elementary-algebra-2e/pages/8-practice-test">OpenStax · Ch 8 practice test</a><span data-search="" hidden=""></span></td>
+<td>Practice</td>
+<td><a href="#week-P05">P05</a></td>
+</tr>
+<tr>
+<td><a href="https://openstax.org/books/elementary-algebra-2e/pages/9-practice-test">OpenStax · Ch 9 practice test</a><span data-search="" hidden=""></span></td>
+<td>Practice</td>
+<td><a href="#week-P08">P08</a></td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="library-data-models-and-code">Data, models and code</h2>
+<div class="tablebox" tabindex="0"><table>
+<thead>
+<tr>
+<th>Source</th>
+<th>Credit or type</th>
+<th>Used in</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><a href="https://huggingface.co/google-bert/bert-base-uncased">BERT base, uncased</a><span data-search="" hidden=""></span></td>
+<td>Model</td>
+<td><a href="#research-study-1-from-geometry-to-translation">Study 1</a>, <a href="#week-W65">W65</a></td>
+</tr>
+<tr>
+<td><a href="https://github.com/Jun-Nagai-Lab/Dewa-et-al">Dewa et al. · analysis code</a><span data-search="" hidden=""></span></td>
+<td>Code</td>
+<td><a href="#research-evidence-ledger">Evidence ledger</a></td>
+</tr>
+<tr>
+<td><a href="https://huggingface.co/distilbert/distilbert-base-uncased">DistilBERT base, uncased</a><span data-search="" hidden=""></span></td>
+<td>Model</td>
+<td><a href="#research-study-1-from-geometry-to-translation">Study 1</a>, <a href="#week-W65">W65</a></td>
+</tr>
+<tr>
+<td><a href="https://github.com/hassonlab/247-plotting/blob/main/scripts/tfspaper_zeroshot.ipynb">Goldstein et al. · Notebook for the geometry of word representations</a><span data-search="" hidden=""></span></td>
+<td>Code</td>
+<td><a href="#research-study-3-translation-across-people-and-measurement-systems">Study 3</a>, <a href="#week-A05">A05</a>, <a href="#labs-replication-briefs">Replication briefs</a></td>
+</tr>
+<tr>
+<td><a href="https://zenodo.org/records/10658831">Goldstein · Source data for figures on brain and contextual embeddings</a><span data-search="doi:10.5281/zenodo.10658831 " hidden=""></span> · <a href="https://api.datacite.org/dois/10.5281/zenodo.10658831">DataCite record</a></td>
+<td>Data</td>
+<td><a href="#research-evidence-ledger">Evidence ledger</a>, <a href="#research-study-3-translation-across-people-and-measurement-systems">Study 3</a>, <a href="#week-W71">W71</a>, <a href="#week-A05">A05</a>, <a href="#week-A06">A06</a>, <a href="#labs-replication-briefs">Replication briefs</a></td>
+</tr>
+<tr>
+<td><a href="https://github.com/kozleo/naam">Kozachkov, Slotine &amp; Krotov · Neuron–astrocyte associative memory code</a><span data-search="" hidden=""></span></td>
+<td>Code</td>
+<td><a href="#research-evidence-ledger">Evidence ledger</a>, <a href="#week-D02">D02</a>, <a href="#week-D05">D05</a>, <a href="#labs-replication-briefs">Replication briefs</a></td>
+</tr>
+<tr>
+<td><a href="https://github.com/OpenNeuroDatasets/ds002345">Narratives data and terms</a><span data-search="" hidden=""></span></td>
+<td>Data</td>
+<td><a href="#research-study-3-translation-across-people-and-measurement-systems">Study 3</a>, <a href="#week-A08">A08</a></td>
+</tr>
+<tr>
+<td><a href="https://osf.io/ymndq/">Nielsen &amp; Christiansen · Study materials, data and code</a><span data-search="" hidden=""></span></td>
+<td>Data</td>
+<td>Further reading</td>
+</tr>
+<tr>
+<td><a href="https://pilehvar.github.io/wic/package/WiC_dataset.zip">WiC v1.0 archive</a><span data-search="" hidden=""></span></td>
+<td>Data</td>
+<td><a href="#lab-02">Lab 02</a></td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="library-guides-and-documentation">Guides and documentation</h2>
+<div class="tablebox" tabindex="0"><table>
+<thead>
+<tr>
+<th>Source</th>
+<th>Credit or type</th>
+<th>Used in</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><a href="https://scikit-learn.org/stable/modules/cross_validation.html">Group cross-validation</a><span data-search="" hidden=""></span></td>
+<td>Guide</td>
+<td><a href="#research-study-0-build-a-benchmark-that-can-expose-failure">Study 0</a>, <a href="#week-W47">W47</a>, <a href="#week-A03">A03</a>, <a href="#week-C99">C99</a></td>
+</tr>
+<tr>
+<td><a href="https://gudhi.inria.fr/python/latest/rips_complex_user.html">GUDHI · Rips complex user manual</a><span data-search="" hidden=""></span></td>
+<td>Guide</td>
+<td><a href="#week-W80">W80</a>, <a href="#week-C06">C06</a></td>
+</tr>
+<tr>
+<td><a href="https://gudhi.inria.fr/python/latest/simplex_tree_user.html">GUDHI · Simplex tree user manual</a><span data-search="" hidden=""></span></td>
+<td>Guide</td>
+<td><a href="#week-W79">W79</a></td>
+</tr>
+<tr>
+<td><a href="https://ocw.mit.edu/courses/18-05-introduction-to-probability-and-statistics-spring-2022/pages/classes-reading-and-in-class-materials/">MIT 18.05 · classes and solutions</a><span data-search="" hidden=""></span></td>
+<td>Guide</td>
+<td><a href="#core-term-4-probability-inference-and-predictive-models">Term 4 overview</a>, <a href="#week-W48">W48</a></td>
+</tr>
+<tr>
+<td><a href="https://ocw.mit.edu/courses/18-06sc-linear-algebra-fall-2011/pages/resource-index/">MIT 18.06SC · resource index</a><span data-search="" hidden=""></span></td>
+<td>Guide</td>
+<td><a href="#week-W24">W24</a></td>
+</tr>
+<tr>
+<td><a href="https://snastase.github.io/datasets/ds002345">Nastase et al. · Narratives dataset guide</a><span data-search="" hidden=""></span></td>
+<td>Guide</td>
+<td><a href="#research-study-3-translation-across-people-and-measurement-systems">Study 3</a>, <a href="#week-A07">A07</a></td>
+</tr>
+<tr>
+<td><a href="https://numpy.org/doc/stable/user/absolute_beginners.html">NumPy · absolute basics</a><span data-search="" hidden=""></span></td>
+<td>Guide</td>
+<td><a href="#week-W13">W13</a></td>
+</tr>
+<tr>
+<td><a href="https://www.cos.io/initiatives/prereg">OSF · Preregistration</a><span data-search="" hidden=""></span></td>
+<td>Guide</td>
+<td><a href="#research-reproducibility-contract">Reproducibility contract</a>, <a href="#week-W09">W09</a>, <a href="#week-W48">W48</a>, <a href="#week-C100">C100</a></td>
+</tr>
+<tr>
+<td><a href="https://www.python.org/about/gettingstarted/">Python for beginners</a><span data-search="" hidden=""></span></td>
+<td>Guide</td>
+<td><a href="#labs-run-your-first-lab">Run your first lab</a></td>
+</tr>
+<tr>
+<td><a href="https://scikit-learn.org/stable/common_pitfalls.html">Scikit-learn · Leakage</a><span data-search="" hidden=""></span></td>
+<td>Guide</td>
+<td><a href="#research-reproducibility-contract">Reproducibility contract</a>, <a href="#week-W10">W10</a>, <a href="#week-W47">W47</a>, <a href="#week-W65">W65</a>, <a href="#week-B10">B10</a>, <a href="#week-C102">C102</a></td>
+</tr>
+<tr>
+<td><a href="https://pilehvar.github.io/wic/">WiC data and paper</a><span data-search="" hidden=""></span></td>
+<td>Guide</td>
+<td><a href="#research-study-0-build-a-benchmark-that-can-expose-failure">Study 0</a>, <a href="#week-W06">W06</a>, <a href="#week-W10">W10</a>, <a href="#week-W12">W12</a>, <a href="#week-A02">A02</a>, <a href="#week-A12">A12</a>, <a href="#week-B09">B09</a>, <a href="#lab-02">Lab 02</a>, <a href="#labs-replication-briefs">Replication briefs</a></td>
+</tr>
+</tbody>
+</table></div><p class="return"><a href="#contents">Contents ↑</a></p></article><article><h1 id="answers">Answer book and reference runs</h1>
 <h2 id="answers-placement-key">Placement key</h2>
 <ol>
 <li>−7. Multiply before addition.</li>
@@ -2529,5 +3756,50 @@ scrambled [0.604 0.687]
 generic [0.626 0.671]
 </code></pre><p class="return"><a href="#contents">Contents ↑</a></p></article></main>
 </div>
+<script>// Search stays in the browser, including when the reader is opened offline.
+(() => {
+  const library = document.getElementById('library').closest('article');
+  const search = library.querySelector('input[type=search]');
+  const result = library.querySelector('output');
+  const blocks = Array.from(library.querySelectorAll('h2,h3,.tablebox'));
+  const rows = Array.from(library.querySelectorAll('tbody tr'));
+  const normal = text => text.toLowerCase().normalize('NFD').replace(/\p{M}/gu, '');
+  const texts = rows.map(row => {
+    const fields = row.querySelector('[data-search]')?.dataset.search || '';
+    return normal(row.textContent + ' ' + fields);
+  });
+  function filter() {
+    const terms = normal(search.value).split(/\s+/).filter(Boolean);
+    let count = 0;
+    rows.forEach((row, i) => {
+      row.hidden = !terms.every(term => texts[i].includes(term));
+      if (!row.hidden) count++;
+    });
+    let topicVisible = false, sectionVisible = false;
+    for (let i = blocks.length - 1; i >= 0; i--) {
+      const el = blocks[i];
+      if (el.tagName === 'H2') {
+        el.hidden = !sectionVisible;
+        sectionVisible = false;
+      } else if (el.tagName === 'H3') {
+        el.hidden = !topicVisible;
+      } else {
+        topicVisible = !!el.querySelector('tbody tr:not([hidden])');
+        el.hidden = !topicVisible;
+        sectionVisible ||= topicVisible;
+      }
+    }
+    result.textContent = count + ' of ' + rows.length + ' resources';
+  }
+  search.addEventListener('input', filter);
+  library.querySelector('button').addEventListener('click', () => {
+    search.value = '';
+    filter();
+    search.focus();
+  });
+  library.querySelector('.search').hidden = false;
+  filter();
+})();
+</script>
 </body>
 </html>

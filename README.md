@@ -6,6 +6,10 @@ Consider the word *bank*. A cue about ducks should favour a riverbank. A cue abo
 
 This repository contains a [research programme](research/programme.md), a course for independent study and 13 Python labs. It connects Saussure’s account of linguistic value with associative memory, representational geometry and neural dynamics. The studies are proposals. The labs illustrate tests and failure modes using synthetic examples and one published lexical benchmark.
 
+## [Resource library](resources/README.md)
+
+Browse papers, lectures, books, worked examples, data and code in one place. Follow a week code back to its lesson. The offline reader can search by title, author or week. The [catalogue](resources/catalog.jsonld) and [ordered reading lists](resources/reading-lists.jsonld) are available as JSON-LD.
+
 ## Start here
 
 - **Explore the idea.** [Download the ZIP](https://github.com/bananawalnut/memory-and-meaning/archive/refs/heads/main.zip), unpack it and open `reader/index.html` locally. Choose **Four experiments** to rotate a memory space, reshape a convex hull, change the overlap of three memories or flip a spin. The reader works offline. Linked papers and datasets require a connection.
@@ -39,7 +43,7 @@ Compare the paired and shuffled rows for a rotation. The distance correlations a
 
 ## Edit and rebuild the reader
 
-The Markdown in `research/` and `course/`, the scripts in `labs/`, the interactive fragments in `figures/` and the stylesheet in `tools/` are the source files. After editing them, use the virtual environment above.
+The [catalogue](resources/catalog.jsonld), the Markdown in `research/` and `course/`, the scripts in `labs/`, the interactive fragments in `figures/` and the reader code in `tools/` are the source files. After editing them, use the virtual environment above.
 
 ```sh
 .venv/bin/python -m pip install -r tools/requirements.txt
@@ -47,4 +51,4 @@ The Markdown in `research/` and `course/`, the scripts in `labs/`, the interacti
 .venv/bin/python tools/build_reader.py --check
 ```
 
-The build matches lessons to their answers, embeds lab code and figures and checks the internal links. Commit the regenerated `reader/index.html` alongside the sources. Keep downloaded datasets, personal notes and unpublished participant material outside the repository.
+The build matches lessons to their answers, embeds lab code and figures and checks the internal links. Commit the regenerated library, reading lists and `reader/index.html` alongside the sources. See [maintaining the library](tools/README.md). Keep downloaded datasets, personal notes and unpublished participant material outside the repository.

@@ -7,6 +7,8 @@ from pathlib import Path
 import markdown
 from bs4 import BeautifulSoup, Comment
 
+from library import build_library, slug
+
 ROOT = Path(__file__).resolve().parents[1]
 OUTPUT = ROOT / "reader/index.html"
 CHAPTERS = [
@@ -16,6 +18,7 @@ CHAPTERS = [
     ("core", "Weekly syllabus", "course/common-core.md"),
     ("studios", "Studios & capstone", "course/studios-and-capstone.md"),
     ("labs", "Practical guide", "course/practical-guide.md"),
+    ("library", "Resource library", "resources/README.md"),
     ("answers", "Answer book", "course/answer-book.md"),
 ]
 
@@ -73,16 +76,15 @@ def add_figures(doc):
             comment.replace_with(fragment(f"<figure>{source}</figure>"))
 
 
-def chapter(section, name, path, answers):
+def chapter(section, name, path, answers, library):
     doc = fragment(markdown.markdown(
-        read(path), extensions=["tables", "fenced_code", "sane_lists"]
+        library if section == "library" else read(path), extensions=["tables", "fenced_code", "sane_lists"]
     ))
     doc.h1["id"] = section
     links = [f'<a class="mainlink" href="#{section}">{escape(name)}</a>']
     for heading in doc.find_all("h2"):
         text = heading.get_text()
-        slug = re.sub(r"[^a-z0-9]+", "-", text.lower()).strip("-")
-        heading["id"] = f"{section}-{slug}"
+        heading["id"] = f"{section}-{slug(text)}"
         if section not in ("start", "answers"):
             if section == "core" and text.startswith("Term"):
                 text = text.split(" · ")[-1]
@@ -101,7 +103,15 @@ def chapter(section, name, path, answers):
         doc.h1.insert_after(fragment(
             '<div class="feature"><a href="#research">Research questions</a>'
             '<a href="#figures">Four experiments</a><a href="#core">Start the course</a>'
-            '<a href="#labs">Run a lab</a></div>'
+            '<a href="#labs">Run a lab</a>'
+            '<a href="#library">Resource library</a></div>'
+        ))
+    if section == "library":
+        doc.h1.insert_after(fragment(
+            '<div class="search" hidden><label for="find-work">Search the library</label>'
+            '<input id="find-work" type="search" placeholder="Title, author or week code">'
+            '<button type="button">Clear</button><output for="find-work" aria-live="polite">'
+            '</output></div>'
         ))
     if section == "figures":
         add_figures(doc)
@@ -125,7 +135,8 @@ def build():
     answers = dict(pairs)
     if len(answers) != len(pairs):
         raise ValueError("Duplicate answer keys")
-    nav, articles = zip(*(chapter(*item, answers) for item in CHAPTERS))
+    library, outputs = build_library(ROOT, CHAPTERS)
+    nav, articles = zip(*(chapter(*item, answers, library) for item in CHAPTERS))
     if answers:
         raise ValueError(f"Unused answers: {list(answers)}")
     html = f"""<!doctype html>
@@ -144,6 +155,7 @@ def build():
 </nav>
 <main>{"".join(articles)}</main>
 </div>
+<script>{read("tools/library.js")}</script>
 </body>
 </html>
 """
@@ -157,19 +169,21 @@ def build():
     for selector, count in [("h3.lesson", 152), ("details.source", 13), ("figure", 4)]:
         if len(doc.select(selector)) != count:
             raise ValueError(f"Expected {count} elements matching {selector}")
-    return html
+    outputs[OUTPUT] = html
+    return outputs
 
 
 if __name__ == "__main__":
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--check", action="store_true", help="Verify the checked-in edition")
     args = parser.parse_args()
-    result = build()
-    if args.check:
-        if not OUTPUT.exists() or read(OUTPUT) != result:
-            raise SystemExit("Reader is out of date. Run tools/build_reader.py.")
-        print("Reader is current.")
-    else:
-        OUTPUT.parent.mkdir(exist_ok=True)
-        OUTPUT.write_text(result, encoding="utf-8", newline="\n")
-        print("Built reader/index.html")
+    for path, content in build().items():
+        target = path.relative_to(ROOT)
+        if args.check:
+            if not path.exists() or read(path) != content:
+                raise SystemExit(f"{target} is out of date. Run tools/build_reader.py.")
+            print(f"Verified {target}")
+        else:
+            path.parent.mkdir(exist_ok=True)
+            path.write_text(content, encoding="utf-8", newline="\n")
+            print(f"Built {target}")

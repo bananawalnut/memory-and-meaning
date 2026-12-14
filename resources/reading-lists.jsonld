@@ -1,0 +1,3932 @@
+{
+  "@context": {
+    "@vocab": "https://schema.org/",
+    "url": {
+      "@type": "@id"
+    },
+    "sameAs": {
+      "@type": "@id"
+    }
+  },
+  "@graph": [
+    {
+      "@id": "https://github.com/bananawalnut/memory-and-meaning#list-start-placement-without-credentials",
+      "@type": "ItemList",
+      "name": "Start here · Placement without credentials",
+      "url": "https://github.com/bananawalnut/memory-and-meaning/blob/main/course/start-here.md#placement-without-credentials",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "item": {
+            "@id": "https://github.com/bananawalnut/memory-and-meaning#ref-0151"
+          }
+        }
+      ]
+    },
+    {
+      "@id": "https://github.com/bananawalnut/memory-and-meaning#list-research-the-question",
+      "@type": "ItemList",
+      "name": "Research programme · The question",
+      "url": "https://github.com/bananawalnut/memory-and-meaning/blob/main/research/programme.md#the-question",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "item": {
+            "@id": "https://github.com/bananawalnut/memory-and-meaning#ref-0147"
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "item": {
+            "@id": "https://github.com/bananawalnut/memory-and-meaning#ref-0049"
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "item": {
+            "@id": "https://github.com/bananawalnut/memory-and-meaning#ref-0192"
+          }
+        }
+      ]
+    },
+    {
+      "@id": "https://github.com/bananawalnut/memory-and-meaning#list-research-mathematical-model-and-testable-alternatives",
+      "@type": "ItemList",
+      "name": "Research programme · Mathematical model and testable alternatives",
+      "url": "https://github.com/bananawalnut/memory-and-meaning/blob/main/research/programme.md#mathematical-model-and-testable-alternatives",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "item": {
+            "@id": "https://github.com/bananawalnut/memory-and-meaning#ref-0010"
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "item": {
+            "@id": "https://github.com/bananawalnut/memory-and-meaning#ref-0006"
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "item": {
+            "@id": "https://github.com/bananawalnut/memory-and-meaning#ref-0002"
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 4,
+          "item": {
+            "@id": "https://github.com/bananawalnut/memory-and-meaning#ref-0009"
+          }
+        }
+      ]
+    },
+    {
+      "@id": "https://github.com/bananawalnut/memory-and-meaning#list-research-evidence-ledger",
+      "@type": "ItemList",
+      "name": "Research programme · Evidence ledger",
+      "url": "https://github.com/bananawalnut/memory-and-meaning/blob/main/research/programme.md#evidence-ledger",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "item": {
+            "@id": "https://github.com/bananawalnut/memory-and-meaning#ref-0177"
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "item": {
+            "@id": "https://github.com/bananawalnut/memory-and-meaning#ref-0058"
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "item": {
+            "@id": "https://github.com/bananawalnut/memory-and-meaning#ref-0001"
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 4,
+          "item": {
+            "@id": "https://github.com/bananawalnut/memory-and-meaning#ref-0171"
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 5,
+          "item": {
+            "@id": "https://github.com/bananawalnut/memory-and-meaning#ref-0198"
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 6,
+          "item": {
+            "@id": "https://github.com/bananawalnut/memory-and-meaning#ref-0173"
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 7,
+          "item": {
+            "@id": "https://github.com/bananawalnut/memory-and-meaning#ref-0174"
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 8,
+          "item": {
+            "@id": "https://github.com/bananawalnut/memory-and-meaning#ref-0196"
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 9,
+          "item": {
+            "@id": "https://github.com/bananawalnut/memory-and-meaning#ref-0167"
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 10,
+          "item": {
+            "@id": "https://github.com/bananawalnut/memory-and-meaning#ref-0179"
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 11,
+          "item": {
+            "@id": "https://github.com/bananawalnut/memory-and-meaning#ref-0175"
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 12,
+          "item": {
+            "@id": "https://github.com/bananawalnut/memory-and-meaning#ref-0053"
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 13,
+          "item": {
+            "@id": "https://github.com/bananawalnut/memory-and-meaning#ref-0193"
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 14,
+          "item": {
+            "@id": "https://github.com/bananawalnut/memory-and-meaning#ref-0194"
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 15,
+          "item": {
+            "@id": "https://github.com/bananawalnut/memory-and-meaning#ref-0050"
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 16,
+          "item": {
+            "@id": "https://github.com/bananawalnut/memory-and-meaning#ref-0172"
+          }
+        }
+      ]
+    },
+    {
+      "@id": "https://github.com/bananawalnut/memory-and-meaning#list-research-study-0-build-a-benchmark-that-can-expose-failure",
+      "@type": "ItemList",
+      "name": "Research programme · Study 0 · Build a benchmark that can expose failure",
+      "url": "https://github.com/bananawalnut/memory-and-meaning/blob/main/research/programme.md#study-0--build-a-benchmark-that-can-expose-failure",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "item": {
+            "@id": "https://github.com/bananawalnut/memory-and-meaning#ref-0168"
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "item": {
+            "@id": "https://github.com/bananawalnut/memory-and-meaning#ref-0005"
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "item": {
+            "@id": "https://github.com/bananawalnut/memory-and-meaning#ref-0184"
+          }
+        }
+      ]
+    },
+    {
+      "@id": "https://github.com/bananawalnut/memory-and-meaning#list-research-study-1-from-geometry-to-translation",
+      "@type": "ItemList",
+      "name": "Research programme · Study 1 · From geometry to translation",
+      "url": "https://github.com/bananawalnut/memory-and-meaning/blob/main/research/programme.md#study-1--from-geometry-to-translation",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "item": {
+            "@id": "https://github.com/bananawalnut/memory-and-meaning#ref-0057"
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "item": {
+            "@id": "https://github.com/bananawalnut/memory-and-meaning#ref-0056"
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "item": {
+            "@id": "https://github.com/bananawalnut/memory-and-meaning#ref-0189"
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 4,
+          "item": {
+            "@id": "https://github.com/bananawalnut/memory-and-meaning#ref-0008"
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 5,
+          "item": {
+            "@id": "https://github.com/bananawalnut/memory-and-meaning#ref-0178"
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 6,
+          "item": {
+            "@id": "https://github.com/bananawalnut/memory-and-meaning#ref-0170"
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 7,
+          "item": {
+            "@id": "https://github.com/bananawalnut/memory-and-meaning#ref-0180"
+          }
+        }
+      ]
+    },
+    {
+      "@id": "https://github.com/bananawalnut/memory-and-meaning#list-research-study-2-retrieval-trajectories-and-causal-tests",
+      "@type": "ItemList",
+      "name": "Research programme · Study 2 · Retrieval, trajectories and causal tests",
+      "url": "https://github.com/bananawalnut/memory-and-meaning/blob/main/research/programme.md#study-2--retrieval-trajectories-and-causal-tests",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "item": {
+            "@id": "https://github.com/bananawalnut/memory-and-meaning#ref-0167"
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "item": {
+            "@id": "https://github.com/bananawalnut/memory-and-meaning#ref-0179"
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "item": {
+            "@id": "https://github.com/bananawalnut/memory-and-meaning#ref-0009"
+          }
+        }
+      ]
+    },
+    {
+      "@id": "https://github.com/bananawalnut/memory-and-meaning#list-research-study-3-translation-across-people-and-measurement-systems",
+      "@type": "ItemList",
+      "name": "Research programme · Study 3 · Translation across people and measurement systems",
+      "url": "https://github.com/bananawalnut/memory-and-meaning/blob/main/research/programme.md#study-3--translation-across-people-and-measurement-systems",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "item": {
+            "@id": "https://github.com/bananawalnut/memory-and-meaning#ref-0198"
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "item": {
+            "@id": "https://github.com/bananawalnut/memory-and-meaning#ref-0171"
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "item": {
+            "@id": "https://github.com/bananawalnut/memory-and-meaning#ref-0052"
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 4,
+          "item": {
+            "@id": "https://github.com/bananawalnut/memory-and-meaning#ref-0051"
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 5,
+          "item": {
+            "@id": "https://github.com/bananawalnut/memory-and-meaning#ref-0185"
+          }
+        }
+      ]
+    },
+    {
+      "@id": "https://github.com/bananawalnut/memory-and-meaning#list-research-study-4-does-coupled-state-change-what-can-be-translated",
+      "@type": "ItemList",
+      "name": "Research programme · Study 4 · Does coupled state change what can be translated?",
+      "url": "https://github.com/bananawalnut/memory-and-meaning/blob/main/research/programme.md#study-4--does-coupled-state-change-what-can-be-translated",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "item": {
+            "@id": "https://github.com/bananawalnut/memory-and-meaning#ref-0175"
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "item": {
+            "@id": "https://github.com/bananawalnut/memory-and-meaning#ref-0172"
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "item": {
+            "@id": "https://github.com/bananawalnut/memory-and-meaning#ref-0193"
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 4,
+          "item": {
+            "@id": "https://github.com/bananawalnut/memory-and-meaning#ref-0194"
+          }
+        }
+      ]
+    },
+    {
+      "@id": "https://github.com/bananawalnut/memory-and-meaning#list-research-study-5-local-maps-topology-and-missing-distinctions",
+      "@type": "ItemList",
+      "name": "Research programme · Study 5 · Local maps, topology and missing distinctions",
+      "url": "https://github.com/bananawalnut/memory-and-meaning/blob/main/research/programme.md#study-5--local-maps-topology-and-missing-distinctions",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "item": {
+            "@id": "https://github.com/bananawalnut/memory-and-meaning#ref-0186"
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "item": {
+            "@id": "https://github.com/bananawalnut/memory-and-meaning#ref-0004"
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "item": {
+            "@id": "https://github.com/bananawalnut/memory-and-meaning#ref-0003"
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 4,
+          "item": {
+            "@id": "https://github.com/bananawalnut/memory-and-meaning#ref-0007"
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 5,
+          "item": {
+            "@id": "https://github.com/bananawalnut/memory-and-meaning#ref-0176"
+          }
+        }
+      ]
+    },
+    {
+      "@id": "https://github.com/bananawalnut/memory-and-meaning#list-research-reproducibility-contract",
+      "@type": "ItemList",
+      "name": "Research programme · Reproducibility contract",
+      "url": "https://github.com/bananawalnut/memory-and-meaning/blob/main/research/programme.md#reproducibility-contract",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "item": {
+            "@id": "https://github.com/bananawalnut/memory-and-meaning#ref-0188"
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "item": {
+            "@id": "https://github.com/bananawalnut/memory-and-meaning#ref-0183"
+          }
+        }
+      ]
+    },
+    {
+      "@id": "https://github.com/bananawalnut/memory-and-meaning#list-core-bridge-arithmetic-to-coordinates",
+      "@type": "ItemList",
+      "name": "Weekly syllabus · Bridge · Arithmetic to coordinates",
+      "url": "https://github.com/bananawalnut/memory-and-meaning/blob/main/course/common-core.md#bridge--arithmetic-to-coordinates",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "item": {
+            "@id": "https://github.com/bananawalnut/memory-and-meaning#ref-0151"
+          }
+        }
+      ]
+    },
+    {
+      "@id": "https://github.com/bananawalnut/memory-and-meaning#list-week-P01",
+      "@type": "ItemList",
+      "name": "Weekly syllabus · P01 · Quantities and signs",
+      "url": "https://github.com/bananawalnut/memory-and-meaning/blob/main/course/common-core.md#p01--quantities-and-signs",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "item": {
+            "@id": "https://github.com/bananawalnut/memory-and-meaning#ref-0152"
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "item": {
+            "@id": "https://github.com/bananawalnut/memory-and-meaning#ref-0153"
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "item": {
+            "@id": "https://github.com/bananawalnut/memory-and-meaning#ref-0154"
+          }
+        }
+      ]
+    },
+    {
+      "@id": "https://github.com/bananawalnut/memory-and-meaning#list-week-P02",
+      "@type": "ItemList",
+      "name": "Weekly syllabus · P02 · Fractions, rates and percentages",
+      "url": "https://github.com/bananawalnut/memory-and-meaning/blob/main/course/common-core.md#p02--fractions-rates-and-percentages",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "item": {
+            "@id": "https://github.com/bananawalnut/memory-and-meaning#ref-0155"
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "item": {
+            "@id": "https://github.com/bananawalnut/memory-and-meaning#ref-0156"
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "item": {
+            "@id": "https://github.com/bananawalnut/memory-and-meaning#ref-0157"
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 4,
+          "item": {
+            "@id": "https://github.com/bananawalnut/memory-and-meaning#ref-0158"
+          }
+        }
+      ]
+    },
+    {
+      "@id": "https://github.com/bananawalnut/memory-and-meaning#list-week-P03",
+      "@type": "ItemList",
+      "name": "Weekly syllabus · P03 · Equations and inequalities",
+      "url": "https://github.com/bananawalnut/memory-and-meaning/blob/main/course/common-core.md#p03--equations-and-inequalities",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "item": {
+            "@id": "https://github.com/bananawalnut/memory-and-meaning#ref-0165"
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "item": {
+            "@id": "https://github.com/bananawalnut/memory-and-meaning#ref-0159"
+          }
+        }
+      ]
+    },
+    {
+      "@id": "https://github.com/bananawalnut/memory-and-meaning#list-week-P04",
+      "@type": "ItemList",
+      "name": "Weekly syllabus · P04 · Functions and graphs",
+      "url": "https://github.com/bananawalnut/memory-and-meaning/blob/main/course/common-core.md#p04--functions-and-graphs",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "item": {
+            "@id": "https://github.com/bananawalnut/memory-and-meaning#ref-0149"
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "item": {
+            "@id": "https://github.com/bananawalnut/memory-and-meaning#ref-0160"
+          }
+        }
+      ]
+    },
+    {
+      "@id": "https://github.com/bananawalnut/memory-and-meaning#list-week-P05",
+      "@type": "ItemList",
+      "name": "Weekly syllabus · P05 · Systems, squares and roots",
+      "url": "https://github.com/bananawalnut/memory-and-meaning/blob/main/course/common-core.md#p05--systems-squares-and-roots",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "item": {
+            "@id": "https://github.com/bananawalnut/memory-and-meaning#ref-0161"
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "item": {
+            "@id": "https://github.com/bananawalnut/memory-and-meaning#ref-0163"
+          }
+        }
+      ]
+    },
+    {
+      "@id": "https://github.com/bananawalnut/memory-and-meaning#list-week-P06",
+      "@type": "ItemList",
+      "name": "Weekly syllabus · P06 · Powers, logs and scale",
+      "url": "https://github.com/bananawalnut/memory-and-meaning/blob/main/course/common-core.md#p06--powers-logs-and-scale",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "item": {
+            "@id": "https://github.com/bananawalnut/memory-and-meaning#ref-0162"
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "item": {
+            "@id": "https://github.com/bananawalnut/memory-and-meaning#ref-0150"
+          }
+        }
+      ]
+    },
+    {
+      "@id": "https://github.com/bananawalnut/memory-and-meaning#list-week-P07",
+      "@type": "ItemList",
+      "name": "Weekly syllabus · P07 · Angles and coordinates",
+      "url": "https://github.com/bananawalnut/memory-and-meaning/blob/main/course/common-core.md#p07--angles-and-coordinates",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "item": {
+            "@id": "https://github.com/bananawalnut/memory-and-meaning#ref-0148"
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "item": {
+            "@id": "https://github.com/bananawalnut/memory-and-meaning#ref-0011"
+          }
+        }
+      ]
+    },
+    {
+      "@id": "https://github.com/bananawalnut/memory-and-meaning#list-week-P08",
+      "@type": "ItemList",
+      "name": "Weekly syllabus · P08 · Bridge examination",
+      "url": "https://github.com/bananawalnut/memory-and-meaning/blob/main/course/common-core.md#p08--bridge-examination",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "item": {
+            "@id": "https://github.com/bananawalnut/memory-and-meaning#ref-0160"
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "item": {
+            "@id": "https://github.com/bananawalnut/memory-and-meaning#ref-0164"
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "item": {
+            "@id": "https://github.com/bananawalnut/memory-and-meaning#ref-0150"
+          }
+        }
+      ]
+    },
+    {
+      "@id": "https://github.com/bananawalnut/memory-and-meaning#list-week-W01",
+      "@type": "ItemList",
+      "name": "Weekly syllabus · W01 · Form, concept and referent",
+      "url": "https://github.com/bananawalnut/memory-and-meaning/blob/main/course/common-core.md#w01--form-concept-and-referent",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "item": {
+            "@id": "https://github.com/bananawalnut/memory-and-meaning#ref-0147"
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "item": {
+            "@id": "https://github.com/bananawalnut/memory-and-meaning#ref-0034"
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "item": {
+            "@id": "https://github.com/bananawalnut/memory-and-meaning#ref-0029"
+          }
+        }
+      ]
+    },
+    {
+      "@id": "https://github.com/bananawalnut/memory-and-meaning#list-week-W02",
+      "@type": "ItemList",
+      "name": "Weekly syllabus · W02 · Relational value and decisions",
+      "url": "https://github.com/bananawalnut/memory-and-meaning/blob/main/course/common-core.md#w02--relational-value-and-decisions",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "item": {
+            "@id": "https://github.com/bananawalnut/memory-and-meaning#ref-0049"
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "item": {
+            "@id": "https://github.com/bananawalnut/memory-and-meaning#ref-0035"
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "item": {
+            "@id": "https://github.com/bananawalnut/memory-and-meaning#ref-0030"
+          }
+        }
+      ]
+    },
+    {
+      "@id": "https://github.com/bananawalnut/memory-and-meaning#list-week-W03",
+      "@type": "ItemList",
+      "name": "Weekly syllabus · W03 · Morphology and counting",
+      "url": "https://github.com/bananawalnut/memory-and-meaning/blob/main/course/common-core.md#w03--morphology-and-counting",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "item": {
+            "@id": "https://github.com/bananawalnut/memory-and-meaning#ref-0128"
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "item": {
+            "@id": "https://github.com/bananawalnut/memory-and-meaning#ref-0036"
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "item": {
+            "@id": "https://github.com/bananawalnut/memory-and-meaning#ref-0031"
+          }
+        }
+      ]
+    },
+    {
+      "@id": "https://github.com/bananawalnut/memory-and-meaning#list-week-W04",
+      "@type": "ItemList",
+      "name": "Weekly syllabus · W04 · Syntax, order and meaning",
+      "url": "https://github.com/bananawalnut/memory-and-meaning/blob/main/course/common-core.md#w04--syntax-order-and-meaning",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "item": {
+            "@id": "https://github.com/bananawalnut/memory-and-meaning#ref-0129"
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "item": {
+            "@id": "https://github.com/bananawalnut/memory-and-meaning#ref-0130"
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "item": {
+            "@id": "https://github.com/bananawalnut/memory-and-meaning#ref-0037"
+          }
+        }
+      ]
+    },
+    {
+      "@id": "https://github.com/bananawalnut/memory-and-meaning#list-week-W05",
+      "@type": "ItemList",
+      "name": "Weekly syllabus · W05 · Substitution and context",
+      "url": "https://github.com/bananawalnut/memory-and-meaning/blob/main/course/common-core.md#w05--substitution-and-context",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "item": {
+            "@id": "https://github.com/bananawalnut/memory-and-meaning#ref-0131"
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "item": {
+            "@id": "https://github.com/bananawalnut/memory-and-meaning#ref-0132"
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "item": {
+            "@id": "https://github.com/bananawalnut/memory-and-meaning#ref-0133"
+          }
+        }
+      ]
+    },
+    {
+      "@id": "https://github.com/bananawalnut/memory-and-meaning#list-week-W06",
+      "@type": "ItemList",
+      "name": "Weekly syllabus · W06 · Community and measurement",
+      "url": "https://github.com/bananawalnut/memory-and-meaning/blob/main/course/common-core.md#w06--community-and-measurement",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "item": {
+            "@id": "https://github.com/bananawalnut/memory-and-meaning#ref-0134"
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "item": {
+            "@id": "https://github.com/bananawalnut/memory-and-meaning#ref-0005"
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "item": {
+            "@id": "https://github.com/bananawalnut/memory-and-meaning#ref-0168"
+          }
+        }
+      ]
+    },
+    {
+      "@id": "https://github.com/bananawalnut/memory-and-meaning#list-week-W07",
+      "@type": "ItemList",
+      "name": "Weekly syllabus · W07 · Functions, libraries and tests",
+      "url": "https://github.com/bananawalnut/memory-and-meaning/blob/main/course/common-core.md#w07--functions-libraries-and-tests",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "item": {
+            "@id": "https://github.com/bananawalnut/memory-and-meaning#ref-0038"
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "item": {
+            "@id": "https://github.com/bananawalnut/memory-and-meaning#ref-0039"
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "item": {
+            "@id": "https://github.com/bananawalnut/memory-and-meaning#ref-0032"
+          }
+        }
+      ]
+    },
+    {
+      "@id": "https://github.com/bananawalnut/memory-and-meaning#list-week-W08",
+      "@type": "ItemList",
+      "name": "Weekly syllabus · W08 · Files and reproducible changes",
+      "url": "https://github.com/bananawalnut/memory-and-meaning/blob/main/course/common-core.md#w08--files-and-reproducible-changes",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "item": {
+            "@id": "https://github.com/bananawalnut/memory-and-meaning#ref-0040"
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "item": {
+            "@id": "https://github.com/bananawalnut/memory-and-meaning#ref-0033"
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "item": {
+            "@id": "https://github.com/bananawalnut/memory-and-meaning#ref-0187"
+          }
+        }
+      ]
+    },
+    {
+      "@id": "https://github.com/bananawalnut/memory-and-meaning#list-week-W09",
+      "@type": "ItemList",
+      "name": "Weekly syllabus · W09 · Evidence and counterexamples",
+      "url": "https://github.com/bananawalnut/memory-and-meaning/blob/main/course/common-core.md#w09--evidence-and-counterexamples",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "item": {
+            "@id": "https://github.com/bananawalnut/memory-and-meaning#ref-0027"
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "item": {
+            "@id": "https://github.com/bananawalnut/memory-and-meaning#ref-0188"
+          }
+        }
+      ]
+    },
+    {
+      "@id": "https://github.com/bananawalnut/memory-and-meaning#list-week-W10",
+      "@type": "ItemList",
+      "name": "Weekly syllabus · W10 · Groups and leakage",
+      "url": "https://github.com/bananawalnut/memory-and-meaning/blob/main/course/common-core.md#w10--groups-and-leakage",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "item": {
+            "@id": "https://github.com/bananawalnut/memory-and-meaning#ref-0183"
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "item": {
+            "@id": "https://github.com/bananawalnut/memory-and-meaning#ref-0168"
+          }
+        }
+      ]
+    },
+    {
+      "@id": "https://github.com/bananawalnut/memory-and-meaning#list-week-W11",
+      "@type": "ItemList",
+      "name": "Weekly syllabus · W11 · First baseline on real data",
+      "url": "https://github.com/bananawalnut/memory-and-meaning/blob/main/course/common-core.md#w11--first-baseline-on-real-data",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "item": {
+            "@id": "https://github.com/bananawalnut/memory-and-meaning#ref-0005"
+          }
+        }
+      ]
+    },
+    {
+      "@id": "https://github.com/bananawalnut/memory-and-meaning#list-week-W12",
+      "@type": "ItemList",
+      "name": "Weekly syllabus · W12 · Transfer assessment 1",
+      "url": "https://github.com/bananawalnut/memory-and-meaning/blob/main/course/common-core.md#w12--transfer-assessment-1",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "item": {
+            "@id": "https://github.com/bananawalnut/memory-and-meaning#ref-0127"
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "item": {
+            "@id": "https://github.com/bananawalnut/memory-and-meaning#ref-0168"
+          }
+        }
+      ]
+    },
+    {
+      "@id": "https://github.com/bananawalnut/memory-and-meaning#list-week-W13",
+      "@type": "ItemList",
+      "name": "Weekly syllabus · W13 · Vectors as observations",
+      "url": "https://github.com/bananawalnut/memory-and-meaning/blob/main/course/common-core.md#w13--vectors-as-observations",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "item": {
+            "@id": "https://github.com/bananawalnut/memory-and-meaning#ref-0011"
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "item": {
+            "@id": "https://github.com/bananawalnut/memory-and-meaning#ref-0065"
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "item": {
+            "@id": "https://github.com/bananawalnut/memory-and-meaning#ref-0115"
+          }
+        }
+      ]
+    },
+    {
+      "@id": "https://github.com/bananawalnut/memory-and-meaning#list-week-W14",
+      "@type": "ItemList",
+      "name": "Weekly syllabus · W14 · Angles and similarity",
+      "url": "https://github.com/bananawalnut/memory-and-meaning/blob/main/course/common-core.md#w14--angles-and-similarity",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "item": {
+            "@id": "https://github.com/bananawalnut/memory-and-meaning#ref-0119"
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "item": {
+            "@id": "https://github.com/bananawalnut/memory-and-meaning#ref-0059"
+          }
+        }
+      ]
+    },
+    {
+      "@id": "https://github.com/bananawalnut/memory-and-meaning#list-week-W15",
+      "@type": "ItemList",
+      "name": "Weekly syllabus · W15 · Linear maps and composition",
+      "url": "https://github.com/bananawalnut/memory-and-meaning/blob/main/course/common-core.md#w15--linear-maps-and-composition",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "item": {
+            "@id": "https://github.com/bananawalnut/memory-and-meaning#ref-0114"
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "item": {
+            "@id": "https://github.com/bananawalnut/memory-and-meaning#ref-0123"
+          }
+        }
+      ]
+    },
+    {
+      "@id": "https://github.com/bananawalnut/memory-and-meaning#list-week-W16",
+      "@type": "ItemList",
+      "name": "Weekly syllabus · W16 · Rank and information loss",
+      "url": "https://github.com/bananawalnut/memory-and-meaning/blob/main/course/common-core.md#w16--rank-and-information-loss",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "item": {
+            "@id": "https://github.com/bananawalnut/memory-and-meaning#ref-0111"
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "item": {
+            "@id": "https://github.com/bananawalnut/memory-and-meaning#ref-0110"
+          }
+        }
+      ]
+    },
+    {
+      "@id": "https://github.com/bananawalnut/memory-and-meaning#list-week-W17",
+      "@type": "ItemList",
+      "name": "Weekly syllabus · W17 · Basis and latent dimension",
+      "url": "https://github.com/bananawalnut/memory-and-meaning/blob/main/course/common-core.md#w17--basis-and-latent-dimension",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "item": {
+            "@id": "https://github.com/bananawalnut/memory-and-meaning#ref-0113"
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "item": {
+            "@id": "https://github.com/bananawalnut/memory-and-meaning#ref-0122"
+          }
+        }
+      ]
+    },
+    {
+      "@id": "https://github.com/bananawalnut/memory-and-meaning#list-week-W18",
+      "@type": "ItemList",
+      "name": "Weekly syllabus · W18 · Projections and residuals",
+      "url": "https://github.com/bananawalnut/memory-and-meaning/blob/main/course/common-core.md#w18--projections-and-residuals",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "item": {
+            "@id": "https://github.com/bananawalnut/memory-and-meaning#ref-0121"
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "item": {
+            "@id": "https://github.com/bananawalnut/memory-and-meaning#ref-0120"
+          }
+        }
+      ]
+    },
+    {
+      "@id": "https://github.com/bananawalnut/memory-and-meaning#list-week-W19",
+      "@type": "ItemList",
+      "name": "Weekly syllabus · W19 · Orthogonal transformations",
+      "url": "https://github.com/bananawalnut/memory-and-meaning/blob/main/course/common-core.md#w19--orthogonal-transformations",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "item": {
+            "@id": "https://github.com/bananawalnut/memory-and-meaning#ref-0118"
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "item": {
+            "@id": "https://github.com/bananawalnut/memory-and-meaning#ref-0170"
+          }
+        }
+      ]
+    },
+    {
+      "@id": "https://github.com/bananawalnut/memory-and-meaning#list-week-W20",
+      "@type": "ItemList",
+      "name": "Weekly syllabus · W20 · Eigenvectors and iteration",
+      "url": "https://github.com/bananawalnut/memory-and-meaning/blob/main/course/common-core.md#w20--eigenvectors-and-iteration",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "item": {
+            "@id": "https://github.com/bananawalnut/memory-and-meaning#ref-0117"
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "item": {
+            "@id": "https://github.com/bananawalnut/memory-and-meaning#ref-0116"
+          }
+        }
+      ]
+    },
+    {
+      "@id": "https://github.com/bananawalnut/memory-and-meaning#list-week-W21",
+      "@type": "ItemList",
+      "name": "Weekly syllabus · W21 · Singular values and PCA",
+      "url": "https://github.com/bananawalnut/memory-and-meaning/blob/main/course/common-core.md#w21--singular-values-and-pca",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "item": {
+            "@id": "https://github.com/bananawalnut/memory-and-meaning#ref-0125"
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "item": {
+            "@id": "https://github.com/bananawalnut/memory-and-meaning#ref-0018"
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "item": {
+            "@id": "https://github.com/bananawalnut/memory-and-meaning#ref-0136"
+          }
+        }
+      ]
+    },
+    {
+      "@id": "https://github.com/bananawalnut/memory-and-meaning#list-week-W22",
+      "@type": "ItemList",
+      "name": "Weekly syllabus · W22 · Geometry without coordinates",
+      "url": "https://github.com/bananawalnut/memory-and-meaning/blob/main/course/common-core.md#w22--geometry-without-coordinates",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "item": {
+            "@id": "https://github.com/bananawalnut/memory-and-meaning#ref-0189"
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "item": {
+            "@id": "https://github.com/bananawalnut/memory-and-meaning#ref-0019"
+          }
+        }
+      ]
+    },
+    {
+      "@id": "https://github.com/bananawalnut/memory-and-meaning#list-week-W23",
+      "@type": "ItemList",
+      "name": "Weekly syllabus · W23 · Fitting a translation",
+      "url": "https://github.com/bananawalnut/memory-and-meaning/blob/main/course/common-core.md#w23--fitting-a-translation",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "item": {
+            "@id": "https://github.com/bananawalnut/memory-and-meaning#ref-0170"
+          }
+        }
+      ]
+    },
+    {
+      "@id": "https://github.com/bananawalnut/memory-and-meaning#list-week-W24",
+      "@type": "ItemList",
+      "name": "Weekly syllabus · W24 · Transfer assessment 2",
+      "url": "https://github.com/bananawalnut/memory-and-meaning/blob/main/course/common-core.md#w24--transfer-assessment-2",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "item": {
+            "@id": "https://github.com/bananawalnut/memory-and-meaning#ref-0126"
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "item": {
+            "@id": "https://github.com/bananawalnut/memory-and-meaning#ref-0008"
+          }
+        }
+      ]
+    },
+    {
+      "@id": "https://github.com/bananawalnut/memory-and-meaning#list-week-W25",
+      "@type": "ItemList",
+      "name": "Weekly syllabus · W25 · Limits and slope",
+      "url": "https://github.com/bananawalnut/memory-and-meaning/blob/main/course/common-core.md#w25--limits-and-slope",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "item": {
+            "@id": "https://github.com/bananawalnut/memory-and-meaning#ref-0072"
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "item": {
+            "@id": "https://github.com/bananawalnut/memory-and-meaning#ref-0074"
+          }
+        }
+      ]
+    },
+    {
+      "@id": "https://github.com/bananawalnut/memory-and-meaning#list-week-W26",
+      "@type": "ItemList",
+      "name": "Weekly syllabus · W26 · Rules of change",
+      "url": "https://github.com/bananawalnut/memory-and-meaning/blob/main/course/common-core.md#w26--rules-of-change",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "item": {
+            "@id": "https://github.com/bananawalnut/memory-and-meaning#ref-0075"
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "item": {
+            "@id": "https://github.com/bananawalnut/memory-and-meaning#ref-0076"
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "item": {
+            "@id": "https://github.com/bananawalnut/memory-and-meaning#ref-0073"
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 4,
+          "item": {
+            "@id": "https://github.com/bananawalnut/memory-and-meaning#ref-0071"
+          }
+        }
+      ]
+    },
+    {
+      "@id": "https://github.com/bananawalnut/memory-and-meaning#list-week-W27",
+      "@type": "ItemList",
+      "name": "Weekly syllabus · W27 · Exponential response",
+      "url": "https://github.com/bananawalnut/memory-and-meaning/blob/main/course/common-core.md#w27--exponential-response",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "item": {
+            "@id": "https://github.com/bananawalnut/memory-and-meaning#ref-0077"
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "item": {
+            "@id": "https://github.com/bananawalnut/memory-and-meaning#ref-0150"
+          }
+        }
+      ]
+    },
+    {
+      "@id": "https://github.com/bananawalnut/memory-and-meaning#list-week-W28",
+      "@type": "ItemList",
+      "name": "Weekly syllabus · W28 · Integration and observation",
+      "url": "https://github.com/bananawalnut/memory-and-meaning/blob/main/course/common-core.md#w28--integration-and-observation",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "item": {
+            "@id": "https://github.com/bananawalnut/memory-and-meaning#ref-0079"
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "item": {
+            "@id": "https://github.com/bananawalnut/memory-and-meaning#ref-0080"
+          }
+        }
+      ]
+    },
+    {
+      "@id": "https://github.com/bananawalnut/memory-and-meaning#list-week-W29",
+      "@type": "ItemList",
+      "name": "Weekly syllabus · W29 · Partial derivatives",
+      "url": "https://github.com/bananawalnut/memory-and-meaning/blob/main/course/common-core.md#w29--partial-derivatives",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "item": {
+            "@id": "https://github.com/bananawalnut/memory-and-meaning#ref-0081"
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "item": {
+            "@id": "https://github.com/bananawalnut/memory-and-meaning#ref-0012"
+          }
+        }
+      ]
+    },
+    {
+      "@id": "https://github.com/bananawalnut/memory-and-meaning#list-week-W30",
+      "@type": "ItemList",
+      "name": "Weekly syllabus · W30 · Composition and curvature",
+      "url": "https://github.com/bananawalnut/memory-and-meaning/blob/main/course/common-core.md#w30--composition-and-curvature",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "item": {
+            "@id": "https://github.com/bananawalnut/memory-and-meaning#ref-0082"
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "item": {
+            "@id": "https://github.com/bananawalnut/memory-and-meaning#ref-0124"
+          }
+        }
+      ]
+    },
+    {
+      "@id": "https://github.com/bananawalnut/memory-and-meaning#list-week-W31",
+      "@type": "ItemList",
+      "name": "Weekly syllabus · W31 · Convexity and stability of softmax",
+      "url": "https://github.com/bananawalnut/memory-and-meaning/blob/main/course/common-core.md#w31--convexity-and-stability-of-softmax",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "item": {
+            "@id": "https://github.com/bananawalnut/memory-and-meaning#ref-0078"
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "item": {
+            "@id": "https://github.com/bananawalnut/memory-and-meaning#ref-0044"
+          }
+        }
+      ]
+    },
+    {
+      "@id": "https://github.com/bananawalnut/memory-and-meaning#list-week-W32",
+      "@type": "ItemList",
+      "name": "Weekly syllabus · W32 · Continuous dynamics",
+      "url": "https://github.com/bananawalnut/memory-and-meaning/blob/main/course/common-core.md#w32--continuous-dynamics",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "item": {
+            "@id": "https://github.com/bananawalnut/memory-and-meaning#ref-0083"
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "item": {
+            "@id": "https://github.com/bananawalnut/memory-and-meaning#ref-0085"
+          }
+        }
+      ]
+    },
+    {
+      "@id": "https://github.com/bananawalnut/memory-and-meaning#list-week-W33",
+      "@type": "ItemList",
+      "name": "Weekly syllabus · W33 · Fixed points and phase lines",
+      "url": "https://github.com/bananawalnut/memory-and-meaning/blob/main/course/common-core.md#w33--fixed-points-and-phase-lines",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "item": {
+            "@id": "https://github.com/bananawalnut/memory-and-meaning#ref-0084"
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "item": {
+            "@id": "https://github.com/bananawalnut/memory-and-meaning#ref-0021"
+          }
+        }
+      ]
+    },
+    {
+      "@id": "https://github.com/bananawalnut/memory-and-meaning#list-week-W34",
+      "@type": "ItemList",
+      "name": "Weekly syllabus · W34 · Phase portraits",
+      "url": "https://github.com/bananawalnut/memory-and-meaning/blob/main/course/common-core.md#w34--phase-portraits",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "item": {
+            "@id": "https://github.com/bananawalnut/memory-and-meaning#ref-0089"
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "item": {
+            "@id": "https://github.com/bananawalnut/memory-and-meaning#ref-0087"
+          }
+        }
+      ]
+    },
+    {
+      "@id": "https://github.com/bananawalnut/memory-and-meaning#list-week-W35",
+      "@type": "ItemList",
+      "name": "Weekly syllabus · W35 · Nonlinear attractors",
+      "url": "https://github.com/bananawalnut/memory-and-meaning/blob/main/course/common-core.md#w35--nonlinear-attractors",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "item": {
+            "@id": "https://github.com/bananawalnut/memory-and-meaning#ref-0088"
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "item": {
+            "@id": "https://github.com/bananawalnut/memory-and-meaning#ref-0025"
+          }
+        }
+      ]
+    },
+    {
+      "@id": "https://github.com/bananawalnut/memory-and-meaning#list-week-W36",
+      "@type": "ItemList",
+      "name": "Weekly syllabus · W36 · Transfer assessment 3",
+      "url": "https://github.com/bananawalnut/memory-and-meaning/blob/main/course/common-core.md#w36--transfer-assessment-3",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "item": {
+            "@id": "https://github.com/bananawalnut/memory-and-meaning#ref-0086"
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "item": {
+            "@id": "https://github.com/bananawalnut/memory-and-meaning#ref-0022"
+          }
+        }
+      ]
+    },
+    {
+      "@id": "https://github.com/bananawalnut/memory-and-meaning#list-core-term-4-probability-inference-and-predictive-models",
+      "@type": "ItemList",
+      "name": "Weekly syllabus · Term 4 · Probability, inference and predictive models",
+      "url": "https://github.com/bananawalnut/memory-and-meaning/blob/main/course/common-core.md#term-4--probability-inference-and-predictive-models",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "item": {
+            "@id": "https://github.com/bananawalnut/memory-and-meaning#ref-0090"
+          }
+        }
+      ]
+    },
+    {
+      "@id": "https://github.com/bananawalnut/memory-and-meaning#list-week-W37",
+      "@type": "ItemList",
+      "name": "Weekly syllabus · W37 · Events and base rates",
+      "url": "https://github.com/bananawalnut/memory-and-meaning/blob/main/course/common-core.md#w37--events-and-base-rates",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "item": {
+            "@id": "https://github.com/bananawalnut/memory-and-meaning#ref-0091"
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "item": {
+            "@id": "https://github.com/bananawalnut/memory-and-meaning#ref-0092"
+          }
+        }
+      ]
+    },
+    {
+      "@id": "https://github.com/bananawalnut/memory-and-meaning#list-week-W38",
+      "@type": "ItemList",
+      "name": "Weekly syllabus · W38 · Conditional probability",
+      "url": "https://github.com/bananawalnut/memory-and-meaning/blob/main/course/common-core.md#w38--conditional-probability",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "item": {
+            "@id": "https://github.com/bananawalnut/memory-and-meaning#ref-0093"
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "item": {
+            "@id": "https://github.com/bananawalnut/memory-and-meaning#ref-0094"
+          }
+        }
+      ]
+    },
+    {
+      "@id": "https://github.com/bananawalnut/memory-and-meaning#list-week-W39",
+      "@type": "ItemList",
+      "name": "Weekly syllabus · W39 · Random variables and risk",
+      "url": "https://github.com/bananawalnut/memory-and-meaning/blob/main/course/common-core.md#w39--random-variables-and-risk",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "item": {
+            "@id": "https://github.com/bananawalnut/memory-and-meaning#ref-0095"
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "item": {
+            "@id": "https://github.com/bananawalnut/memory-and-meaning#ref-0096"
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "item": {
+            "@id": "https://github.com/bananawalnut/memory-and-meaning#ref-0097"
+          }
+        }
+      ]
+    },
+    {
+      "@id": "https://github.com/bananawalnut/memory-and-meaning#list-week-W40",
+      "@type": "ItemList",
+      "name": "Weekly syllabus · W40 · Sampling distributions",
+      "url": "https://github.com/bananawalnut/memory-and-meaning/blob/main/course/common-core.md#w40--sampling-distributions",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "item": {
+            "@id": "https://github.com/bananawalnut/memory-and-meaning#ref-0098"
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "item": {
+            "@id": "https://github.com/bananawalnut/memory-and-meaning#ref-0099"
+          }
+        }
+      ]
+    },
+    {
+      "@id": "https://github.com/bananawalnut/memory-and-meaning#list-week-W41",
+      "@type": "ItemList",
+      "name": "Weekly syllabus · W41 · Covariance, correlation and confounding",
+      "url": "https://github.com/bananawalnut/memory-and-meaning/blob/main/course/common-core.md#w41--covariance-correlation-and-confounding",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "item": {
+            "@id": "https://github.com/bananawalnut/memory-and-meaning#ref-0100"
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "item": {
+            "@id": "https://github.com/bananawalnut/memory-and-meaning#ref-0101"
+          }
+        }
+      ]
+    },
+    {
+      "@id": "https://github.com/bananawalnut/memory-and-meaning#list-week-W42",
+      "@type": "ItemList",
+      "name": "Weekly syllabus · W42 · Likelihood and Bayesian updating",
+      "url": "https://github.com/bananawalnut/memory-and-meaning/blob/main/course/common-core.md#w42--likelihood-and-bayesian-updating",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "item": {
+            "@id": "https://github.com/bananawalnut/memory-and-meaning#ref-0102"
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "item": {
+            "@id": "https://github.com/bananawalnut/memory-and-meaning#ref-0103"
+          }
+        }
+      ]
+    },
+    {
+      "@id": "https://github.com/bananawalnut/memory-and-meaning#list-week-W43",
+      "@type": "ItemList",
+      "name": "Weekly syllabus · W43 · Tests and randomisation",
+      "url": "https://github.com/bananawalnut/memory-and-meaning/blob/main/course/common-core.md#w43--tests-and-randomisation",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "item": {
+            "@id": "https://github.com/bananawalnut/memory-and-meaning#ref-0104"
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "item": {
+            "@id": "https://github.com/bananawalnut/memory-and-meaning#ref-0105"
+          }
+        }
+      ]
+    },
+    {
+      "@id": "https://github.com/bananawalnut/memory-and-meaning#list-week-W44",
+      "@type": "ItemList",
+      "name": "Weekly syllabus · W44 · Uncertainty with clusters",
+      "url": "https://github.com/bananawalnut/memory-and-meaning/blob/main/course/common-core.md#w44--uncertainty-with-clusters",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "item": {
+            "@id": "https://github.com/bananawalnut/memory-and-meaning#ref-0106"
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "item": {
+            "@id": "https://github.com/bananawalnut/memory-and-meaning#ref-0107"
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "item": {
+            "@id": "https://github.com/bananawalnut/memory-and-meaning#ref-0014"
+          }
+        }
+      ]
+    },
+    {
+      "@id": "https://github.com/bananawalnut/memory-and-meaning#list-week-W45",
+      "@type": "ItemList",
+      "name": "Weekly syllabus · W45 · Regression and regularisation",
+      "url": "https://github.com/bananawalnut/memory-and-meaning/blob/main/course/common-core.md#w45--regression-and-regularisation",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "item": {
+            "@id": "https://github.com/bananawalnut/memory-and-meaning#ref-0108"
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "item": {
+            "@id": "https://github.com/bananawalnut/memory-and-meaning#ref-0109"
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "item": {
+            "@id": "https://github.com/bananawalnut/memory-and-meaning#ref-0013"
+          }
+        }
+      ]
+    },
+    {
+      "@id": "https://github.com/bananawalnut/memory-and-meaning#list-week-W46",
+      "@type": "ItemList",
+      "name": "Weekly syllabus · W46 · Classification and calibration",
+      "url": "https://github.com/bananawalnut/memory-and-meaning/blob/main/course/common-core.md#w46--classification-and-calibration",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "item": {
+            "@id": "https://github.com/bananawalnut/memory-and-meaning#ref-0017"
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "item": {
+            "@id": "https://github.com/bananawalnut/memory-and-meaning#ref-0044"
+          }
+        }
+      ]
+    },
+    {
+      "@id": "https://github.com/bananawalnut/memory-and-meaning#list-week-W47",
+      "@type": "ItemList",
+      "name": "Weekly syllabus · W47 · Model selection without leakage",
+      "url": "https://github.com/bananawalnut/memory-and-meaning/blob/main/course/common-core.md#w47--model-selection-without-leakage",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "item": {
+            "@id": "https://github.com/bananawalnut/memory-and-meaning#ref-0015"
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "item": {
+            "@id": "https://github.com/bananawalnut/memory-and-meaning#ref-0184"
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "item": {
+            "@id": "https://github.com/bananawalnut/memory-and-meaning#ref-0183"
+          }
+        }
+      ]
+    },
+    {
+      "@id": "https://github.com/bananawalnut/memory-and-meaning#list-week-W48",
+      "@type": "ItemList",
+      "name": "Weekly syllabus · W48 · Transfer assessment 4",
+      "url": "https://github.com/bananawalnut/memory-and-meaning/blob/main/course/common-core.md#w48--transfer-assessment-4",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "item": {
+            "@id": "https://github.com/bananawalnut/memory-and-meaning#ref-0188"
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "item": {
+            "@id": "https://github.com/bananawalnut/memory-and-meaning#ref-0090"
+          }
+        }
+      ]
+    },
+    {
+      "@id": "https://github.com/bananawalnut/memory-and-meaning#list-week-W49",
+      "@type": "ItemList",
+      "name": "Weekly syllabus · W49 · What a neural recording measures",
+      "url": "https://github.com/bananawalnut/memory-and-meaning/blob/main/course/common-core.md#w49--what-a-neural-recording-measures",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "item": {
+            "@id": "https://github.com/bananawalnut/memory-and-meaning#ref-0146"
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "item": {
+            "@id": "https://github.com/bananawalnut/memory-and-meaning#ref-0060"
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "item": {
+            "@id": "https://github.com/bananawalnut/memory-and-meaning#ref-0171"
+          }
+        }
+      ]
+    },
+    {
+      "@id": "https://github.com/bananawalnut/memory-and-meaning#list-week-W50",
+      "@type": "ItemList",
+      "name": "Weekly syllabus · W50 · Integration and threshold",
+      "url": "https://github.com/bananawalnut/memory-and-meaning/blob/main/course/common-core.md#w50--integration-and-threshold",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "item": {
+            "@id": "https://github.com/bananawalnut/memory-and-meaning#ref-0140"
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "item": {
+            "@id": "https://github.com/bananawalnut/memory-and-meaning#ref-0023"
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "item": {
+            "@id": "https://github.com/bananawalnut/memory-and-meaning#ref-0143"
+          }
+        }
+      ]
+    },
+    {
+      "@id": "https://github.com/bananawalnut/memory-and-meaning#list-week-W51",
+      "@type": "ItemList",
+      "name": "Weekly syllabus · W51 · Synapses and plasticity",
+      "url": "https://github.com/bananawalnut/memory-and-meaning/blob/main/course/common-core.md#w51--synapses-and-plasticity",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "item": {
+            "@id": "https://github.com/bananawalnut/memory-and-meaning#ref-0141"
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "item": {
+            "@id": "https://github.com/bananawalnut/memory-and-meaning#ref-0063"
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "item": {
+            "@id": "https://github.com/bananawalnut/memory-and-meaning#ref-0144"
+          }
+        }
+      ]
+    },
+    {
+      "@id": "https://github.com/bananawalnut/memory-and-meaning#list-week-W52",
+      "@type": "ItemList",
+      "name": "Weekly syllabus · W52 · Population codes and time",
+      "url": "https://github.com/bananawalnut/memory-and-meaning/blob/main/course/common-core.md#w52--population-codes-and-time",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "item": {
+            "@id": "https://github.com/bananawalnut/memory-and-meaning#ref-0142"
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "item": {
+            "@id": "https://github.com/bananawalnut/memory-and-meaning#ref-0135"
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "item": {
+            "@id": "https://github.com/bananawalnut/memory-and-meaning#ref-0064"
+          }
+        }
+      ]
+    },
+    {
+      "@id": "https://github.com/bananawalnut/memory-and-meaning#list-week-W53",
+      "@type": "ItemList",
+      "name": "Weekly syllabus · W53 · Recurrent computation",
+      "url": "https://github.com/bananawalnut/memory-and-meaning/blob/main/course/common-core.md#w53--recurrent-computation",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "item": {
+            "@id": "https://github.com/bananawalnut/memory-and-meaning#ref-0137"
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "item": {
+            "@id": "https://github.com/bananawalnut/memory-and-meaning#ref-0138"
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "item": {
+            "@id": "https://github.com/bananawalnut/memory-and-meaning#ref-0026"
+          }
+        }
+      ]
+    },
+    {
+      "@id": "https://github.com/bananawalnut/memory-and-meaning#list-week-W54",
+      "@type": "ItemList",
+      "name": "Weekly syllabus · W54 · Classical associative memory",
+      "url": "https://github.com/bananawalnut/memory-and-meaning/blob/main/course/common-core.md#w54--classical-associative-memory",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "item": {
+            "@id": "https://github.com/bananawalnut/memory-and-meaning#ref-0139"
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "item": {
+            "@id": "https://github.com/bananawalnut/memory-and-meaning#ref-0062"
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "item": {
+            "@id": "https://github.com/bananawalnut/memory-and-meaning#ref-0177"
+          }
+        }
+      ]
+    },
+    {
+      "@id": "https://github.com/bananawalnut/memory-and-meaning#list-week-W55",
+      "@type": "ItemList",
+      "name": "Weekly syllabus · W55 · Frustration and phases",
+      "url": "https://github.com/bananawalnut/memory-and-meaning/blob/main/course/common-core.md#w55--frustration-and-phases",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "item": {
+            "@id": "https://github.com/bananawalnut/memory-and-meaning#ref-0058"
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "item": {
+            "@id": "https://github.com/bananawalnut/memory-and-meaning#ref-0191"
+          }
+        }
+      ]
+    },
+    {
+      "@id": "https://github.com/bananawalnut/memory-and-meaning#list-week-W56",
+      "@type": "ItemList",
+      "name": "Weekly syllabus · W56 · Dense memories and the convex hull",
+      "url": "https://github.com/bananawalnut/memory-and-meaning/blob/main/course/common-core.md#w56--dense-memories-and-the-convex-hull",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "item": {
+            "@id": "https://github.com/bananawalnut/memory-and-meaning#ref-0001"
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "item": {
+            "@id": "https://github.com/bananawalnut/memory-and-meaning#ref-0010"
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "item": {
+            "@id": "https://github.com/bananawalnut/memory-and-meaning#ref-0061"
+          }
+        }
+      ]
+    },
+    {
+      "@id": "https://github.com/bananawalnut/memory-and-meaning#list-week-W57",
+      "@type": "ItemList",
+      "name": "Weekly syllabus · W57 · Modern Hopfield update",
+      "url": "https://github.com/bananawalnut/memory-and-meaning/blob/main/course/common-core.md#w57--modern-hopfield-update",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "item": {
+            "@id": "https://github.com/bananawalnut/memory-and-meaning#ref-0010"
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "item": {
+            "@id": "https://github.com/bananawalnut/memory-and-meaning#ref-0006"
+          }
+        }
+      ]
+    },
+    {
+      "@id": "https://github.com/bananawalnut/memory-and-meaning#list-week-W58",
+      "@type": "ItemList",
+      "name": "Weekly syllabus · W58 · Coupled state and partial observation",
+      "url": "https://github.com/bananawalnut/memory-and-meaning/blob/main/course/common-core.md#w58--coupled-state-and-partial-observation",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "item": {
+            "@id": "https://github.com/bananawalnut/memory-and-meaning#ref-0175"
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "item": {
+            "@id": "https://github.com/bananawalnut/memory-and-meaning#ref-0172"
+          }
+        }
+      ]
+    },
+    {
+      "@id": "https://github.com/bananawalnut/memory-and-meaning#list-week-W59",
+      "@type": "ItemList",
+      "name": "Weekly syllabus · W59 · What the mouse studies support",
+      "url": "https://github.com/bananawalnut/memory-and-meaning/blob/main/course/common-core.md#w59--what-the-mouse-studies-support",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "item": {
+            "@id": "https://github.com/bananawalnut/memory-and-meaning#ref-0193"
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "item": {
+            "@id": "https://github.com/bananawalnut/memory-and-meaning#ref-0194"
+          }
+        }
+      ]
+    },
+    {
+      "@id": "https://github.com/bananawalnut/memory-and-meaning#list-week-W60",
+      "@type": "ItemList",
+      "name": "Weekly syllabus · W60 · Transfer assessment 5",
+      "url": "https://github.com/bananawalnut/memory-and-meaning/blob/main/course/common-core.md#w60--transfer-assessment-5",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "item": {
+            "@id": "https://github.com/bananawalnut/memory-and-meaning#ref-0145"
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "item": {
+            "@id": "https://github.com/bananawalnut/memory-and-meaning#ref-0175"
+          }
+        }
+      ]
+    },
+    {
+      "@id": "https://github.com/bananawalnut/memory-and-meaning#list-week-W61",
+      "@type": "ItemList",
+      "name": "Weekly syllabus · W61 · Optimisation and a learned unit",
+      "url": "https://github.com/bananawalnut/memory-and-meaning/blob/main/course/common-core.md#w61--optimisation-and-a-learned-unit",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "item": {
+            "@id": "https://github.com/bananawalnut/memory-and-meaning#ref-0066"
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "item": {
+            "@id": "https://github.com/bananawalnut/memory-and-meaning#ref-0046"
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "item": {
+            "@id": "https://github.com/bananawalnut/memory-and-meaning#ref-0045"
+          }
+        }
+      ]
+    },
+    {
+      "@id": "https://github.com/bananawalnut/memory-and-meaning#list-week-W62",
+      "@type": "ItemList",
+      "name": "Weekly syllabus · W62 · Generalisation and embeddings",
+      "url": "https://github.com/bananawalnut/memory-and-meaning/blob/main/course/common-core.md#w62--generalisation-and-embeddings",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "item": {
+            "@id": "https://github.com/bananawalnut/memory-and-meaning#ref-0067"
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "item": {
+            "@id": "https://github.com/bananawalnut/memory-and-meaning#ref-0068"
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "item": {
+            "@id": "https://github.com/bananawalnut/memory-and-meaning#ref-0047"
+          }
+        }
+      ]
+    },
+    {
+      "@id": "https://github.com/bananawalnut/memory-and-meaning#list-week-W63",
+      "@type": "ItemList",
+      "name": "Weekly syllabus · W63 · Attention by hand",
+      "url": "https://github.com/bananawalnut/memory-and-meaning/blob/main/course/common-core.md#w63--attention-by-hand",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "item": {
+            "@id": "https://github.com/bananawalnut/memory-and-meaning#ref-0069"
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "item": {
+            "@id": "https://github.com/bananawalnut/memory-and-meaning#ref-0043"
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "item": {
+            "@id": "https://github.com/bananawalnut/memory-and-meaning#ref-0041"
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 4,
+          "item": {
+            "@id": "https://github.com/bananawalnut/memory-and-meaning#ref-0002"
+          }
+        }
+      ]
+    },
+    {
+      "@id": "https://github.com/bananawalnut/memory-and-meaning#list-week-W64",
+      "@type": "ItemList",
+      "name": "Weekly syllabus · W64 · Context and readout location",
+      "url": "https://github.com/bananawalnut/memory-and-meaning/blob/main/course/common-core.md#w64--context-and-readout-location",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "item": {
+            "@id": "https://github.com/bananawalnut/memory-and-meaning#ref-0070"
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "item": {
+            "@id": "https://github.com/bananawalnut/memory-and-meaning#ref-0042"
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "item": {
+            "@id": "https://github.com/bananawalnut/memory-and-meaning#ref-0048"
+          }
+        }
+      ]
+    },
+    {
+      "@id": "https://github.com/bananawalnut/memory-and-meaning#list-week-W65",
+      "@type": "ItemList",
+      "name": "Weekly syllabus · W65 · Extraction protocol",
+      "url": "https://github.com/bananawalnut/memory-and-meaning/blob/main/course/common-core.md#w65--extraction-protocol",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "item": {
+            "@id": "https://github.com/bananawalnut/memory-and-meaning#ref-0057"
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "item": {
+            "@id": "https://github.com/bananawalnut/memory-and-meaning#ref-0056"
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "item": {
+            "@id": "https://github.com/bananawalnut/memory-and-meaning#ref-0183"
+          }
+        }
+      ]
+    },
+    {
+      "@id": "https://github.com/bananawalnut/memory-and-meaning#list-week-W66",
+      "@type": "ItemList",
+      "name": "Weekly syllabus · W66 · Similarity and invariance",
+      "url": "https://github.com/bananawalnut/memory-and-meaning/blob/main/course/common-core.md#w66--similarity-and-invariance",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "item": {
+            "@id": "https://github.com/bananawalnut/memory-and-meaning#ref-0189"
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "item": {
+            "@id": "https://github.com/bananawalnut/memory-and-meaning#ref-0180"
+          }
+        }
+      ]
+    },
+    {
+      "@id": "https://github.com/bananawalnut/memory-and-meaning#list-week-W67",
+      "@type": "ItemList",
+      "name": "Weekly syllabus · W67 · Shared subspaces across brains",
+      "url": "https://github.com/bananawalnut/memory-and-meaning/blob/main/course/common-core.md#w67--shared-subspaces-across-brains",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "item": {
+            "@id": "https://github.com/bananawalnut/memory-and-meaning#ref-0178"
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "item": {
+            "@id": "https://github.com/bananawalnut/memory-and-meaning#ref-0059"
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "item": {
+            "@id": "https://github.com/bananawalnut/memory-and-meaning#ref-0174"
+          }
+        }
+      ]
+    },
+    {
+      "@id": "https://github.com/bananawalnut/memory-and-meaning#list-week-W68",
+      "@type": "ItemList",
+      "name": "Weekly syllabus · W68 · Relative representations",
+      "url": "https://github.com/bananawalnut/memory-and-meaning/blob/main/course/common-core.md#w68--relative-representations",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "item": {
+            "@id": "https://github.com/bananawalnut/memory-and-meaning#ref-0008"
+          }
+        }
+      ]
+    },
+    {
+      "@id": "https://github.com/bananawalnut/memory-and-meaning#list-week-W69",
+      "@type": "ItemList",
+      "name": "Weekly syllabus · W69 · Frozen model transfer",
+      "url": "https://github.com/bananawalnut/memory-and-meaning/blob/main/course/common-core.md#w69--frozen-model-transfer",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "item": {
+            "@id": "https://github.com/bananawalnut/memory-and-meaning#ref-0167"
+          }
+        }
+      ]
+    },
+    {
+      "@id": "https://github.com/bananawalnut/memory-and-meaning#list-week-W70",
+      "@type": "ItemList",
+      "name": "Weekly syllabus · W70 · Interventions and causal abstraction",
+      "url": "https://github.com/bananawalnut/memory-and-meaning/blob/main/course/common-core.md#w70--interventions-and-causal-abstraction",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "item": {
+            "@id": "https://github.com/bananawalnut/memory-and-meaning#ref-0179"
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "item": {
+            "@id": "https://github.com/bananawalnut/memory-and-meaning#ref-0190"
+          }
+        }
+      ]
+    },
+    {
+      "@id": "https://github.com/bananawalnut/memory-and-meaning#list-week-W71",
+      "@type": "ItemList",
+      "name": "Weekly syllabus · W71 · Language in brains",
+      "url": "https://github.com/bananawalnut/memory-and-meaning/blob/main/course/common-core.md#w71--language-in-brains",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "item": {
+            "@id": "https://github.com/bananawalnut/memory-and-meaning#ref-0171"
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "item": {
+            "@id": "https://github.com/bananawalnut/memory-and-meaning#ref-0173"
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "item": {
+            "@id": "https://github.com/bananawalnut/memory-and-meaning#ref-0198"
+          }
+        }
+      ]
+    },
+    {
+      "@id": "https://github.com/bananawalnut/memory-and-meaning#list-week-W72",
+      "@type": "ItemList",
+      "name": "Weekly syllabus · W72 · Transfer assessment 6",
+      "url": "https://github.com/bananawalnut/memory-and-meaning/blob/main/course/common-core.md#w72--transfer-assessment-6",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "item": {
+            "@id": "https://github.com/bananawalnut/memory-and-meaning#ref-0005"
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "item": {
+            "@id": "https://github.com/bananawalnut/memory-and-meaning#ref-0167"
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "item": {
+            "@id": "https://github.com/bananawalnut/memory-and-meaning#ref-0009"
+          }
+        }
+      ]
+    },
+    {
+      "@id": "https://github.com/bananawalnut/memory-and-meaning#list-week-W73",
+      "@type": "ItemList",
+      "name": "Weekly syllabus · W73 · Sets, maps and equivalence",
+      "url": "https://github.com/bananawalnut/memory-and-meaning/blob/main/course/common-core.md#w73--sets-maps-and-equivalence",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "item": {
+            "@id": "https://github.com/bananawalnut/memory-and-meaning#ref-0027"
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "item": {
+            "@id": "https://github.com/bananawalnut/memory-and-meaning#ref-0170"
+          }
+        }
+      ]
+    },
+    {
+      "@id": "https://github.com/bananawalnut/memory-and-meaning#list-week-W74",
+      "@type": "ItemList",
+      "name": "Weekly syllabus · W74 · Smooth manifolds and distances",
+      "url": "https://github.com/bananawalnut/memory-and-meaning/blob/main/course/common-core.md#w74--smooth-manifolds-and-distances",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "item": {
+            "@id": "https://github.com/bananawalnut/memory-and-meaning#ref-0195"
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "item": {
+            "@id": "https://github.com/bananawalnut/memory-and-meaning#ref-0020"
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "item": {
+            "@id": "https://github.com/bananawalnut/memory-and-meaning#ref-0059"
+          }
+        }
+      ]
+    },
+    {
+      "@id": "https://github.com/bananawalnut/memory-and-meaning#list-week-W75",
+      "@type": "ItemList",
+      "name": "Weekly syllabus · W75 · Local metric and curvature",
+      "url": "https://github.com/bananawalnut/memory-and-meaning/blob/main/course/common-core.md#w75--local-metric-and-curvature",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "item": {
+            "@id": "https://github.com/bananawalnut/memory-and-meaning#ref-0082"
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "item": {
+            "@id": "https://github.com/bananawalnut/memory-and-meaning#ref-0059"
+          }
+        }
+      ]
+    },
+    {
+      "@id": "https://github.com/bananawalnut/memory-and-meaning#list-week-W76",
+      "@type": "ItemList",
+      "name": "Weekly syllabus · W76 · Optimal transport",
+      "url": "https://github.com/bananawalnut/memory-and-meaning/blob/main/course/common-core.md#w76--optimal-transport",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "item": {
+            "@id": "https://github.com/bananawalnut/memory-and-meaning#ref-0166"
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "item": {
+            "@id": "https://github.com/bananawalnut/memory-and-meaning#ref-0196"
+          }
+        }
+      ]
+    },
+    {
+      "@id": "https://github.com/bananawalnut/memory-and-meaning#list-week-W77",
+      "@type": "ItemList",
+      "name": "Weekly syllabus · W77 · Matching without labels",
+      "url": "https://github.com/bananawalnut/memory-and-meaning/blob/main/course/common-core.md#w77--matching-without-labels",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "item": {
+            "@id": "https://github.com/bananawalnut/memory-and-meaning#ref-0181"
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "item": {
+            "@id": "https://github.com/bananawalnut/memory-and-meaning#ref-0174"
+          }
+        }
+      ]
+    },
+    {
+      "@id": "https://github.com/bananawalnut/memory-and-meaning#list-week-W78",
+      "@type": "ItemList",
+      "name": "Weekly syllabus · W78 · Complexes and the nerve",
+      "url": "https://github.com/bananawalnut/memory-and-meaning/blob/main/course/common-core.md#w78--complexes-and-the-nerve",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "item": {
+            "@id": "https://github.com/bananawalnut/memory-and-meaning#ref-0003"
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "item": {
+            "@id": "https://github.com/bananawalnut/memory-and-meaning#ref-0176"
+          }
+        }
+      ]
+    },
+    {
+      "@id": "https://github.com/bananawalnut/memory-and-meaning#list-week-W79",
+      "@type": "ItemList",
+      "name": "Weekly syllabus · W79 · Chains, boundaries and holes",
+      "url": "https://github.com/bananawalnut/memory-and-meaning/blob/main/course/common-core.md#w79--chains-boundaries-and-holes",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "item": {
+            "@id": "https://github.com/bananawalnut/memory-and-meaning#ref-0003"
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "item": {
+            "@id": "https://github.com/bananawalnut/memory-and-meaning#ref-0055"
+          }
+        }
+      ]
+    },
+    {
+      "@id": "https://github.com/bananawalnut/memory-and-meaning#list-week-W80",
+      "@type": "ItemList",
+      "name": "Weekly syllabus · W80 · Persistence and energy barriers",
+      "url": "https://github.com/bananawalnut/memory-and-meaning/blob/main/course/common-core.md#w80--persistence-and-energy-barriers",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "item": {
+            "@id": "https://github.com/bananawalnut/memory-and-meaning#ref-0007"
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "item": {
+            "@id": "https://github.com/bananawalnut/memory-and-meaning#ref-0003"
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "item": {
+            "@id": "https://github.com/bananawalnut/memory-and-meaning#ref-0054"
+          }
+        }
+      ]
+    },
+    {
+      "@id": "https://github.com/bananawalnut/memory-and-meaning#list-week-W81",
+      "@type": "ItemList",
+      "name": "Weekly syllabus · W81 · Signed graphs, sections and gluing",
+      "url": "https://github.com/bananawalnut/memory-and-meaning/blob/main/course/common-core.md#w81--signed-graphs-sections-and-gluing",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "item": {
+            "@id": "https://github.com/bananawalnut/memory-and-meaning#ref-0186"
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "item": {
+            "@id": "https://github.com/bananawalnut/memory-and-meaning#ref-0191"
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "item": {
+            "@id": "https://github.com/bananawalnut/memory-and-meaning#ref-0112"
+          }
+        }
+      ]
+    },
+    {
+      "@id": "https://github.com/bananawalnut/memory-and-meaning#list-week-W82",
+      "@type": "ItemList",
+      "name": "Weekly syllabus · W82 · Sheaf Laplacians and local maps",
+      "url": "https://github.com/bananawalnut/memory-and-meaning/blob/main/course/common-core.md#w82--sheaf-laplacians-and-local-maps",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "item": {
+            "@id": "https://github.com/bananawalnut/memory-and-meaning#ref-0004"
+          }
+        }
+      ]
+    },
+    {
+      "@id": "https://github.com/bananawalnut/memory-and-meaning#list-week-W83",
+      "@type": "ItemList",
+      "name": "Weekly syllabus · W83 · Dynamical correspondence",
+      "url": "https://github.com/bananawalnut/memory-and-meaning/blob/main/course/common-core.md#w83--dynamical-correspondence",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "item": {
+            "@id": "https://github.com/bananawalnut/memory-and-meaning#ref-0009"
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "item": {
+            "@id": "https://github.com/bananawalnut/memory-and-meaning#ref-0021"
+          }
+        }
+      ]
+    },
+    {
+      "@id": "https://github.com/bananawalnut/memory-and-meaning#list-week-W84",
+      "@type": "ItemList",
+      "name": "Weekly syllabus · W84 · Qualifying project",
+      "url": "https://github.com/bananawalnut/memory-and-meaning/blob/main/course/common-core.md#w84--qualifying-project",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "item": {
+            "@id": "https://github.com/bananawalnut/memory-and-meaning#ref-0003"
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "item": {
+            "@id": "https://github.com/bananawalnut/memory-and-meaning#ref-0009"
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "item": {
+            "@id": "https://github.com/bananawalnut/memory-and-meaning#ref-0004"
+          }
+        }
+      ]
+    },
+    {
+      "@id": "https://github.com/bananawalnut/memory-and-meaning#list-week-A01",
+      "@type": "ItemList",
+      "name": "Studios & capstone · A01 · Define the linguistic contrast",
+      "url": "https://github.com/bananawalnut/memory-and-meaning/blob/main/course/studios-and-capstone.md#a01--define-the-linguistic-contrast",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "item": {
+            "@id": "https://github.com/bananawalnut/memory-and-meaning#ref-0049"
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "item": {
+            "@id": "https://github.com/bananawalnut/memory-and-meaning#ref-0005"
+          }
+        }
+      ]
+    },
+    {
+      "@id": "https://github.com/bananawalnut/memory-and-meaning#list-week-A02",
+      "@type": "ItemList",
+      "name": "Studios & capstone · A02 · Audit the codebook",
+      "url": "https://github.com/bananawalnut/memory-and-meaning/blob/main/course/studios-and-capstone.md#a02--audit-the-codebook",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "item": {
+            "@id": "https://github.com/bananawalnut/memory-and-meaning#ref-0168"
+          }
+        }
+      ]
+    },
+    {
+      "@id": "https://github.com/bananawalnut/memory-and-meaning#list-week-A03",
+      "@type": "ItemList",
+      "name": "Studios & capstone · A03 · Reconstruct a shortcut",
+      "url": "https://github.com/bananawalnut/memory-and-meaning/blob/main/course/studios-and-capstone.md#a03--reconstruct-a-shortcut",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "item": {
+            "@id": "https://github.com/bananawalnut/memory-and-meaning#ref-0005"
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "item": {
+            "@id": "https://github.com/bananawalnut/memory-and-meaning#ref-0184"
+          }
+        }
+      ]
+    },
+    {
+      "@id": "https://github.com/bananawalnut/memory-and-meaning#list-week-A04",
+      "@type": "ItemList",
+      "name": "Studios & capstone · A04 · Representational test",
+      "url": "https://github.com/bananawalnut/memory-and-meaning/blob/main/course/studios-and-capstone.md#a04--representational-test",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "item": {
+            "@id": "https://github.com/bananawalnut/memory-and-meaning#ref-0171"
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "item": {
+            "@id": "https://github.com/bananawalnut/memory-and-meaning#ref-0189"
+          }
+        }
+      ]
+    },
+    {
+      "@id": "https://github.com/bananawalnut/memory-and-meaning#list-week-A05",
+      "@type": "ItemList",
+      "name": "Studios & capstone · A05 · Human data inventory",
+      "url": "https://github.com/bananawalnut/memory-and-meaning/blob/main/course/studios-and-capstone.md#a05--human-data-inventory",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "item": {
+            "@id": "https://github.com/bananawalnut/memory-and-meaning#ref-0198"
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "item": {
+            "@id": "https://github.com/bananawalnut/memory-and-meaning#ref-0052"
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "item": {
+            "@id": "https://github.com/bananawalnut/memory-and-meaning#ref-0171"
+          }
+        }
+      ]
+    },
+    {
+      "@id": "https://github.com/bananawalnut/memory-and-meaning#list-week-A06",
+      "@type": "ItemList",
+      "name": "Studios & capstone · A06 · Panel replication",
+      "url": "https://github.com/bananawalnut/memory-and-meaning/blob/main/course/studios-and-capstone.md#a06--panel-replication",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "item": {
+            "@id": "https://github.com/bananawalnut/memory-and-meaning#ref-0198"
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "item": {
+            "@id": "https://github.com/bananawalnut/memory-and-meaning#ref-0171"
+          }
+        }
+      ]
+    },
+    {
+      "@id": "https://github.com/bananawalnut/memory-and-meaning#list-week-A07",
+      "@type": "ItemList",
+      "name": "Studios & capstone · A07 · Clock alignment",
+      "url": "https://github.com/bananawalnut/memory-and-meaning/blob/main/course/studios-and-capstone.md#a07--clock-alignment",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "item": {
+            "@id": "https://github.com/bananawalnut/memory-and-meaning#ref-0185"
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "item": {
+            "@id": "https://github.com/bananawalnut/memory-and-meaning#ref-0135"
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "item": {
+            "@id": "https://github.com/bananawalnut/memory-and-meaning#ref-0022"
+          }
+        }
+      ]
+    },
+    {
+      "@id": "https://github.com/bananawalnut/memory-and-meaning#list-week-A08",
+      "@type": "ItemList",
+      "name": "Studios & capstone · A08 · Models of a recording",
+      "url": "https://github.com/bananawalnut/memory-and-meaning/blob/main/course/studios-and-capstone.md#a08--models-of-a-recording",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "item": {
+            "@id": "https://github.com/bananawalnut/memory-and-meaning#ref-0051"
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "item": {
+            "@id": "https://github.com/bananawalnut/memory-and-meaning#ref-0016"
+          }
+        }
+      ]
+    },
+    {
+      "@id": "https://github.com/bananawalnut/memory-and-meaning#list-week-A09",
+      "@type": "ItemList",
+      "name": "Studios & capstone · A09 · Individual differences",
+      "url": "https://github.com/bananawalnut/memory-and-meaning/blob/main/course/studios-and-capstone.md#a09--individual-differences",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "item": {
+            "@id": "https://github.com/bananawalnut/memory-and-meaning#ref-0178"
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "item": {
+            "@id": "https://github.com/bananawalnut/memory-and-meaning#ref-0174"
+          }
+        }
+      ]
+    },
+    {
+      "@id": "https://github.com/bananawalnut/memory-and-meaning#list-week-A10",
+      "@type": "ItemList",
+      "name": "Studios & capstone · A10 · Speaker and listener",
+      "url": "https://github.com/bananawalnut/memory-and-meaning/blob/main/course/studios-and-capstone.md#a10--speaker-and-listener",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "item": {
+            "@id": "https://github.com/bananawalnut/memory-and-meaning#ref-0173"
+          }
+        }
+      ]
+    },
+    {
+      "@id": "https://github.com/bananawalnut/memory-and-meaning#list-week-A11",
+      "@type": "ItemList",
+      "name": "Studios & capstone · A11 · Uncertainty and audit",
+      "url": "https://github.com/bananawalnut/memory-and-meaning/blob/main/course/studios-and-capstone.md#a11--uncertainty-and-audit",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "item": {
+            "@id": "https://github.com/bananawalnut/memory-and-meaning#ref-0107"
+          }
+        }
+      ]
+    },
+    {
+      "@id": "https://github.com/bananawalnut/memory-and-meaning#list-week-A12",
+      "@type": "ItemList",
+      "name": "Studios & capstone · A12 · Defend the replication",
+      "url": "https://github.com/bananawalnut/memory-and-meaning/blob/main/course/studios-and-capstone.md#a12--defend-the-replication",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "item": {
+            "@id": "https://github.com/bananawalnut/memory-and-meaning#ref-0171"
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "item": {
+            "@id": "https://github.com/bananawalnut/memory-and-meaning#ref-0168"
+          }
+        }
+      ]
+    },
+    {
+      "@id": "https://github.com/bananawalnut/memory-and-meaning#list-week-B01",
+      "@type": "ItemList",
+      "name": "Studios & capstone · B01 · Specify the system",
+      "url": "https://github.com/bananawalnut/memory-and-meaning/blob/main/course/studios-and-capstone.md#b01--specify-the-system",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "item": {
+            "@id": "https://github.com/bananawalnut/memory-and-meaning#ref-0010"
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "item": {
+            "@id": "https://github.com/bananawalnut/memory-and-meaning#ref-0006"
+          }
+        }
+      ]
+    },
+    {
+      "@id": "https://github.com/bananawalnut/memory-and-meaning#list-week-B02",
+      "@type": "ItemList",
+      "name": "Studios & capstone · B02 · Derive the update",
+      "url": "https://github.com/bananawalnut/memory-and-meaning/blob/main/course/studios-and-capstone.md#b02--derive-the-update",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "item": {
+            "@id": "https://github.com/bananawalnut/memory-and-meaning#ref-0010"
+          }
+        }
+      ]
+    },
+    {
+      "@id": "https://github.com/bananawalnut/memory-and-meaning#list-week-B03",
+      "@type": "ItemList",
+      "name": "Studios & capstone · B03 · Exact symmetry",
+      "url": "https://github.com/bananawalnut/memory-and-meaning/blob/main/course/studios-and-capstone.md#b03--exact-symmetry",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "item": {
+            "@id": "https://github.com/bananawalnut/memory-and-meaning#ref-0118"
+          }
+        }
+      ]
+    },
+    {
+      "@id": "https://github.com/bananawalnut/memory-and-meaning#list-week-B04",
+      "@type": "ItemList",
+      "name": "Studios & capstone · B04 · Temperature and interference",
+      "url": "https://github.com/bananawalnut/memory-and-meaning/blob/main/course/studios-and-capstone.md#b04--temperature-and-interference",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "item": {
+            "@id": "https://github.com/bananawalnut/memory-and-meaning#ref-0006"
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "item": {
+            "@id": "https://github.com/bananawalnut/memory-and-meaning#ref-0001"
+          }
+        }
+      ]
+    },
+    {
+      "@id": "https://github.com/bananawalnut/memory-and-meaning#list-week-B05",
+      "@type": "ItemList",
+      "name": "Studios & capstone · B05 · Learn the bridge",
+      "url": "https://github.com/bananawalnut/memory-and-meaning/blob/main/course/studios-and-capstone.md#b05--learn-the-bridge",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "item": {
+            "@id": "https://github.com/bananawalnut/memory-and-meaning#ref-0170"
+          }
+        }
+      ]
+    },
+    {
+      "@id": "https://github.com/bananawalnut/memory-and-meaning#list-week-B06",
+      "@type": "ItemList",
+      "name": "Studios & capstone · B06 · Functional test",
+      "url": "https://github.com/bananawalnut/memory-and-meaning/blob/main/course/studios-and-capstone.md#b06--functional-test",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "item": {
+            "@id": "https://github.com/bananawalnut/memory-and-meaning#ref-0167"
+          }
+        }
+      ]
+    },
+    {
+      "@id": "https://github.com/bananawalnut/memory-and-meaning#list-week-B07",
+      "@type": "ItemList",
+      "name": "Studios & capstone · B07 · Controlled editing",
+      "url": "https://github.com/bananawalnut/memory-and-meaning/blob/main/course/studios-and-capstone.md#b07--controlled-editing",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "item": {
+            "@id": "https://github.com/bananawalnut/memory-and-meaning#ref-0179"
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "item": {
+            "@id": "https://github.com/bananawalnut/memory-and-meaning#ref-0190"
+          }
+        }
+      ]
+    },
+    {
+      "@id": "https://github.com/bananawalnut/memory-and-meaning#list-week-B08",
+      "@type": "ItemList",
+      "name": "Studios & capstone · B08 · Conditioning and causation",
+      "url": "https://github.com/bananawalnut/memory-and-meaning/blob/main/course/studios-and-capstone.md#b08--conditioning-and-causation",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "item": {
+            "@id": "https://github.com/bananawalnut/memory-and-meaning#ref-0009"
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "item": {
+            "@id": "https://github.com/bananawalnut/memory-and-meaning#ref-0048"
+          }
+        }
+      ]
+    },
+    {
+      "@id": "https://github.com/bananawalnut/memory-and-meaning#list-week-B09",
+      "@type": "ItemList",
+      "name": "Studios & capstone · B09 · Semantic challenge",
+      "url": "https://github.com/bananawalnut/memory-and-meaning/blob/main/course/studios-and-capstone.md#b09--semantic-challenge",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "item": {
+            "@id": "https://github.com/bananawalnut/memory-and-meaning#ref-0168"
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "item": {
+            "@id": "https://github.com/bananawalnut/memory-and-meaning#ref-0008"
+          }
+        }
+      ]
+    },
+    {
+      "@id": "https://github.com/bananawalnut/memory-and-meaning#list-week-B10",
+      "@type": "ItemList",
+      "name": "Studios & capstone · B10 · Layer and anchor uncertainty",
+      "url": "https://github.com/bananawalnut/memory-and-meaning/blob/main/course/studios-and-capstone.md#b10--layer-and-anchor-uncertainty",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "item": {
+            "@id": "https://github.com/bananawalnut/memory-and-meaning#ref-0180"
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "item": {
+            "@id": "https://github.com/bananawalnut/memory-and-meaning#ref-0183"
+          }
+        }
+      ]
+    },
+    {
+      "@id": "https://github.com/bananawalnut/memory-and-meaning#list-week-B11",
+      "@type": "ItemList",
+      "name": "Studios & capstone · B11 · Transport under loss",
+      "url": "https://github.com/bananawalnut/memory-and-meaning/blob/main/course/studios-and-capstone.md#b11--transport-under-loss",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "item": {
+            "@id": "https://github.com/bananawalnut/memory-and-meaning#ref-0182"
+          }
+        }
+      ]
+    },
+    {
+      "@id": "https://github.com/bananawalnut/memory-and-meaning#list-week-B12",
+      "@type": "ItemList",
+      "name": "Studios & capstone · B12 · Defend the replication",
+      "url": "https://github.com/bananawalnut/memory-and-meaning/blob/main/course/studios-and-capstone.md#b12--defend-the-replication",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "item": {
+            "@id": "https://github.com/bananawalnut/memory-and-meaning#ref-0010"
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "item": {
+            "@id": "https://github.com/bananawalnut/memory-and-meaning#ref-0179"
+          }
+        }
+      ]
+    },
+    {
+      "@id": "https://github.com/bananawalnut/memory-and-meaning#list-week-C01",
+      "@type": "ItemList",
+      "name": "Studios & capstone · C01 · Symmetry and identifiability",
+      "url": "https://github.com/bananawalnut/memory-and-meaning/blob/main/course/studios-and-capstone.md#c01--symmetry-and-identifiability",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "item": {
+            "@id": "https://github.com/bananawalnut/memory-and-meaning#ref-0027"
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "item": {
+            "@id": "https://github.com/bananawalnut/memory-and-meaning#ref-0170"
+          }
+        }
+      ]
+    },
+    {
+      "@id": "https://github.com/bananawalnut/memory-and-meaning#list-week-C02",
+      "@type": "ItemList",
+      "name": "Studios & capstone · C02 · Transport plan",
+      "url": "https://github.com/bananawalnut/memory-and-meaning/blob/main/course/studios-and-capstone.md#c02--transport-plan",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "item": {
+            "@id": "https://github.com/bananawalnut/memory-and-meaning#ref-0166"
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "item": {
+            "@id": "https://github.com/bananawalnut/memory-and-meaning#ref-0181"
+          }
+        }
+      ]
+    },
+    {
+      "@id": "https://github.com/bananawalnut/memory-and-meaning#list-week-C03",
+      "@type": "ItemList",
+      "name": "Studios & capstone · C03 · Relational matching",
+      "url": "https://github.com/bananawalnut/memory-and-meaning/blob/main/course/studios-and-capstone.md#c03--relational-matching",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "item": {
+            "@id": "https://github.com/bananawalnut/memory-and-meaning#ref-0196"
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "item": {
+            "@id": "https://github.com/bananawalnut/memory-and-meaning#ref-0174"
+          }
+        }
+      ]
+    },
+    {
+      "@id": "https://github.com/bananawalnut/memory-and-meaning#list-week-C04",
+      "@type": "ItemList",
+      "name": "Studios & capstone · C04 · Unmatched mass",
+      "url": "https://github.com/bananawalnut/memory-and-meaning/blob/main/course/studios-and-capstone.md#c04--unmatched-mass",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "item": {
+            "@id": "https://github.com/bananawalnut/memory-and-meaning#ref-0182"
+          }
+        }
+      ]
+    },
+    {
+      "@id": "https://github.com/bananawalnut/memory-and-meaning#list-week-C05",
+      "@type": "ItemList",
+      "name": "Studios & capstone · C05 · Persistence by hand",
+      "url": "https://github.com/bananawalnut/memory-and-meaning/blob/main/course/studios-and-capstone.md#c05--persistence-by-hand",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "item": {
+            "@id": "https://github.com/bananawalnut/memory-and-meaning#ref-0003"
+          }
+        }
+      ]
+    },
+    {
+      "@id": "https://github.com/bananawalnut/memory-and-meaning#list-week-C06",
+      "@type": "ItemList",
+      "name": "Studios & capstone · C06 · Noise and stability",
+      "url": "https://github.com/bananawalnut/memory-and-meaning/blob/main/course/studios-and-capstone.md#c06--noise-and-stability",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "item": {
+            "@id": "https://github.com/bananawalnut/memory-and-meaning#ref-0054"
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "item": {
+            "@id": "https://github.com/bananawalnut/memory-and-meaning#ref-0003"
+          }
+        }
+      ]
+    },
+    {
+      "@id": "https://github.com/bananawalnut/memory-and-meaning#list-week-C07",
+      "@type": "ItemList",
+      "name": "Studios & capstone · C07 · Energy topology",
+      "url": "https://github.com/bananawalnut/memory-and-meaning/blob/main/course/studios-and-capstone.md#c07--energy-topology",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "item": {
+            "@id": "https://github.com/bananawalnut/memory-and-meaning#ref-0007"
+          }
+        }
+      ]
+    },
+    {
+      "@id": "https://github.com/bananawalnut/memory-and-meaning#list-week-C08",
+      "@type": "ItemList",
+      "name": "Studios & capstone · C08 · Transport around a cycle",
+      "url": "https://github.com/bananawalnut/memory-and-meaning/blob/main/course/studios-and-capstone.md#c08--transport-around-a-cycle",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "item": {
+            "@id": "https://github.com/bananawalnut/memory-and-meaning#ref-0191"
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "item": {
+            "@id": "https://github.com/bananawalnut/memory-and-meaning#ref-0004"
+          }
+        }
+      ]
+    },
+    {
+      "@id": "https://github.com/bananawalnut/memory-and-meaning#list-week-C09",
+      "@type": "ItemList",
+      "name": "Studios & capstone · C09 · Local compatibility",
+      "url": "https://github.com/bananawalnut/memory-and-meaning/blob/main/course/studios-and-capstone.md#c09--local-compatibility",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "item": {
+            "@id": "https://github.com/bananawalnut/memory-and-meaning#ref-0186"
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "item": {
+            "@id": "https://github.com/bananawalnut/memory-and-meaning#ref-0004"
+          }
+        }
+      ]
+    },
+    {
+      "@id": "https://github.com/bananawalnut/memory-and-meaning#list-week-C10",
+      "@type": "ItemList",
+      "name": "Studios & capstone · C10 · Fit patchwise maps",
+      "url": "https://github.com/bananawalnut/memory-and-meaning/blob/main/course/studios-and-capstone.md#c10--fit-patchwise-maps",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "item": {
+            "@id": "https://github.com/bananawalnut/memory-and-meaning#ref-0178"
+          }
+        }
+      ]
+    },
+    {
+      "@id": "https://github.com/bananawalnut/memory-and-meaning#list-week-C11",
+      "@type": "ItemList",
+      "name": "Studios & capstone · C11 · Consistency trade-off",
+      "url": "https://github.com/bananawalnut/memory-and-meaning/blob/main/course/studios-and-capstone.md#c11--consistency-trade-off",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "item": {
+            "@id": "https://github.com/bananawalnut/memory-and-meaning#ref-0004"
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "item": {
+            "@id": "https://github.com/bananawalnut/memory-and-meaning#ref-0015"
+          }
+        }
+      ]
+    },
+    {
+      "@id": "https://github.com/bananawalnut/memory-and-meaning#list-week-C12",
+      "@type": "ItemList",
+      "name": "Studios & capstone · C12 · Defend the replication",
+      "url": "https://github.com/bananawalnut/memory-and-meaning/blob/main/course/studios-and-capstone.md#c12--defend-the-replication",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "item": {
+            "@id": "https://github.com/bananawalnut/memory-and-meaning#ref-0196"
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "item": {
+            "@id": "https://github.com/bananawalnut/memory-and-meaning#ref-0003"
+          }
+        }
+      ]
+    },
+    {
+      "@id": "https://github.com/bananawalnut/memory-and-meaning#list-week-D01",
+      "@type": "ItemList",
+      "name": "Studios & capstone · D01 · Separate the endpoints",
+      "url": "https://github.com/bananawalnut/memory-and-meaning/blob/main/course/studios-and-capstone.md#d01--separate-the-endpoints",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "item": {
+            "@id": "https://github.com/bananawalnut/memory-and-meaning#ref-0193"
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "item": {
+            "@id": "https://github.com/bananawalnut/memory-and-meaning#ref-0194"
+          }
+        }
+      ]
+    },
+    {
+      "@id": "https://github.com/bananawalnut/memory-and-meaning#list-week-D02",
+      "@type": "ItemList",
+      "name": "Studios & capstone · D02 · Inventory a model",
+      "url": "https://github.com/bananawalnut/memory-and-meaning/blob/main/course/studios-and-capstone.md#d02--inventory-a-model",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "item": {
+            "@id": "https://github.com/bananawalnut/memory-and-meaning#ref-0175"
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "item": {
+            "@id": "https://github.com/bananawalnut/memory-and-meaning#ref-0053"
+          }
+        }
+      ]
+    },
+    {
+      "@id": "https://github.com/bananawalnut/memory-and-meaning#list-week-D03",
+      "@type": "ItemList",
+      "name": "Studios & capstone · D03 · Reduction and approximation",
+      "url": "https://github.com/bananawalnut/memory-and-meaning/blob/main/course/studios-and-capstone.md#d03--reduction-and-approximation",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "item": {
+            "@id": "https://github.com/bananawalnut/memory-and-meaning#ref-0175"
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "item": {
+            "@id": "https://github.com/bananawalnut/memory-and-meaning#ref-0010"
+          }
+        }
+      ]
+    },
+    {
+      "@id": "https://github.com/bananawalnut/memory-and-meaning#list-week-D04",
+      "@type": "ItemList",
+      "name": "Studios & capstone · D04 · Tensor costs",
+      "url": "https://github.com/bananawalnut/memory-and-meaning/blob/main/course/studios-and-capstone.md#d04--tensor-costs",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "item": {
+            "@id": "https://github.com/bananawalnut/memory-and-meaning#ref-0175"
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "item": {
+            "@id": "https://github.com/bananawalnut/memory-and-meaning#ref-0059"
+          }
+        }
+      ]
+    },
+    {
+      "@id": "https://github.com/bananawalnut/memory-and-meaning#list-week-D05",
+      "@type": "ItemList",
+      "name": "Studios & capstone · D05 · Paper replay",
+      "url": "https://github.com/bananawalnut/memory-and-meaning/blob/main/course/studios-and-capstone.md#d05--paper-replay",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "item": {
+            "@id": "https://github.com/bananawalnut/memory-and-meaning#ref-0053"
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "item": {
+            "@id": "https://github.com/bananawalnut/memory-and-meaning#ref-0175"
+          }
+        }
+      ]
+    },
+    {
+      "@id": "https://github.com/bananawalnut/memory-and-meaning#list-week-D06",
+      "@type": "ItemList",
+      "name": "Studios & capstone · D06 · Model competing histories",
+      "url": "https://github.com/bananawalnut/memory-and-meaning/blob/main/course/studios-and-capstone.md#d06--model-competing-histories",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "item": {
+            "@id": "https://github.com/bananawalnut/memory-and-meaning#ref-0172"
+          }
+        }
+      ]
+    },
+    {
+      "@id": "https://github.com/bananawalnut/memory-and-meaning#list-week-D07",
+      "@type": "ItemList",
+      "name": "Studios & capstone · D07 · Implement a coupled recurrence",
+      "url": "https://github.com/bananawalnut/memory-and-meaning/blob/main/course/studios-and-capstone.md#d07--implement-a-coupled-recurrence",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "item": {
+            "@id": "https://github.com/bananawalnut/memory-and-meaning#ref-0024"
+          }
+        }
+      ]
+    },
+    {
+      "@id": "https://github.com/bananawalnut/memory-and-meaning#list-week-D08",
+      "@type": "ItemList",
+      "name": "Studios & capstone · D08 · Interference and reinstatement",
+      "url": "https://github.com/bananawalnut/memory-and-meaning/blob/main/course/studios-and-capstone.md#d08--interference-and-reinstatement",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "item": {
+            "@id": "https://github.com/bananawalnut/memory-and-meaning#ref-0194"
+          }
+        }
+      ]
+    },
+    {
+      "@id": "https://github.com/bananawalnut/memory-and-meaning#list-week-D09",
+      "@type": "ItemList",
+      "name": "Studios & capstone · D09 · Resource matching",
+      "url": "https://github.com/bananawalnut/memory-and-meaning/blob/main/course/studios-and-capstone.md#d09--resource-matching",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "item": {
+            "@id": "https://github.com/bananawalnut/memory-and-meaning#ref-0175"
+          }
+        }
+      ]
+    },
+    {
+      "@id": "https://github.com/bananawalnut/memory-and-meaning#list-week-D10",
+      "@type": "ItemList",
+      "name": "Studios & capstone · D10 · Observability",
+      "url": "https://github.com/bananawalnut/memory-and-meaning/blob/main/course/studios-and-capstone.md#d10--observability",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "item": {
+            "@id": "https://github.com/bananawalnut/memory-and-meaning#ref-0022"
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "item": {
+            "@id": "https://github.com/bananawalnut/memory-and-meaning#ref-0171"
+          }
+        }
+      ]
+    },
+    {
+      "@id": "https://github.com/bananawalnut/memory-and-meaning#list-week-D11",
+      "@type": "ItemList",
+      "name": "Studios & capstone · D11 · Specificity and ablation",
+      "url": "https://github.com/bananawalnut/memory-and-meaning/blob/main/course/studios-and-capstone.md#d11--specificity-and-ablation",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "item": {
+            "@id": "https://github.com/bananawalnut/memory-and-meaning#ref-0179"
+          }
+        }
+      ]
+    },
+    {
+      "@id": "https://github.com/bananawalnut/memory-and-meaning#list-week-D12",
+      "@type": "ItemList",
+      "name": "Studios & capstone · D12 · Defend the replication",
+      "url": "https://github.com/bananawalnut/memory-and-meaning/blob/main/course/studios-and-capstone.md#d12--defend-the-replication",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "item": {
+            "@id": "https://github.com/bananawalnut/memory-and-meaning#ref-0175"
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "item": {
+            "@id": "https://github.com/bananawalnut/memory-and-meaning#ref-0193"
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "item": {
+            "@id": "https://github.com/bananawalnut/memory-and-meaning#ref-0194"
+          }
+        }
+      ]
+    },
+    {
+      "@id": "https://github.com/bananawalnut/memory-and-meaning#list-week-C99",
+      "@type": "ItemList",
+      "name": "Studios & capstone · C99 · Feasibility and access",
+      "url": "https://github.com/bananawalnut/memory-and-meaning/blob/main/course/studios-and-capstone.md#c99--feasibility-and-access",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "item": {
+            "@id": "https://github.com/bananawalnut/memory-and-meaning#ref-0184"
+          }
+        }
+      ]
+    },
+    {
+      "@id": "https://github.com/bananawalnut/memory-and-meaning#list-week-C100",
+      "@type": "ItemList",
+      "name": "Studios & capstone · C100 · Precision and plan",
+      "url": "https://github.com/bananawalnut/memory-and-meaning/blob/main/course/studios-and-capstone.md#c100--precision-and-plan",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "item": {
+            "@id": "https://github.com/bananawalnut/memory-and-meaning#ref-0188"
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "item": {
+            "@id": "https://github.com/bananawalnut/memory-and-meaning#ref-0014"
+          }
+        }
+      ]
+    },
+    {
+      "@id": "https://github.com/bananawalnut/memory-and-meaning#list-week-C102",
+      "@type": "ItemList",
+      "name": "Studios & capstone · C102 · Counterexample",
+      "url": "https://github.com/bananawalnut/memory-and-meaning/blob/main/course/studios-and-capstone.md#c102--counterexample",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "item": {
+            "@id": "https://github.com/bananawalnut/memory-and-meaning#ref-0183"
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "item": {
+            "@id": "https://github.com/bananawalnut/memory-and-meaning#ref-0170"
+          }
+        }
+      ]
+    },
+    {
+      "@id": "https://github.com/bananawalnut/memory-and-meaning#list-labs-run-your-first-lab",
+      "@type": "ItemList",
+      "name": "Practical guide · Run your first lab",
+      "url": "https://github.com/bananawalnut/memory-and-meaning/blob/main/course/practical-guide.md#run-your-first-lab",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "item": {
+            "@id": "https://github.com/bananawalnut/memory-and-meaning#ref-0197"
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "item": {
+            "@id": "https://github.com/bananawalnut/memory-and-meaning#ref-0028"
+          }
+        }
+      ]
+    },
+    {
+      "@id": "https://github.com/bananawalnut/memory-and-meaning#list-lab-02",
+      "@type": "ItemList",
+      "name": "Practical guide · Lab 02 · A real lexical baseline",
+      "url": "https://github.com/bananawalnut/memory-and-meaning/blob/main/course/practical-guide.md#lab-02--a-real-lexical-baseline",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "item": {
+            "@id": "https://github.com/bananawalnut/memory-and-meaning#ref-0168"
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "item": {
+            "@id": "https://github.com/bananawalnut/memory-and-meaning#ref-0169"
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "item": {
+            "@id": "https://github.com/bananawalnut/memory-and-meaning#ref-0005"
+          }
+        }
+      ]
+    },
+    {
+      "@id": "https://github.com/bananawalnut/memory-and-meaning#list-lab-07",
+      "@type": "ItemList",
+      "name": "Practical guide · Lab 07 · Replicating the modern retrieval identity",
+      "url": "https://github.com/bananawalnut/memory-and-meaning/blob/main/course/practical-guide.md#lab-07--replicating-the-modern-retrieval-identity",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "item": {
+            "@id": "https://github.com/bananawalnut/memory-and-meaning#ref-0010"
+          }
+        }
+      ]
+    },
+    {
+      "@id": "https://github.com/bananawalnut/memory-and-meaning#list-labs-replication-briefs",
+      "@type": "ItemList",
+      "name": "Practical guide · Replication briefs",
+      "url": "https://github.com/bananawalnut/memory-and-meaning/blob/main/course/practical-guide.md#replication-briefs",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "item": {
+            "@id": "https://github.com/bananawalnut/memory-and-meaning#ref-0168"
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "item": {
+            "@id": "https://github.com/bananawalnut/memory-and-meaning#ref-0010"
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "item": {
+            "@id": "https://github.com/bananawalnut/memory-and-meaning#ref-0006"
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 4,
+          "item": {
+            "@id": "https://github.com/bananawalnut/memory-and-meaning#ref-0171"
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 5,
+          "item": {
+            "@id": "https://github.com/bananawalnut/memory-and-meaning#ref-0198"
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 6,
+          "item": {
+            "@id": "https://github.com/bananawalnut/memory-and-meaning#ref-0052"
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 7,
+          "item": {
+            "@id": "https://github.com/bananawalnut/memory-and-meaning#ref-0175"
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 8,
+          "item": {
+            "@id": "https://github.com/bananawalnut/memory-and-meaning#ref-0053"
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 9,
+          "item": {
+            "@id": "https://github.com/bananawalnut/memory-and-meaning#ref-0008"
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 10,
+          "item": {
+            "@id": "https://github.com/bananawalnut/memory-and-meaning#ref-0196"
+          }
+        }
+      ]
+    }
+  ]
+}

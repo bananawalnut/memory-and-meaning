@@ -1,0 +1,2653 @@
+{
+  "@context": {
+    "@vocab": "https://schema.org/",
+    "url": {
+      "@type": "@id"
+    },
+    "sameAs": {
+      "@type": "@id"
+    }
+  },
+  "@graph": [
+    {
+      "@id": "https://github.com/bananawalnut/memory-and-meaning#ref-0001",
+      "@type": "ScholarlyArticle",
+      "genre": "Paper",
+      "name": "Dense Associative Memory for Pattern Recognition",
+      "url": "https://arxiv.org/abs/1606.01164",
+      "sameAs": [
+        "https://arxiv.org/pdf/1606.01164"
+      ],
+      "keywords": "Associative memory and attention",
+      "author": [
+        {
+          "@type": "Person",
+          "name": "Dmitry Krotov"
+        },
+        {
+          "@type": "Person",
+          "name": "John J Hopfield"
+        }
+      ],
+      "datePublished": "2016",
+      "identifier": [
+        "arXiv:1606.01164"
+      ]
+    },
+    {
+      "@id": "https://github.com/bananawalnut/memory-and-meaning#ref-0002",
+      "@type": "ScholarlyArticle",
+      "genre": "Paper",
+      "name": "Attention Is All You Need",
+      "url": "https://arxiv.org/abs/1706.03762",
+      "keywords": "Associative memory and attention",
+      "author": [
+        {
+          "@type": "Person",
+          "name": "Ashish Vaswani"
+        },
+        {
+          "@type": "Person",
+          "name": "Noam Shazeer"
+        },
+        {
+          "@type": "Person",
+          "name": "Niki Parmar"
+        },
+        {
+          "@type": "Person",
+          "name": "Jakob Uszkoreit"
+        },
+        {
+          "@type": "Person",
+          "name": "Llion Jones"
+        },
+        {
+          "@type": "Person",
+          "name": "Aidan N. Gomez"
+        },
+        {
+          "@type": "Person",
+          "name": "Lukasz Kaiser"
+        },
+        {
+          "@type": "Person",
+          "name": "Illia Polosukhin"
+        }
+      ],
+      "datePublished": "2017",
+      "identifier": [
+        "arXiv:1706.03762"
+      ]
+    },
+    {
+      "@id": "https://github.com/bananawalnut/memory-and-meaning#ref-0003",
+      "@type": "ScholarlyArticle",
+      "genre": "Paper",
+      "name": "An introduction to Topological Data Analysis: fundamental and practical aspects for data scientists",
+      "url": "https://arxiv.org/abs/1710.04019",
+      "keywords": "Topology and geometry",
+      "author": [
+        {
+          "@type": "Person",
+          "name": "Frédéric Chazal"
+        },
+        {
+          "@type": "Person",
+          "name": "Bertrand Michel"
+        }
+      ],
+      "datePublished": "2017",
+      "identifier": [
+        "arXiv:1710.04019"
+      ]
+    },
+    {
+      "@id": "https://github.com/bananawalnut/memory-and-meaning#ref-0004",
+      "@type": "ScholarlyArticle",
+      "genre": "Paper",
+      "name": "Toward a Spectral Theory of Cellular Sheaves",
+      "url": "https://arxiv.org/abs/1808.01513",
+      "keywords": "Topology and geometry",
+      "author": [
+        {
+          "@type": "Person",
+          "name": "Jakob Hansen"
+        },
+        {
+          "@type": "Person",
+          "name": "Robert Ghrist"
+        }
+      ],
+      "datePublished": "2018",
+      "identifier": [
+        "doi:10.1007/s41468-019-00038-7",
+        "arXiv:1808.01513"
+      ]
+    },
+    {
+      "@id": "https://github.com/bananawalnut/memory-and-meaning#ref-0005",
+      "@type": "ScholarlyArticle",
+      "genre": "Paper",
+      "name": "WiC: the Word-in-Context Dataset for Evaluating Context-Sensitive Meaning Representations",
+      "url": "https://arxiv.org/abs/1808.09121",
+      "keywords": "Language and lexical meaning",
+      "author": [
+        {
+          "@type": "Person",
+          "name": "Mohammad Taher Pilehvar"
+        },
+        {
+          "@type": "Person",
+          "name": "Jose Camacho-Collados"
+        }
+      ],
+      "datePublished": "2018",
+      "identifier": [
+        "arXiv:1808.09121"
+      ]
+    },
+    {
+      "@id": "https://github.com/bananawalnut/memory-and-meaning#ref-0006",
+      "@type": "ScholarlyArticle",
+      "genre": "Paper",
+      "name": "Hopfield Networks is All You Need",
+      "url": "https://arxiv.org/abs/2008.02217",
+      "keywords": "Associative memory and attention",
+      "author": [
+        {
+          "@type": "Person",
+          "name": "Hubert Ramsauer"
+        },
+        {
+          "@type": "Person",
+          "name": "Bernhard Schäfl"
+        },
+        {
+          "@type": "Person",
+          "name": "Johannes Lehner"
+        },
+        {
+          "@type": "Person",
+          "name": "Philipp Seidl"
+        },
+        {
+          "@type": "Person",
+          "name": "Michael Widrich"
+        },
+        {
+          "@type": "Person",
+          "name": "Thomas Adler"
+        },
+        {
+          "@type": "Person",
+          "name": "Lukas Gruber"
+        },
+        {
+          "@type": "Person",
+          "name": "Markus Holzleitner"
+        },
+        {
+          "@type": "Person",
+          "name": "Milena Pavlović"
+        },
+        {
+          "@type": "Person",
+          "name": "Geir Kjetil Sandve"
+        },
+        {
+          "@type": "Person",
+          "name": "Victor Greiff"
+        },
+        {
+          "@type": "Person",
+          "name": "David Kreil"
+        },
+        {
+          "@type": "Person",
+          "name": "Michael Kopp"
+        },
+        {
+          "@type": "Person",
+          "name": "Günter Klambauer"
+        },
+        {
+          "@type": "Person",
+          "name": "Johannes Brandstetter"
+        },
+        {
+          "@type": "Person",
+          "name": "Sepp Hochreiter"
+        }
+      ],
+      "datePublished": "2020",
+      "identifier": [
+        "arXiv:2008.02217"
+      ]
+    },
+    {
+      "@id": "https://github.com/bananawalnut/memory-and-meaning#ref-0007",
+      "@type": "ScholarlyArticle",
+      "genre": "Paper",
+      "name": "Representations of Energy Landscapes by Sublevelset Persistent Homology: An Example With n-Alkanes",
+      "url": "https://arxiv.org/abs/2011.00918",
+      "keywords": "Topology and geometry",
+      "author": [
+        {
+          "@type": "Person",
+          "name": "Joshua Mirth"
+        },
+        {
+          "@type": "Person",
+          "name": "Yanqin Zhai"
+        },
+        {
+          "@type": "Person",
+          "name": "Johnathan Bush"
+        },
+        {
+          "@type": "Person",
+          "name": "Enrique G Alvarado"
+        },
+        {
+          "@type": "Person",
+          "name": "Howie Jordan"
+        },
+        {
+          "@type": "Person",
+          "name": "Mark Heim"
+        },
+        {
+          "@type": "Person",
+          "name": "Bala Krishnamoorthy"
+        },
+        {
+          "@type": "Person",
+          "name": "Markus Pflaum"
+        },
+        {
+          "@type": "Person",
+          "name": "Aurora Clark"
+        },
+        {
+          "@type": "Person",
+          "name": "Yang Zhang"
+        },
+        {
+          "@type": "Person",
+          "name": "Henry Adams"
+        }
+      ],
+      "datePublished": "2020",
+      "identifier": [
+        "doi:10.1063/5.0036747",
+        "arXiv:2011.00918"
+      ]
+    },
+    {
+      "@id": "https://github.com/bananawalnut/memory-and-meaning#ref-0008",
+      "@type": "ScholarlyArticle",
+      "genre": "Paper",
+      "name": "Relative representations enable zero-shot latent space communication",
+      "url": "https://arxiv.org/abs/2209.15430",
+      "keywords": "Brain and model alignment",
+      "author": [
+        {
+          "@type": "Person",
+          "name": "Luca Moschella"
+        },
+        {
+          "@type": "Person",
+          "name": "Valentino Maiorca"
+        },
+        {
+          "@type": "Person",
+          "name": "Marco Fumero"
+        },
+        {
+          "@type": "Person",
+          "name": "Antonio Norelli"
+        },
+        {
+          "@type": "Person",
+          "name": "Francesco Locatello"
+        },
+        {
+          "@type": "Person",
+          "name": "Emanuele Rodolà"
+        }
+      ],
+      "datePublished": "2022",
+      "identifier": [
+        "arXiv:2209.15430"
+      ]
+    },
+    {
+      "@id": "https://github.com/bananawalnut/memory-and-meaning#ref-0009",
+      "@type": "ScholarlyArticle",
+      "genre": "Paper",
+      "name": "Beyond Geometry: Comparing the Temporal Structure of Computation in Neural Circuits with Dynamical Similarity Analysis",
+      "url": "https://arxiv.org/abs/2306.10168",
+      "keywords": "Brain and model alignment",
+      "author": [
+        {
+          "@type": "Person",
+          "name": "Mitchell Ostrow"
+        },
+        {
+          "@type": "Person",
+          "name": "Adam Eisen"
+        },
+        {
+          "@type": "Person",
+          "name": "Leo Kozachkov"
+        },
+        {
+          "@type": "Person",
+          "name": "Ila Fiete"
+        }
+      ],
+      "datePublished": "2023",
+      "identifier": [
+        "arXiv:2306.10168"
+      ]
+    },
+    {
+      "@id": "https://github.com/bananawalnut/memory-and-meaning#ref-0010",
+      "@type": "ScholarlyArticle",
+      "genre": "Paper",
+      "name": "Large Associative Memory Problem in Neurobiology and Machine Learning",
+      "url": "https://arxiv.org/abs/2008.06996",
+      "sameAs": [
+        "https://arxiv.org/html/2008.06996v3",
+        "https://arxiv.org/pdf/2008.06996"
+      ],
+      "keywords": "Associative memory and attention",
+      "author": [
+        {
+          "@type": "Person",
+          "name": "Dmitry Krotov"
+        },
+        {
+          "@type": "Person",
+          "name": "John Hopfield"
+        }
+      ],
+      "datePublished": "2021",
+      "identifier": [
+        "arXiv:2008.06996"
+      ]
+    },
+    {
+      "@id": "https://github.com/bananawalnut/memory-and-meaning#ref-0011",
+      "@type": "LearningResource",
+      "genre": "Tutorial",
+      "name": "Neuromatch · Linear Algebra (W0D3)",
+      "url": "https://compneuro.neuromatch.io/tutorials/W0D3_LinearAlgebra/chapter_title.html",
+      "learningResourceType": "Tutorial"
+    },
+    {
+      "@id": "https://github.com/bananawalnut/memory-and-meaning#ref-0012",
+      "@type": "LearningResource",
+      "genre": "Tutorial",
+      "name": "Neuromatch · Calculus (W0D4)",
+      "url": "https://compneuro.neuromatch.io/tutorials/W0D4_Calculus/chapter_title.html",
+      "learningResourceType": "Tutorial"
+    },
+    {
+      "@id": "https://github.com/bananawalnut/memory-and-meaning#ref-0013",
+      "@type": "LearningResource",
+      "genre": "Tutorial",
+      "name": "Neuromatch · Tutorial 2: Linear regression with MLE",
+      "url": "https://compneuro.neuromatch.io/tutorials/W1D2_ModelFitting/student/W1D2_Tutorial2.html",
+      "learningResourceType": "Tutorial"
+    },
+    {
+      "@id": "https://github.com/bananawalnut/memory-and-meaning#ref-0014",
+      "@type": "LearningResource",
+      "genre": "Tutorial",
+      "name": "Neuromatch · Tutorial 3: Confidence intervals and bootstrapping",
+      "url": "https://compneuro.neuromatch.io/tutorials/W1D2_ModelFitting/student/W1D2_Tutorial3.html",
+      "learningResourceType": "Tutorial"
+    },
+    {
+      "@id": "https://github.com/bananawalnut/memory-and-meaning#ref-0015",
+      "@type": "LearningResource",
+      "genre": "Tutorial",
+      "name": "Neuromatch · Tutorial 6: Model Selection: Cross-validation",
+      "url": "https://compneuro.neuromatch.io/tutorials/W1D2_ModelFitting/student/W1D2_Tutorial6.html",
+      "learningResourceType": "Tutorial"
+    },
+    {
+      "@id": "https://github.com/bananawalnut/memory-and-meaning#ref-0016",
+      "@type": "LearningResource",
+      "genre": "Tutorial",
+      "name": "Neuromatch · Tutorial 1: GLMs for Encoding",
+      "url": "https://compneuro.neuromatch.io/tutorials/W1D3_GeneralizedLinearModels/student/W1D3_Tutorial1.html",
+      "learningResourceType": "Tutorial"
+    },
+    {
+      "@id": "https://github.com/bananawalnut/memory-and-meaning#ref-0017",
+      "@type": "LearningResource",
+      "genre": "Tutorial",
+      "name": "Neuromatch · Tutorial 2: Classifiers and regularizers",
+      "url": "https://compneuro.neuromatch.io/tutorials/W1D3_GeneralizedLinearModels/student/W1D3_Tutorial2.html",
+      "learningResourceType": "Tutorial"
+    },
+    {
+      "@id": "https://github.com/bananawalnut/memory-and-meaning#ref-0018",
+      "@type": "LearningResource",
+      "genre": "Tutorial",
+      "name": "Neuromatch · Tutorial 2: Principal Component Analysis",
+      "url": "https://compneuro.neuromatch.io/tutorials/W1D4_DimensionalityReduction/student/W1D4_Tutorial2.html",
+      "learningResourceType": "Tutorial"
+    },
+    {
+      "@id": "https://github.com/bananawalnut/memory-and-meaning#ref-0019",
+      "@type": "LearningResource",
+      "genre": "Tutorial",
+      "name": "Neuromatch · Tutorial 3: Dimensionality Reduction & Reconstruction",
+      "url": "https://compneuro.neuromatch.io/tutorials/W1D4_DimensionalityReduction/student/W1D4_Tutorial3.html",
+      "learningResourceType": "Tutorial"
+    },
+    {
+      "@id": "https://github.com/bananawalnut/memory-and-meaning#ref-0020",
+      "@type": "LearningResource",
+      "genre": "Tutorial",
+      "name": "Neuromatch · Tutorial 4: Nonlinear Dimensionality Reduction",
+      "url": "https://compneuro.neuromatch.io/tutorials/W1D4_DimensionalityReduction/student/W1D4_Tutorial4.html",
+      "learningResourceType": "Tutorial"
+    },
+    {
+      "@id": "https://github.com/bananawalnut/memory-and-meaning#ref-0021",
+      "@type": "LearningResource",
+      "genre": "Tutorial",
+      "name": "Neuromatch · Tutorial 1: Linear dynamical systems",
+      "url": "https://compneuro.neuromatch.io/tutorials/W2D3_LinearSystems/student/W2D3_Tutorial1.html",
+      "learningResourceType": "Tutorial"
+    },
+    {
+      "@id": "https://github.com/bananawalnut/memory-and-meaning#ref-0022",
+      "@type": "LearningResource",
+      "genre": "Tutorial",
+      "name": "Neuromatch · Tutorial 4: Autoregressive models",
+      "url": "https://compneuro.neuromatch.io/tutorials/W2D3_LinearSystems/student/W2D3_Tutorial4.html",
+      "learningResourceType": "Tutorial"
+    },
+    {
+      "@id": "https://github.com/bananawalnut/memory-and-meaning#ref-0023",
+      "@type": "LearningResource",
+      "genre": "Tutorial",
+      "name": "Neuromatch · Tutorial 1: The Leaky Integrate-and-Fire (LIF) Neuron Model",
+      "url": "https://compneuro.neuromatch.io/tutorials/W2D4_BiologicalNeuronModels/student/W2D4_Tutorial1.html",
+      "learningResourceType": "Tutorial"
+    },
+    {
+      "@id": "https://github.com/bananawalnut/memory-and-meaning#ref-0024",
+      "@type": "LearningResource",
+      "genre": "Tutorial",
+      "name": "Neuromatch · Tutorial 3: Synaptic transmission - Models of static and dynamic synapses",
+      "url": "https://compneuro.neuromatch.io/tutorials/W2D4_BiologicalNeuronModels/student/W2D4_Tutorial3.html",
+      "learningResourceType": "Tutorial"
+    },
+    {
+      "@id": "https://github.com/bananawalnut/memory-and-meaning#ref-0025",
+      "@type": "LearningResource",
+      "genre": "Tutorial",
+      "name": "Neuromatch · Tutorial 1: Neural Rate Models",
+      "url": "https://compneuro.neuromatch.io/tutorials/W2D5_DynamicalSystems/student/W2D5_Tutorial1.html",
+      "learningResourceType": "Tutorial"
+    },
+    {
+      "@id": "https://github.com/bananawalnut/memory-and-meaning#ref-0026",
+      "@type": "LearningResource",
+      "genre": "Tutorial",
+      "name": "Neuromatch · Tutorial 2: Wilson-Cowan Model",
+      "url": "https://compneuro.neuromatch.io/tutorials/W2D5_DynamicalSystems/student/W2D5_Tutorial2.html",
+      "learningResourceType": "Tutorial"
+    },
+    {
+      "@id": "https://github.com/bananawalnut/memory-and-meaning#ref-0027",
+      "@type": "Book",
+      "genre": "Book",
+      "name": "MIT · Mathematics for Computer Science",
+      "url": "https://courses.csail.mit.edu/6.042/spring18/mcs.pdf"
+    },
+    {
+      "@id": "https://github.com/bananawalnut/memory-and-meaning#ref-0028",
+      "@type": "Course",
+      "genre": "Course",
+      "name": "Harvard CS50P · Introduction to Programming with Python",
+      "url": "https://cs50.harvard.edu/python/"
+    },
+    {
+      "@id": "https://github.com/bananawalnut/memory-and-meaning#ref-0029",
+      "@type": "LearningResource",
+      "genre": "Practice",
+      "name": "CS50P set 0",
+      "url": "https://cs50.harvard.edu/python/psets/0/",
+      "learningResourceType": "Exercise"
+    },
+    {
+      "@id": "https://github.com/bananawalnut/memory-and-meaning#ref-0030",
+      "@type": "LearningResource",
+      "genre": "Practice",
+      "name": "CS50P set 1",
+      "url": "https://cs50.harvard.edu/python/psets/1/",
+      "learningResourceType": "Exercise"
+    },
+    {
+      "@id": "https://github.com/bananawalnut/memory-and-meaning#ref-0031",
+      "@type": "LearningResource",
+      "genre": "Practice",
+      "name": "CS50P set 2",
+      "url": "https://cs50.harvard.edu/python/psets/2/",
+      "learningResourceType": "Exercise"
+    },
+    {
+      "@id": "https://github.com/bananawalnut/memory-and-meaning#ref-0032",
+      "@type": "LearningResource",
+      "genre": "Practice",
+      "name": "CS50P set 5",
+      "url": "https://cs50.harvard.edu/python/psets/5/",
+      "learningResourceType": "Exercise"
+    },
+    {
+      "@id": "https://github.com/bananawalnut/memory-and-meaning#ref-0033",
+      "@type": "LearningResource",
+      "genre": "Practice",
+      "name": "CS50P set 6",
+      "url": "https://cs50.harvard.edu/python/psets/6/",
+      "learningResourceType": "Exercise"
+    },
+    {
+      "@id": "https://github.com/bananawalnut/memory-and-meaning#ref-0034",
+      "@type": "LearningResource",
+      "genre": "Lecture",
+      "name": "CS50P · Functions, Variables",
+      "url": "https://cs50.harvard.edu/python/weeks/0/",
+      "learningResourceType": "Lecture or class session"
+    },
+    {
+      "@id": "https://github.com/bananawalnut/memory-and-meaning#ref-0035",
+      "@type": "LearningResource",
+      "genre": "Lecture",
+      "name": "CS50P · Conditionals",
+      "url": "https://cs50.harvard.edu/python/weeks/1/",
+      "learningResourceType": "Lecture or class session"
+    },
+    {
+      "@id": "https://github.com/bananawalnut/memory-and-meaning#ref-0036",
+      "@type": "LearningResource",
+      "genre": "Lecture",
+      "name": "CS50P · Loops",
+      "url": "https://cs50.harvard.edu/python/weeks/2/",
+      "learningResourceType": "Lecture or class session"
+    },
+    {
+      "@id": "https://github.com/bananawalnut/memory-and-meaning#ref-0037",
+      "@type": "LearningResource",
+      "genre": "Lecture",
+      "name": "CS50P · Exceptions",
+      "url": "https://cs50.harvard.edu/python/weeks/3/",
+      "learningResourceType": "Lecture or class session"
+    },
+    {
+      "@id": "https://github.com/bananawalnut/memory-and-meaning#ref-0038",
+      "@type": "LearningResource",
+      "genre": "Lecture",
+      "name": "CS50P · Libraries",
+      "url": "https://cs50.harvard.edu/python/weeks/4/",
+      "learningResourceType": "Lecture or class session"
+    },
+    {
+      "@id": "https://github.com/bananawalnut/memory-and-meaning#ref-0039",
+      "@type": "LearningResource",
+      "genre": "Lecture",
+      "name": "CS50P · Unit Tests",
+      "url": "https://cs50.harvard.edu/python/weeks/5/",
+      "learningResourceType": "Lecture or class session"
+    },
+    {
+      "@id": "https://github.com/bananawalnut/memory-and-meaning#ref-0040",
+      "@type": "LearningResource",
+      "genre": "Lecture",
+      "name": "CS50P · File I/O",
+      "url": "https://cs50.harvard.edu/python/weeks/6/",
+      "learningResourceType": "Lecture or class session"
+    },
+    {
+      "@id": "https://github.com/bananawalnut/memory-and-meaning#ref-0041",
+      "@type": "LearningResource",
+      "genre": "Reading",
+      "name": "D2L · 10.2 Attention Scoring and Masking",
+      "url": "https://d2l.ai/chapter_attention/attention-scoring.html",
+      "learningResourceType": "Reading"
+    },
+    {
+      "@id": "https://github.com/bananawalnut/memory-and-meaning#ref-0042",
+      "@type": "LearningResource",
+      "genre": "Reading",
+      "name": "D2L · 10.3 Self-Attention and Multiple Heads",
+      "url": "https://d2l.ai/chapter_attention/multihead-attention.html",
+      "learningResourceType": "Reading"
+    },
+    {
+      "@id": "https://github.com/bananawalnut/memory-and-meaning#ref-0043",
+      "@type": "LearningResource",
+      "genre": "Reading",
+      "name": "D2L · 10.1 Queries, Keys, and Values",
+      "url": "https://d2l.ai/chapter_attention/queries-keys-values.html",
+      "learningResourceType": "Reading"
+    },
+    {
+      "@id": "https://github.com/bananawalnut/memory-and-meaning#ref-0044",
+      "@type": "LearningResource",
+      "genre": "Reading",
+      "name": "D2L · 3.1 Softmax Regression",
+      "url": "https://d2l.ai/chapter_linear-classification/softmax-regression.html",
+      "learningResourceType": "Reading"
+    },
+    {
+      "@id": "https://github.com/bananawalnut/memory-and-meaning#ref-0045",
+      "@type": "LearningResource",
+      "genre": "Reading",
+      "name": "D2L · 4.3 Backpropagation",
+      "url": "https://d2l.ai/chapter_multilayer-perceptrons/backprop.html",
+      "learningResourceType": "Reading"
+    },
+    {
+      "@id": "https://github.com/bananawalnut/memory-and-meaning#ref-0046",
+      "@type": "LearningResource",
+      "genre": "Reading",
+      "name": "D2L · 4.1 Multilayer Perceptrons",
+      "url": "https://d2l.ai/chapter_multilayer-perceptrons/mlp.html",
+      "learningResourceType": "Reading"
+    },
+    {
+      "@id": "https://github.com/bananawalnut/memory-and-meaning#ref-0047",
+      "@type": "LearningResource",
+      "genre": "Reading",
+      "name": "D2L · 8.2 From Text to Tokens",
+      "url": "https://d2l.ai/chapter_recurrent-neural-networks/text-sequence.html",
+      "learningResourceType": "Reading"
+    },
+    {
+      "@id": "https://github.com/bananawalnut/memory-and-meaning#ref-0048",
+      "@type": "LearningResource",
+      "genre": "Reading",
+      "name": "D2L · 11.1 The Transformer Block",
+      "url": "https://d2l.ai/chapter_transformers/transformer-block.html",
+      "learningResourceType": "Reading"
+    },
+    {
+      "@id": "https://github.com/bananawalnut/memory-and-meaning#ref-0049",
+      "@type": "LearningResource",
+      "genre": "Reading",
+      "name": "Ferdinand de Saussure · Course in General Linguistics — Linguistic value",
+      "url": "https://fnst600.opened.ca/wp-content/uploads/sites/3247/2021/08/Saussure.pdf",
+      "sameAs": [
+        "https://fnst600.opened.ca/wp-content/uploads/sites/3247/2021/08/Saussure.pdf#page=8"
+      ],
+      "learningResourceType": "Reading"
+    },
+    {
+      "@id": "https://github.com/bananawalnut/memory-and-meaning#ref-0050",
+      "@type": "SoftwareSourceCode",
+      "genre": "Code",
+      "name": "Dewa et al. · analysis code",
+      "url": "https://github.com/Jun-Nagai-Lab/Dewa-et-al"
+    },
+    {
+      "@id": "https://github.com/bananawalnut/memory-and-meaning#ref-0051",
+      "@type": "Dataset",
+      "genre": "Data",
+      "name": "Narratives data and terms",
+      "url": "https://github.com/OpenNeuroDatasets/ds002345"
+    },
+    {
+      "@id": "https://github.com/bananawalnut/memory-and-meaning#ref-0052",
+      "@type": "SoftwareSourceCode",
+      "genre": "Code",
+      "name": "Goldstein et al. · Notebook for the geometry of word representations",
+      "url": "https://github.com/hassonlab/247-plotting/blob/main/scripts/tfspaper_zeroshot.ipynb"
+    },
+    {
+      "@id": "https://github.com/bananawalnut/memory-and-meaning#ref-0053",
+      "@type": "SoftwareSourceCode",
+      "genre": "Code",
+      "name": "Kozachkov, Slotine & Krotov · Neuron–astrocyte associative memory code",
+      "url": "https://github.com/kozleo/naam"
+    },
+    {
+      "@id": "https://github.com/bananawalnut/memory-and-meaning#ref-0054",
+      "@type": "WebPage",
+      "genre": "Guide",
+      "name": "GUDHI · Rips complex user manual",
+      "url": "https://gudhi.inria.fr/python/latest/rips_complex_user.html"
+    },
+    {
+      "@id": "https://github.com/bananawalnut/memory-and-meaning#ref-0055",
+      "@type": "WebPage",
+      "genre": "Guide",
+      "name": "GUDHI · Simplex tree user manual",
+      "url": "https://gudhi.inria.fr/python/latest/simplex_tree_user.html"
+    },
+    {
+      "@id": "https://github.com/bananawalnut/memory-and-meaning#ref-0056",
+      "@type": "CreativeWork",
+      "genre": "Model",
+      "name": "DistilBERT base, uncased",
+      "url": "https://huggingface.co/distilbert/distilbert-base-uncased"
+    },
+    {
+      "@id": "https://github.com/bananawalnut/memory-and-meaning#ref-0057",
+      "@type": "CreativeWork",
+      "genre": "Model",
+      "name": "BERT base, uncased",
+      "url": "https://huggingface.co/google-bert/bert-base-uncased"
+    },
+    {
+      "@id": "https://github.com/bananawalnut/memory-and-meaning#ref-0058",
+      "@type": "ScholarlyArticle",
+      "genre": "Paper",
+      "name": "Storing Infinite Numbers of Patterns in a Spin-Glass Model of Neural Networks",
+      "url": "https://journals.aps.org/prl/abstract/10.1103/PhysRevLett.55.1530",
+      "keywords": "Associative memory and attention",
+      "author": [
+        {
+          "@type": "Person",
+          "name": "Daniel J. Amit"
+        },
+        {
+          "@type": "Person",
+          "name": "Hanoch Gutfreund"
+        },
+        {
+          "@type": "Person",
+          "name": "H. Sompolinsky"
+        }
+      ],
+      "datePublished": "1985",
+      "identifier": [
+        "doi:10.1103/PhysRevLett.55.1530"
+      ]
+    },
+    {
+      "@id": "https://github.com/bananawalnut/memory-and-meaning#ref-0059",
+      "@type": "Book",
+      "genre": "Book",
+      "name": "Mathematics for Machine Learning",
+      "url": "https://mml-book.github.io/"
+    },
+    {
+      "@id": "https://github.com/bananawalnut/memory-and-meaning#ref-0060",
+      "@type": "LearningResource",
+      "genre": "Reading",
+      "name": "EPFL · 1.1 Elements of Neuronal Systems",
+      "url": "https://neuronaldynamics.epfl.ch/online/Ch1.S1.html",
+      "learningResourceType": "Reading"
+    },
+    {
+      "@id": "https://github.com/bananawalnut/memory-and-meaning#ref-0061",
+      "@type": "LearningResource",
+      "genre": "Reading",
+      "name": "EPFL · 17.1 Associations and memory",
+      "url": "https://neuronaldynamics.epfl.ch/online/Ch17.S1.html",
+      "learningResourceType": "Reading"
+    },
+    {
+      "@id": "https://github.com/bananawalnut/memory-and-meaning#ref-0062",
+      "@type": "LearningResource",
+      "genre": "Reading",
+      "name": "EPFL · 17.2 Hopfield Model",
+      "url": "https://neuronaldynamics.epfl.ch/online/Ch17.S2.html",
+      "learningResourceType": "Reading"
+    },
+    {
+      "@id": "https://github.com/bananawalnut/memory-and-meaning#ref-0063",
+      "@type": "LearningResource",
+      "genre": "Reading",
+      "name": "EPFL · 3.1 Synapses",
+      "url": "https://neuronaldynamics.epfl.ch/online/Ch3.S1.html",
+      "learningResourceType": "Reading"
+    },
+    {
+      "@id": "https://github.com/bananawalnut/memory-and-meaning#ref-0064",
+      "@type": "LearningResource",
+      "genre": "Reading",
+      "name": "EPFL · 7.2 Mean Firing Rate",
+      "url": "https://neuronaldynamics.epfl.ch/online/Ch7.S2.html",
+      "learningResourceType": "Reading"
+    },
+    {
+      "@id": "https://github.com/bananawalnut/memory-and-meaning#ref-0065",
+      "@type": "WebPage",
+      "genre": "Guide",
+      "name": "NumPy · absolute basics",
+      "url": "https://numpy.org/doc/stable/user/absolute_beginners.html"
+    },
+    {
+      "@id": "https://github.com/bananawalnut/memory-and-meaning#ref-0066",
+      "@type": "LearningResource",
+      "genre": "Lecture",
+      "name": "MIT 15.773 · 1: Introduction to Neural Networks and Deep Learning, Training Deep NNs",
+      "url": "https://ocw.mit.edu/courses/15-773-hands-on-deep-learning-spring-2024/resources/15773-sp24-lecture-1-version-3_mp4/",
+      "learningResourceType": "Lecture or class session"
+    },
+    {
+      "@id": "https://github.com/bananawalnut/memory-and-meaning#ref-0067",
+      "@type": "LearningResource",
+      "genre": "Lecture",
+      "name": "MIT 15.773 · 5: Deep Learning for Natural Language – The Basics",
+      "url": "https://ocw.mit.edu/courses/15-773-hands-on-deep-learning-spring-2024/resources/15773-sp24-lecture-5-version-2_mp4/",
+      "learningResourceType": "Lecture or class session"
+    },
+    {
+      "@id": "https://github.com/bananawalnut/memory-and-meaning#ref-0068",
+      "@type": "LearningResource",
+      "genre": "Lecture",
+      "name": "MIT 15.773 · 6: Deep Learning for Natural Language – Embeddings",
+      "url": "https://ocw.mit.edu/courses/15-773-hands-on-deep-learning-spring-2024/resources/15773-sp24-lecture-6-version-2_mp4/",
+      "learningResourceType": "Lecture or class session"
+    },
+    {
+      "@id": "https://github.com/bananawalnut/memory-and-meaning#ref-0069",
+      "@type": "LearningResource",
+      "genre": "Lecture",
+      "name": "MIT 15.773 · 7: Deep Learning for Natural Language – Transformers",
+      "url": "https://ocw.mit.edu/courses/15-773-hands-on-deep-learning-spring-2024/resources/15773-sp24-lecture-7-version-2_mp4/",
+      "learningResourceType": "Lecture or class session"
+    },
+    {
+      "@id": "https://github.com/bananawalnut/memory-and-meaning#ref-0070",
+      "@type": "LearningResource",
+      "genre": "Lecture",
+      "name": "MIT 15.773 · 8: Deep Learning for Natural Language – Transformers, Self-Supervised Learning",
+      "url": "https://ocw.mit.edu/courses/15-773-hands-on-deep-learning-spring-2024/resources/15773-sp24-lecture-8-version-2_mp4/",
+      "learningResourceType": "Lecture or class session"
+    },
+    {
+      "@id": "https://github.com/bananawalnut/memory-and-meaning#ref-0071",
+      "@type": "LearningResource",
+      "genre": "Practice",
+      "name": "MIT 18.01SC · Problem Set 1",
+      "url": "https://ocw.mit.edu/courses/18-01sc-single-variable-calculus-fall-2010/pages/1.-differentiation/part-a-definition-and-basic-rules/problem-set-1/",
+      "learningResourceType": "Exercise"
+    },
+    {
+      "@id": "https://github.com/bananawalnut/memory-and-meaning#ref-0072",
+      "@type": "LearningResource",
+      "genre": "Lecture",
+      "name": "MIT 18.01SC · Session 1: Introduction to Derivatives",
+      "url": "https://ocw.mit.edu/courses/18-01sc-single-variable-calculus-fall-2010/pages/1.-differentiation/part-a-definition-and-basic-rules/session-1-introduction-to-derivatives/",
+      "learningResourceType": "Lecture or class session"
+    },
+    {
+      "@id": "https://github.com/bananawalnut/memory-and-meaning#ref-0073",
+      "@type": "LearningResource",
+      "genre": "Lecture",
+      "name": "MIT 18.01SC · Session 11: Chain Rule",
+      "url": "https://ocw.mit.edu/courses/18-01sc-single-variable-calculus-fall-2010/pages/1.-differentiation/part-a-definition-and-basic-rules/session-11-chain-rule/",
+      "learningResourceType": "Lecture or class session"
+    },
+    {
+      "@id": "https://github.com/bananawalnut/memory-and-meaning#ref-0074",
+      "@type": "LearningResource",
+      "genre": "Lecture",
+      "name": "MIT 18.01SC · Session 4: Limits and Continuity",
+      "url": "https://ocw.mit.edu/courses/18-01sc-single-variable-calculus-fall-2010/pages/1.-differentiation/part-a-definition-and-basic-rules/session-4-limits-and-continuity/",
+      "learningResourceType": "Lecture or class session"
+    },
+    {
+      "@id": "https://github.com/bananawalnut/memory-and-meaning#ref-0075",
+      "@type": "LearningResource",
+      "genre": "Lecture",
+      "name": "MIT 18.01SC · Session 6: Calculating Derivatives",
+      "url": "https://ocw.mit.edu/courses/18-01sc-single-variable-calculus-fall-2010/pages/1.-differentiation/part-a-definition-and-basic-rules/session-6-calculating-derivatives/",
+      "learningResourceType": "Lecture or class session"
+    },
+    {
+      "@id": "https://github.com/bananawalnut/memory-and-meaning#ref-0076",
+      "@type": "LearningResource",
+      "genre": "Lecture",
+      "name": "MIT 18.01SC · Session 9: Product Rule",
+      "url": "https://ocw.mit.edu/courses/18-01sc-single-variable-calculus-fall-2010/pages/1.-differentiation/part-a-definition-and-basic-rules/session-9-product-rule/",
+      "learningResourceType": "Lecture or class session"
+    },
+    {
+      "@id": "https://github.com/bananawalnut/memory-and-meaning#ref-0077",
+      "@type": "LearningResource",
+      "genre": "Lecture",
+      "name": "MIT 18.01SC · Session 17: The Exponential Function, its Derivative, and its Inverse",
+      "url": "https://ocw.mit.edu/courses/18-01sc-single-variable-calculus-fall-2010/pages/1.-differentiation/part-b-implicit-differentiation-and-inverse-functions/session-17-the-exponential-function-its-derivative-and-its-inverse/",
+      "learningResourceType": "Lecture or class session"
+    },
+    {
+      "@id": "https://github.com/bananawalnut/memory-and-meaning#ref-0078",
+      "@type": "LearningResource",
+      "genre": "Lecture",
+      "name": "MIT 18.01SC · Part B: Optimization, Related Rates and Newton's Method",
+      "url": "https://ocw.mit.edu/courses/18-01sc-single-variable-calculus-fall-2010/pages/unit-2-applications-of-differentiation/part-b-optimization-related-rates-and-newtons-method/",
+      "learningResourceType": "Lecture or class session"
+    },
+    {
+      "@id": "https://github.com/bananawalnut/memory-and-meaning#ref-0079",
+      "@type": "LearningResource",
+      "genre": "Lecture",
+      "name": "MIT 18.01SC · Part A: Definition of the Definite Integral and First Fundamental Theorem",
+      "url": "https://ocw.mit.edu/courses/18-01sc-single-variable-calculus-fall-2010/pages/unit-3-the-definite-integral-and-its-applications/part-a-definition-of-the-definite-integral-and-first-fundamental-theorem/",
+      "learningResourceType": "Lecture or class session"
+    },
+    {
+      "@id": "https://github.com/bananawalnut/memory-and-meaning#ref-0080",
+      "@type": "LearningResource",
+      "genre": "Lecture",
+      "name": "MIT 18.01SC · Part C: Average Value, Probability and Numerical Integration",
+      "url": "https://ocw.mit.edu/courses/18-01sc-single-variable-calculus-fall-2010/pages/unit-3-the-definite-integral-and-its-applications/part-c-average-value-probability-and-numerical-integration/",
+      "learningResourceType": "Lecture or class session"
+    },
+    {
+      "@id": "https://github.com/bananawalnut/memory-and-meaning#ref-0081",
+      "@type": "LearningResource",
+      "genre": "Lecture",
+      "name": "MIT 18.02SC · Part A: Functions of Two Variables, Tangent Approximation and Optimization",
+      "url": "https://ocw.mit.edu/courses/18-02sc-multivariable-calculus-fall-2010/pages/2.-partial-derivatives/part-a-functions-of-two-variables-tangent-approximation-and-optimization/",
+      "learningResourceType": "Lecture or class session"
+    },
+    {
+      "@id": "https://github.com/bananawalnut/memory-and-meaning#ref-0082",
+      "@type": "LearningResource",
+      "genre": "Lecture",
+      "name": "MIT 18.02SC · Part B: Chain Rule, Gradient and Directional Derivatives",
+      "url": "https://ocw.mit.edu/courses/18-02sc-multivariable-calculus-fall-2010/pages/2.-partial-derivatives/part-b-chain-rule-gradient-and-directional-derivatives/",
+      "learningResourceType": "Lecture or class session"
+    },
+    {
+      "@id": "https://github.com/bananawalnut/memory-and-meaning#ref-0083",
+      "@type": "LearningResource",
+      "genre": "Lecture",
+      "name": "MIT 18.03SC · Basic DE's",
+      "url": "https://ocw.mit.edu/courses/18-03sc-differential-equations-fall-2011/pages/unit-i-first-order-differential-equations/basic-de-and-separable-equations/",
+      "learningResourceType": "Lecture or class session"
+    },
+    {
+      "@id": "https://github.com/bananawalnut/memory-and-meaning#ref-0084",
+      "@type": "LearningResource",
+      "genre": "Lecture",
+      "name": "MIT 18.03SC · Autonomous Equations",
+      "url": "https://ocw.mit.edu/courses/18-03sc-differential-equations-fall-2011/pages/unit-i-first-order-differential-equations/first-order-autonomous-differential-equations/",
+      "learningResourceType": "Lecture or class session"
+    },
+    {
+      "@id": "https://github.com/bananawalnut/memory-and-meaning#ref-0085",
+      "@type": "LearningResource",
+      "genre": "Lecture",
+      "name": "MIT 18.03SC · Numerical Methods",
+      "url": "https://ocw.mit.edu/courses/18-03sc-differential-equations-fall-2011/pages/unit-i-first-order-differential-equations/numerical-methods/",
+      "learningResourceType": "Lecture or class session"
+    },
+    {
+      "@id": "https://github.com/bananawalnut/memory-and-meaning#ref-0086",
+      "@type": "LearningResource",
+      "genre": "Lecture",
+      "name": "MIT 18.03SC · Limit Cycles and Chaos",
+      "url": "https://ocw.mit.edu/courses/18-03sc-differential-equations-fall-2011/pages/unit-iv-first-order-systems/limitations-of-the-linear-limit-cycles-and-chaos/",
+      "learningResourceType": "Lecture or class session"
+    },
+    {
+      "@id": "https://github.com/bananawalnut/memory-and-meaning#ref-0087",
+      "@type": "LearningResource",
+      "genre": "Lecture",
+      "name": "MIT 18.03SC · Linearization",
+      "url": "https://ocw.mit.edu/courses/18-03sc-differential-equations-fall-2011/pages/unit-iv-first-order-systems/linearization-near-critical-points/",
+      "learningResourceType": "Lecture or class session"
+    },
+    {
+      "@id": "https://github.com/bananawalnut/memory-and-meaning#ref-0088",
+      "@type": "LearningResource",
+      "genre": "Lecture",
+      "name": "MIT 18.03SC · Nonlinear Systems",
+      "url": "https://ocw.mit.edu/courses/18-03sc-differential-equations-fall-2011/pages/unit-iv-first-order-systems/nonlinear-systems/",
+      "learningResourceType": "Lecture or class session"
+    },
+    {
+      "@id": "https://github.com/bananawalnut/memory-and-meaning#ref-0089",
+      "@type": "LearningResource",
+      "genre": "Lecture",
+      "name": "MIT 18.03SC · Phase Portraits",
+      "url": "https://ocw.mit.edu/courses/18-03sc-differential-equations-fall-2011/pages/unit-iv-first-order-systems/qualitative-behavior-phase-portraits/",
+      "learningResourceType": "Lecture or class session"
+    },
+    {
+      "@id": "https://github.com/bananawalnut/memory-and-meaning#ref-0090",
+      "@type": "WebPage",
+      "genre": "Guide",
+      "name": "MIT 18.05 · classes and solutions",
+      "url": "https://ocw.mit.edu/courses/18-05-introduction-to-probability-and-statistics-spring-2022/pages/classes-reading-and-in-class-materials/"
+    },
+    {
+      "@id": "https://github.com/bananawalnut/memory-and-meaning#ref-0091",
+      "@type": "LearningResource",
+      "genre": "Reading",
+      "name": "MIT 18.05 · Class 2 Reading: Probability: Terminology and Examples",
+      "url": "https://ocw.mit.edu/courses/18-05-introduction-to-probability-and-statistics-spring-2022/resources/mit18_05_s22_class02-prep_pdf/",
+      "learningResourceType": "Reading"
+    },
+    {
+      "@id": "https://github.com/bananawalnut/memory-and-meaning#ref-0092",
+      "@type": "LearningResource",
+      "genre": "Practice",
+      "name": "MIT 18.05 · Class 2 In-class Problems",
+      "url": "https://ocw.mit.edu/courses/18-05-introduction-to-probability-and-statistics-spring-2022/resources/mit18_05_s22_class02_pset_pdf/",
+      "learningResourceType": "Exercise"
+    },
+    {
+      "@id": "https://github.com/bananawalnut/memory-and-meaning#ref-0093",
+      "@type": "LearningResource",
+      "genre": "Reading",
+      "name": "MIT 18.05 · Class 3 Reading: Conditional Probability, Independence, Bayes’ Theorem",
+      "url": "https://ocw.mit.edu/courses/18-05-introduction-to-probability-and-statistics-spring-2022/resources/mit18_05_s22_class03-prep_pdf/",
+      "learningResourceType": "Reading"
+    },
+    {
+      "@id": "https://github.com/bananawalnut/memory-and-meaning#ref-0094",
+      "@type": "LearningResource",
+      "genre": "Practice",
+      "name": "MIT 18.05 · Class 3 In-class Problems",
+      "url": "https://ocw.mit.edu/courses/18-05-introduction-to-probability-and-statistics-spring-2022/resources/mit18_05_s22_class03_pset_pdf/",
+      "learningResourceType": "Exercise"
+    },
+    {
+      "@id": "https://github.com/bananawalnut/memory-and-meaning#ref-0095",
+      "@type": "LearningResource",
+      "genre": "Reading",
+      "name": "MIT 18.05 · Class 4b Reading: Expected Value of Discrete Random Variables",
+      "url": "https://ocw.mit.edu/courses/18-05-introduction-to-probability-and-statistics-spring-2022/resources/mit18_05_s22_class04-prep-b_pdf/",
+      "learningResourceType": "Reading"
+    },
+    {
+      "@id": "https://github.com/bananawalnut/memory-and-meaning#ref-0096",
+      "@type": "LearningResource",
+      "genre": "Practice",
+      "name": "MIT 18.05 · Class 4 In-class Problems",
+      "url": "https://ocw.mit.edu/courses/18-05-introduction-to-probability-and-statistics-spring-2022/resources/mit18_05_s22_class04_pset_pdf/",
+      "learningResourceType": "Exercise"
+    },
+    {
+      "@id": "https://github.com/bananawalnut/memory-and-meaning#ref-0097",
+      "@type": "LearningResource",
+      "genre": "Reading",
+      "name": "MIT 18.05 · Class 5a Reading: Variance of Discrete Random Variables",
+      "url": "https://ocw.mit.edu/courses/18-05-introduction-to-probability-and-statistics-spring-2022/resources/mit18_05_s22_class05-prep-a_pdf/",
+      "learningResourceType": "Reading"
+    },
+    {
+      "@id": "https://github.com/bananawalnut/memory-and-meaning#ref-0098",
+      "@type": "LearningResource",
+      "genre": "Reading",
+      "name": "MIT 18.05 · Class 6b Reading: Central Limit Theorem",
+      "url": "https://ocw.mit.edu/courses/18-05-introduction-to-probability-and-statistics-spring-2022/resources/mit18_05_s22_class06-prep-b_pdf/",
+      "learningResourceType": "Reading"
+    },
+    {
+      "@id": "https://github.com/bananawalnut/memory-and-meaning#ref-0099",
+      "@type": "LearningResource",
+      "genre": "Practice",
+      "name": "MIT 18.05 · Class 6b In-class Problems",
+      "url": "https://ocw.mit.edu/courses/18-05-introduction-to-probability-and-statistics-spring-2022/resources/mit18_05_s22_class06b_pset_pdf/",
+      "learningResourceType": "Exercise"
+    },
+    {
+      "@id": "https://github.com/bananawalnut/memory-and-meaning#ref-0100",
+      "@type": "LearningResource",
+      "genre": "Reading",
+      "name": "MIT 18.05 · Class 7b Reading: Covariance and Correlation",
+      "url": "https://ocw.mit.edu/courses/18-05-introduction-to-probability-and-statistics-spring-2022/resources/mit18_05_s22_class07-prep-b_pdf/",
+      "learningResourceType": "Reading"
+    },
+    {
+      "@id": "https://github.com/bananawalnut/memory-and-meaning#ref-0101",
+      "@type": "LearningResource",
+      "genre": "Practice",
+      "name": "MIT 18.05 · Class 7 In-class Problems",
+      "url": "https://ocw.mit.edu/courses/18-05-introduction-to-probability-and-statistics-spring-2022/resources/mit18_05_s22_class07_pset_pdf/",
+      "learningResourceType": "Exercise"
+    },
+    {
+      "@id": "https://github.com/bananawalnut/memory-and-meaning#ref-0102",
+      "@type": "LearningResource",
+      "genre": "Reading",
+      "name": "MIT 18.05 · Class 10b Reading: Maximum Likelihood Estimates",
+      "url": "https://ocw.mit.edu/courses/18-05-introduction-to-probability-and-statistics-spring-2022/resources/mit18_05_s22_class10-prep-b_pdf/",
+      "learningResourceType": "Reading"
+    },
+    {
+      "@id": "https://github.com/bananawalnut/memory-and-meaning#ref-0103",
+      "@type": "LearningResource",
+      "genre": "Practice",
+      "name": "MIT 18.05 · Class 11 In-class Problems",
+      "url": "https://ocw.mit.edu/courses/18-05-introduction-to-probability-and-statistics-spring-2022/resources/mit18_05_s22_class11_pset_pdf/",
+      "learningResourceType": "Exercise"
+    },
+    {
+      "@id": "https://github.com/bananawalnut/memory-and-meaning#ref-0104",
+      "@type": "LearningResource",
+      "genre": "Reading",
+      "name": "MIT 18.05 · Class 17b Reading: NHST I",
+      "url": "https://ocw.mit.edu/courses/18-05-introduction-to-probability-and-statistics-spring-2022/resources/mit18_05_s22_class17-prep-b_pdf/",
+      "learningResourceType": "Reading"
+    },
+    {
+      "@id": "https://github.com/bananawalnut/memory-and-meaning#ref-0105",
+      "@type": "LearningResource",
+      "genre": "Practice",
+      "name": "MIT 18.05 · Class 18 In-class Problems",
+      "url": "https://ocw.mit.edu/courses/18-05-introduction-to-probability-and-statistics-spring-2022/resources/mit18_05_s22_class18_pset_pdf/",
+      "learningResourceType": "Exercise"
+    },
+    {
+      "@id": "https://github.com/bananawalnut/memory-and-meaning#ref-0106",
+      "@type": "LearningResource",
+      "genre": "Reading",
+      "name": "MIT 18.05 · Class 24 Reading: Bootstrap Confidence Intervals",
+      "url": "https://ocw.mit.edu/courses/18-05-introduction-to-probability-and-statistics-spring-2022/resources/mit18_05_s22_class24-prep_pdf/",
+      "learningResourceType": "Reading"
+    },
+    {
+      "@id": "https://github.com/bananawalnut/memory-and-meaning#ref-0107",
+      "@type": "LearningResource",
+      "genre": "Practice",
+      "name": "MIT 18.05 · Class 24 In-class Problems",
+      "url": "https://ocw.mit.edu/courses/18-05-introduction-to-probability-and-statistics-spring-2022/resources/mit18_05_s22_class24_pset_pdf/",
+      "learningResourceType": "Exercise"
+    },
+    {
+      "@id": "https://github.com/bananawalnut/memory-and-meaning#ref-0108",
+      "@type": "LearningResource",
+      "genre": "Reading",
+      "name": "MIT 18.05 · Class 26 Reading: Linear Regression",
+      "url": "https://ocw.mit.edu/courses/18-05-introduction-to-probability-and-statistics-spring-2022/resources/mit18_05_s22_class26-prep_pdf/",
+      "learningResourceType": "Reading"
+    },
+    {
+      "@id": "https://github.com/bananawalnut/memory-and-meaning#ref-0109",
+      "@type": "LearningResource",
+      "genre": "Practice",
+      "name": "MIT 18.05 · Class 26 In-class Problems",
+      "url": "https://ocw.mit.edu/courses/18-05-introduction-to-probability-and-statistics-spring-2022/resources/mit18_05_s22_class26_pset_pdf/",
+      "learningResourceType": "Exercise"
+    },
+    {
+      "@id": "https://github.com/bananawalnut/memory-and-meaning#ref-0110",
+      "@type": "LearningResource",
+      "genre": "Lecture",
+      "name": "MIT 18.06SC · Column Space and Nullspace",
+      "url": "https://ocw.mit.edu/courses/18-06sc-linear-algebra-fall-2011/pages/ax-b-and-the-four-subspaces/column-space-and-nullspace/",
+      "learningResourceType": "Lecture or class session"
+    },
+    {
+      "@id": "https://github.com/bananawalnut/memory-and-meaning#ref-0111",
+      "@type": "LearningResource",
+      "genre": "Lecture",
+      "name": "MIT 18.06SC · Elimination with Matrices",
+      "url": "https://ocw.mit.edu/courses/18-06sc-linear-algebra-fall-2011/pages/ax-b-and-the-four-subspaces/elimination-with-matrices/",
+      "learningResourceType": "Lecture or class session"
+    },
+    {
+      "@id": "https://github.com/bananawalnut/memory-and-meaning#ref-0112",
+      "@type": "LearningResource",
+      "genre": "Lecture",
+      "name": "MIT 18.06SC · Graphs, Networks, Incidence Matrices",
+      "url": "https://ocw.mit.edu/courses/18-06sc-linear-algebra-fall-2011/pages/ax-b-and-the-four-subspaces/graphs-networks-incidence-matrices/",
+      "learningResourceType": "Lecture or class session"
+    },
+    {
+      "@id": "https://github.com/bananawalnut/memory-and-meaning#ref-0113",
+      "@type": "LearningResource",
+      "genre": "Lecture",
+      "name": "MIT 18.06SC · Independence, Basis and Dimension",
+      "url": "https://ocw.mit.edu/courses/18-06sc-linear-algebra-fall-2011/pages/ax-b-and-the-four-subspaces/independence-basis-and-dimension/",
+      "learningResourceType": "Lecture or class session"
+    },
+    {
+      "@id": "https://github.com/bananawalnut/memory-and-meaning#ref-0114",
+      "@type": "LearningResource",
+      "genre": "Lecture",
+      "name": "MIT 18.06SC · Multiplication and Inverse Matrices",
+      "url": "https://ocw.mit.edu/courses/18-06sc-linear-algebra-fall-2011/pages/ax-b-and-the-four-subspaces/multiplication-and-inverse-matrices/",
+      "learningResourceType": "Lecture or class session"
+    },
+    {
+      "@id": "https://github.com/bananawalnut/memory-and-meaning#ref-0115",
+      "@type": "LearningResource",
+      "genre": "Lecture",
+      "name": "MIT 18.06SC · The Geometry of Linear Equations",
+      "url": "https://ocw.mit.edu/courses/18-06sc-linear-algebra-fall-2011/pages/ax-b-and-the-four-subspaces/the-geometry-of-linear-equations/",
+      "learningResourceType": "Lecture or class session"
+    },
+    {
+      "@id": "https://github.com/bananawalnut/memory-and-meaning#ref-0116",
+      "@type": "LearningResource",
+      "genre": "Lecture",
+      "name": "MIT 18.06SC · Diagonalization and Powers of A",
+      "url": "https://ocw.mit.edu/courses/18-06sc-linear-algebra-fall-2011/pages/least-squares-determinants-and-eigenvalues/diagonalization-and-powers-of-a/",
+      "learningResourceType": "Lecture or class session"
+    },
+    {
+      "@id": "https://github.com/bananawalnut/memory-and-meaning#ref-0117",
+      "@type": "LearningResource",
+      "genre": "Lecture",
+      "name": "MIT 18.06SC · Eigenvalues and Eigenvectors",
+      "url": "https://ocw.mit.edu/courses/18-06sc-linear-algebra-fall-2011/pages/least-squares-determinants-and-eigenvalues/eigenvalues-and-eigenvectors/",
+      "learningResourceType": "Lecture or class session"
+    },
+    {
+      "@id": "https://github.com/bananawalnut/memory-and-meaning#ref-0118",
+      "@type": "LearningResource",
+      "genre": "Lecture",
+      "name": "MIT 18.06SC · Orthogonal Matrices and Gram-Schmidt",
+      "url": "https://ocw.mit.edu/courses/18-06sc-linear-algebra-fall-2011/pages/least-squares-determinants-and-eigenvalues/orthogonal-matrices-and-gram-schmidt/",
+      "learningResourceType": "Lecture or class session"
+    },
+    {
+      "@id": "https://github.com/bananawalnut/memory-and-meaning#ref-0119",
+      "@type": "LearningResource",
+      "genre": "Lecture",
+      "name": "MIT 18.06SC · Orthogonal Vectors and Subspaces",
+      "url": "https://ocw.mit.edu/courses/18-06sc-linear-algebra-fall-2011/pages/least-squares-determinants-and-eigenvalues/orthogonal-vectors-and-subspaces/",
+      "learningResourceType": "Lecture or class session"
+    },
+    {
+      "@id": "https://github.com/bananawalnut/memory-and-meaning#ref-0120",
+      "@type": "LearningResource",
+      "genre": "Lecture",
+      "name": "MIT 18.06SC · Projection Matrices and Least Squares",
+      "url": "https://ocw.mit.edu/courses/18-06sc-linear-algebra-fall-2011/pages/least-squares-determinants-and-eigenvalues/projection-matrices-and-least-squares/",
+      "learningResourceType": "Lecture or class session"
+    },
+    {
+      "@id": "https://github.com/bananawalnut/memory-and-meaning#ref-0121",
+      "@type": "LearningResource",
+      "genre": "Lecture",
+      "name": "MIT 18.06SC · Projections onto Subspaces",
+      "url": "https://ocw.mit.edu/courses/18-06sc-linear-algebra-fall-2011/pages/least-squares-determinants-and-eigenvalues/projections-onto-subspaces/",
+      "learningResourceType": "Lecture or class session"
+    },
+    {
+      "@id": "https://github.com/bananawalnut/memory-and-meaning#ref-0122",
+      "@type": "LearningResource",
+      "genre": "Lecture",
+      "name": "MIT 18.06SC · Change of Basis, Image Compression",
+      "url": "https://ocw.mit.edu/courses/18-06sc-linear-algebra-fall-2011/pages/positive-definite-matrices-and-applications/change-of-basis-image-compression/",
+      "learningResourceType": "Lecture or class session"
+    },
+    {
+      "@id": "https://github.com/bananawalnut/memory-and-meaning#ref-0123",
+      "@type": "LearningResource",
+      "genre": "Lecture",
+      "name": "MIT 18.06SC · Linear Transformations and their Matrices",
+      "url": "https://ocw.mit.edu/courses/18-06sc-linear-algebra-fall-2011/pages/positive-definite-matrices-and-applications/linear-transformations-and-their-matrices/",
+      "learningResourceType": "Lecture or class session"
+    },
+    {
+      "@id": "https://github.com/bananawalnut/memory-and-meaning#ref-0124",
+      "@type": "LearningResource",
+      "genre": "Lecture",
+      "name": "MIT 18.06SC · Positive Definite Matrices and Minima",
+      "url": "https://ocw.mit.edu/courses/18-06sc-linear-algebra-fall-2011/pages/positive-definite-matrices-and-applications/positive-definite-matrices-and-minima/",
+      "learningResourceType": "Lecture or class session"
+    },
+    {
+      "@id": "https://github.com/bananawalnut/memory-and-meaning#ref-0125",
+      "@type": "LearningResource",
+      "genre": "Lecture",
+      "name": "MIT 18.06SC · Singular Value Decomposition",
+      "url": "https://ocw.mit.edu/courses/18-06sc-linear-algebra-fall-2011/pages/positive-definite-matrices-and-applications/singular-value-decomposition/",
+      "learningResourceType": "Lecture or class session"
+    },
+    {
+      "@id": "https://github.com/bananawalnut/memory-and-meaning#ref-0126",
+      "@type": "WebPage",
+      "genre": "Guide",
+      "name": "MIT 18.06SC · resource index",
+      "url": "https://ocw.mit.edu/courses/18-06sc-linear-algebra-fall-2011/pages/resource-index/"
+    },
+    {
+      "@id": "https://github.com/bananawalnut/memory-and-meaning#ref-0127",
+      "@type": "LearningResource",
+      "genre": "Practice",
+      "name": "MIT 24.900 · Problem Set 4",
+      "url": "https://ocw.mit.edu/courses/24-900-introduction-to-linguistics-spring-2022/pages/problem-set-4/",
+      "learningResourceType": "Exercise"
+    },
+    {
+      "@id": "https://github.com/bananawalnut/memory-and-meaning#ref-0128",
+      "@type": "LearningResource",
+      "genre": "Lecture",
+      "name": "MIT 24.900 · Lecture 2: Morphology (Part 1)",
+      "url": "https://ocw.mit.edu/courses/24-900-introduction-to-linguistics-spring-2022/resources/ocw_24900_lecture02_2022feb03-fixed/",
+      "learningResourceType": "Lecture or class session"
+    },
+    {
+      "@id": "https://github.com/bananawalnut/memory-and-meaning#ref-0129",
+      "@type": "LearningResource",
+      "genre": "Lecture",
+      "name": "MIT 24.900 · Lecture 11: Syntax (Part 1)",
+      "url": "https://ocw.mit.edu/courses/24-900-introduction-to-linguistics-spring-2022/resources/ocw_24900_lecture11_2022mar10/",
+      "learningResourceType": "Lecture or class session"
+    },
+    {
+      "@id": "https://github.com/bananawalnut/memory-and-meaning#ref-0130",
+      "@type": "LearningResource",
+      "genre": "Lecture",
+      "name": "MIT 24.900 · Lecture 17: Syntax (Part 7), Semantics (Part 1)",
+      "url": "https://ocw.mit.edu/courses/24-900-introduction-to-linguistics-spring-2022/resources/ocw_24900_lecture17_2022apr07/",
+      "learningResourceType": "Lecture or class session"
+    },
+    {
+      "@id": "https://github.com/bananawalnut/memory-and-meaning#ref-0131",
+      "@type": "LearningResource",
+      "genre": "Lecture",
+      "name": "MIT 24.900 · Lecture 18: Semantics (Part 2)",
+      "url": "https://ocw.mit.edu/courses/24-900-introduction-to-linguistics-spring-2022/resources/ocw_24900_lecture18_2022apr12/",
+      "learningResourceType": "Lecture or class session"
+    },
+    {
+      "@id": "https://github.com/bananawalnut/memory-and-meaning#ref-0132",
+      "@type": "LearningResource",
+      "genre": "Lecture",
+      "name": "MIT 24.900 · Lecture 19: Semantics (Part 3)",
+      "url": "https://ocw.mit.edu/courses/24-900-introduction-to-linguistics-spring-2022/resources/ocw_24900_lecture19_2022apr14/",
+      "learningResourceType": "Lecture or class session"
+    },
+    {
+      "@id": "https://github.com/bananawalnut/memory-and-meaning#ref-0133",
+      "@type": "LearningResource",
+      "genre": "Lecture",
+      "name": "MIT 24.900 · Lecture 20: Semantics (Part 4)",
+      "url": "https://ocw.mit.edu/courses/24-900-introduction-to-linguistics-spring-2022/resources/ocw_24900_lecture20_2022apr19/",
+      "learningResourceType": "Lecture or class session"
+    },
+    {
+      "@id": "https://github.com/bananawalnut/memory-and-meaning#ref-0134",
+      "@type": "LearningResource",
+      "genre": "Lecture",
+      "name": "MIT 24.900 · Lecture 22: Dialects",
+      "url": "https://ocw.mit.edu/courses/24-900-introduction-to-linguistics-spring-2022/resources/ocw_24900_lecture22_2022spr26/",
+      "learningResourceType": "Lecture or class session"
+    },
+    {
+      "@id": "https://github.com/bananawalnut/memory-and-meaning#ref-0135",
+      "@type": "LearningResource",
+      "genre": "Lecture",
+      "name": "MIT 9.40 · 10. Time Series",
+      "url": "https://ocw.mit.edu/courses/9-40-introduction-to-neural-computation-spring-2018/resources/10/",
+      "learningResourceType": "Lecture or class session"
+    },
+    {
+      "@id": "https://github.com/bananawalnut/memory-and-meaning#ref-0136",
+      "@type": "LearningResource",
+      "genre": "Lecture",
+      "name": "MIT 9.40 · 17. Principal Components Analysis",
+      "url": "https://ocw.mit.edu/courses/9-40-introduction-to-neural-computation-spring-2018/resources/17/",
+      "learningResourceType": "Lecture or class session"
+    },
+    {
+      "@id": "https://github.com/bananawalnut/memory-and-meaning#ref-0137",
+      "@type": "LearningResource",
+      "genre": "Lecture",
+      "name": "MIT 9.40 · 18. Recurrent Networks",
+      "url": "https://ocw.mit.edu/courses/9-40-introduction-to-neural-computation-spring-2018/resources/18/",
+      "learningResourceType": "Lecture or class session"
+    },
+    {
+      "@id": "https://github.com/bananawalnut/memory-and-meaning#ref-0138",
+      "@type": "LearningResource",
+      "genre": "Lecture",
+      "name": "MIT 9.40 · 19. Neural Integrators",
+      "url": "https://ocw.mit.edu/courses/9-40-introduction-to-neural-computation-spring-2018/resources/19/",
+      "learningResourceType": "Lecture or class session"
+    },
+    {
+      "@id": "https://github.com/bananawalnut/memory-and-meaning#ref-0139",
+      "@type": "LearningResource",
+      "genre": "Lecture",
+      "name": "MIT 9.40 · 20. Hopfield Networks",
+      "url": "https://ocw.mit.edu/courses/9-40-introduction-to-neural-computation-spring-2018/resources/20/",
+      "learningResourceType": "Lecture or class session"
+    },
+    {
+      "@id": "https://github.com/bananawalnut/memory-and-meaning#ref-0140",
+      "@type": "LearningResource",
+      "genre": "Lecture",
+      "name": "MIT 9.40 · 3. Nernst Potential and Integrate and Fire Models",
+      "url": "https://ocw.mit.edu/courses/9-40-introduction-to-neural-computation-spring-2018/resources/3/",
+      "learningResourceType": "Lecture or class session"
+    },
+    {
+      "@id": "https://github.com/bananawalnut/memory-and-meaning#ref-0141",
+      "@type": "LearningResource",
+      "genre": "Lecture",
+      "name": "MIT 9.40 · 7. Synapses",
+      "url": "https://ocw.mit.edu/courses/9-40-introduction-to-neural-computation-spring-2018/resources/7/",
+      "learningResourceType": "Lecture or class session"
+    },
+    {
+      "@id": "https://github.com/bananawalnut/memory-and-meaning#ref-0142",
+      "@type": "LearningResource",
+      "genre": "Lecture",
+      "name": "MIT 9.40 · 8. Spike Trains",
+      "url": "https://ocw.mit.edu/courses/9-40-introduction-to-neural-computation-spring-2018/resources/8/",
+      "learningResourceType": "Lecture or class session"
+    },
+    {
+      "@id": "https://github.com/bananawalnut/memory-and-meaning#ref-0143",
+      "@type": "LearningResource",
+      "genre": "Practice",
+      "name": "MIT 9.40 · Problem set 2 (ZIP)",
+      "url": "https://ocw.mit.edu/courses/9-40-introduction-to-neural-computation-spring-2018/resources/mit9_40s18_pset2/",
+      "learningResourceType": "Exercise"
+    },
+    {
+      "@id": "https://github.com/bananawalnut/memory-and-meaning#ref-0144",
+      "@type": "LearningResource",
+      "genre": "Practice",
+      "name": "MIT 9.40 · Problem set 3",
+      "url": "https://ocw.mit.edu/courses/9-40-introduction-to-neural-computation-spring-2018/resources/mit9_40s18_pset3/",
+      "learningResourceType": "Exercise"
+    },
+    {
+      "@id": "https://github.com/bananawalnut/memory-and-meaning#ref-0145",
+      "@type": "LearningResource",
+      "genre": "Practice",
+      "name": "MIT 9.40 · Problem set 7 (ZIP)",
+      "url": "https://ocw.mit.edu/courses/9-40-introduction-to-neural-computation-spring-2018/resources/mit9_40s18_pset7/",
+      "learningResourceType": "Exercise"
+    },
+    {
+      "@id": "https://github.com/bananawalnut/memory-and-meaning#ref-0146",
+      "@type": "LearningResource",
+      "genre": "Lecture",
+      "name": "MIT 9.40 · 1. Overview and Ionic Currents",
+      "url": "https://ocw.mit.edu/courses/9-40-introduction-to-neural-computation-spring-2018/resources/overview-and-ionic-currents/",
+      "learningResourceType": "Lecture or class session"
+    },
+    {
+      "@id": "https://github.com/bananawalnut/memory-and-meaning#ref-0147",
+      "@type": "LearningResource",
+      "genre": "Reading",
+      "name": "Ferdinand de Saussure · Course in General Linguistics — The linguistic sign",
+      "url": "https://openlab.citytech.cuny.edu/langecomd3504sp2020/files/2018/09/Saussure_GeneralLinguistics_exc.pdf",
+      "learningResourceType": "Reading"
+    },
+    {
+      "@id": "https://github.com/bananawalnut/memory-and-meaning#ref-0148",
+      "@type": "LearningResource",
+      "genre": "Reading",
+      "name": "OpenStax · Unit circle",
+      "url": "https://openstax.org/books/algebra-and-trigonometry-2e/pages/7-3-unit-circle",
+      "learningResourceType": "Reading"
+    },
+    {
+      "@id": "https://github.com/bananawalnut/memory-and-meaning#ref-0149",
+      "@type": "LearningResource",
+      "genre": "Reading",
+      "name": "OpenStax · Functions",
+      "url": "https://openstax.org/books/college-algebra-2e/pages/3-1-functions-and-function-notation",
+      "learningResourceType": "Reading"
+    },
+    {
+      "@id": "https://github.com/bananawalnut/memory-and-meaning#ref-0150",
+      "@type": "LearningResource",
+      "genre": "Reading",
+      "name": "OpenStax · Exponentials and logarithms",
+      "url": "https://openstax.org/books/college-algebra-2e/pages/6-key-concepts",
+      "learningResourceType": "Reading"
+    },
+    {
+      "@id": "https://github.com/bananawalnut/memory-and-meaning#ref-0151",
+      "@type": "LearningResource",
+      "genre": "Reading",
+      "name": "OpenStax · 1.1 Introduction to Whole Numbers",
+      "url": "https://openstax.org/books/elementary-algebra-2e/pages/1-1-introduction-to-whole-numbers",
+      "learningResourceType": "Reading"
+    },
+    {
+      "@id": "https://github.com/bananawalnut/memory-and-meaning#ref-0152",
+      "@type": "LearningResource",
+      "genre": "Reading",
+      "name": "OpenStax · 1.2 Use the Language of Algebra",
+      "url": "https://openstax.org/books/elementary-algebra-2e/pages/1-2-use-the-language-of-algebra",
+      "learningResourceType": "Reading"
+    },
+    {
+      "@id": "https://github.com/bananawalnut/memory-and-meaning#ref-0153",
+      "@type": "LearningResource",
+      "genre": "Reading",
+      "name": "OpenStax · 1.3 Add and Subtract Integers",
+      "url": "https://openstax.org/books/elementary-algebra-2e/pages/1-3-add-and-subtract-integers",
+      "learningResourceType": "Reading"
+    },
+    {
+      "@id": "https://github.com/bananawalnut/memory-and-meaning#ref-0154",
+      "@type": "LearningResource",
+      "genre": "Reading",
+      "name": "OpenStax · 1.4 Multiply and Divide Integers",
+      "url": "https://openstax.org/books/elementary-algebra-2e/pages/1-4-multiply-and-divide-integers",
+      "learningResourceType": "Reading"
+    },
+    {
+      "@id": "https://github.com/bananawalnut/memory-and-meaning#ref-0155",
+      "@type": "LearningResource",
+      "genre": "Reading",
+      "name": "OpenStax · 1.5 Visualize Fractions",
+      "url": "https://openstax.org/books/elementary-algebra-2e/pages/1-5-visualize-fractions",
+      "learningResourceType": "Reading"
+    },
+    {
+      "@id": "https://github.com/bananawalnut/memory-and-meaning#ref-0156",
+      "@type": "LearningResource",
+      "genre": "Reading",
+      "name": "OpenStax · 1.6 Add and Subtract Fractions",
+      "url": "https://openstax.org/books/elementary-algebra-2e/pages/1-6-add-and-subtract-fractions",
+      "learningResourceType": "Reading"
+    },
+    {
+      "@id": "https://github.com/bananawalnut/memory-and-meaning#ref-0157",
+      "@type": "LearningResource",
+      "genre": "Reading",
+      "name": "OpenStax · 1.7 Decimals",
+      "url": "https://openstax.org/books/elementary-algebra-2e/pages/1-7-decimals",
+      "learningResourceType": "Reading"
+    },
+    {
+      "@id": "https://github.com/bananawalnut/memory-and-meaning#ref-0158",
+      "@type": "LearningResource",
+      "genre": "Practice",
+      "name": "OpenStax · Ch 1 practice test",
+      "url": "https://openstax.org/books/elementary-algebra-2e/pages/1-practice-test",
+      "learningResourceType": "Exercise"
+    },
+    {
+      "@id": "https://github.com/bananawalnut/memory-and-meaning#ref-0159",
+      "@type": "LearningResource",
+      "genre": "Practice",
+      "name": "OpenStax · Ch 2 practice test",
+      "url": "https://openstax.org/books/elementary-algebra-2e/pages/2-practice-test",
+      "learningResourceType": "Exercise"
+    },
+    {
+      "@id": "https://github.com/bananawalnut/memory-and-meaning#ref-0160",
+      "@type": "LearningResource",
+      "genre": "Practice",
+      "name": "OpenStax · Ch 4 practice test",
+      "url": "https://openstax.org/books/elementary-algebra-2e/pages/4-practice-test",
+      "learningResourceType": "Exercise"
+    },
+    {
+      "@id": "https://github.com/bananawalnut/memory-and-meaning#ref-0161",
+      "@type": "LearningResource",
+      "genre": "Practice",
+      "name": "OpenStax · Ch 5 practice test",
+      "url": "https://openstax.org/books/elementary-algebra-2e/pages/5-practice-test",
+      "learningResourceType": "Exercise"
+    },
+    {
+      "@id": "https://github.com/bananawalnut/memory-and-meaning#ref-0162",
+      "@type": "LearningResource",
+      "genre": "Practice",
+      "name": "OpenStax · Ch 6 practice test",
+      "url": "https://openstax.org/books/elementary-algebra-2e/pages/6-practice-test",
+      "learningResourceType": "Exercise"
+    },
+    {
+      "@id": "https://github.com/bananawalnut/memory-and-meaning#ref-0163",
+      "@type": "LearningResource",
+      "genre": "Practice",
+      "name": "OpenStax · Ch 8 practice test",
+      "url": "https://openstax.org/books/elementary-algebra-2e/pages/8-practice-test",
+      "learningResourceType": "Exercise"
+    },
+    {
+      "@id": "https://github.com/bananawalnut/memory-and-meaning#ref-0164",
+      "@type": "LearningResource",
+      "genre": "Practice",
+      "name": "OpenStax · Ch 9 practice test",
+      "url": "https://openstax.org/books/elementary-algebra-2e/pages/9-practice-test",
+      "learningResourceType": "Exercise"
+    },
+    {
+      "@id": "https://github.com/bananawalnut/memory-and-meaning#ref-0165",
+      "@type": "LearningResource",
+      "genre": "Reading",
+      "name": "OpenStax · elementary algebra",
+      "url": "https://openstax.org/books/elementary-algebra-2e/pages/preface",
+      "learningResourceType": "Reading"
+    },
+    {
+      "@id": "https://github.com/bananawalnut/memory-and-meaning#ref-0166",
+      "@type": "Book",
+      "genre": "Book",
+      "name": "Peyré & Cuturi · Computational Optimal Transport",
+      "url": "https://optimaltransport.github.io/book/"
+    },
+    {
+      "@id": "https://github.com/bananawalnut/memory-and-meaning#ref-0167",
+      "@type": "ScholarlyArticle",
+      "genre": "Paper",
+      "name": "Transferring Linear Features Across Language Models With Model Stitching",
+      "url": "https://papers.neurips.cc/paper_files/paper/2025/hash/4569a868e7aa891248832ec08445d071-Abstract-Conference.html",
+      "keywords": "Brain and model alignment",
+      "author": [
+        {
+          "@type": "Person",
+          "name": "Alan Chen"
+        },
+        {
+          "@type": "Person",
+          "name": "Jack Merullo"
+        },
+        {
+          "@type": "Person",
+          "name": "Alessandro Stolfo"
+        },
+        {
+          "@type": "Person",
+          "name": "Ellie Pavlick"
+        }
+      ],
+      "datePublished": "2025",
+      "identifier": [
+        "doi:10.52202/085713-1621"
+      ]
+    },
+    {
+      "@id": "https://github.com/bananawalnut/memory-and-meaning#ref-0168",
+      "@type": "WebPage",
+      "genre": "Guide",
+      "name": "WiC data and paper",
+      "url": "https://pilehvar.github.io/wic/"
+    },
+    {
+      "@id": "https://github.com/bananawalnut/memory-and-meaning#ref-0169",
+      "@type": "Dataset",
+      "genre": "Data",
+      "name": "WiC v1.0 archive",
+      "url": "https://pilehvar.github.io/wic/package/WiC_dataset.zip"
+    },
+    {
+      "@id": "https://github.com/bananawalnut/memory-and-meaning#ref-0170",
+      "@type": "ScholarlyArticle",
+      "genre": "Paper",
+      "name": "Generalized Shape Metrics on Neural Representations",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10760997/",
+      "keywords": "Brain and model alignment",
+      "author": [
+        {
+          "@type": "Person",
+          "name": "Alex H Williams"
+        },
+        {
+          "@type": "Person",
+          "name": "Erin Kunz"
+        },
+        {
+          "@type": "Person",
+          "name": "Simon Kornblith"
+        },
+        {
+          "@type": "Person",
+          "name": "Scott W Linderman"
+        }
+      ],
+      "datePublished": "2021"
+    },
+    {
+      "@id": "https://github.com/bananawalnut/memory-and-meaning#ref-0171",
+      "@type": "ScholarlyArticle",
+      "genre": "Paper",
+      "name": "Alignment of brain embeddings and artificial contextual embeddings in natural language points to common geometric patterns",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10980748/",
+      "keywords": "Brain and model alignment",
+      "author": [
+        {
+          "@type": "Person",
+          "name": "Ariel Goldstein"
+        },
+        {
+          "@type": "Person",
+          "name": "Avigail Grinstein-Dabush"
+        },
+        {
+          "@type": "Person",
+          "name": "Mariano Schain"
+        },
+        {
+          "@type": "Person",
+          "name": "Haocheng Wang"
+        },
+        {
+          "@type": "Person",
+          "name": "Zhuoqiao Hong"
+        },
+        {
+          "@type": "Person",
+          "name": "Bobbi Aubrey"
+        },
+        {
+          "@type": "Person",
+          "name": "Samuel A Nastase"
+        },
+        {
+          "@type": "Person",
+          "name": "Zaid Zada"
+        },
+        {
+          "@type": "Person",
+          "name": "Eric Ham"
+        },
+        {
+          "@type": "Person",
+          "name": "Amir Feder"
+        },
+        {
+          "@type": "Person",
+          "name": "Harshvardhan Gazula"
+        },
+        {
+          "@type": "Person",
+          "name": "Eliav Buchnik"
+        },
+        {
+          "@type": "Person",
+          "name": "Werner Doyle"
+        },
+        {
+          "@type": "Person",
+          "name": "Sasha Devore"
+        },
+        {
+          "@type": "Person",
+          "name": "Patricia Dugan"
+        },
+        {
+          "@type": "Person",
+          "name": "Roi Reichart"
+        },
+        {
+          "@type": "Person",
+          "name": "Daniel Friedman"
+        },
+        {
+          "@type": "Person",
+          "name": "Michael Brenner"
+        },
+        {
+          "@type": "Person",
+          "name": "Avinatan Hassidim"
+        },
+        {
+          "@type": "Person",
+          "name": "Orrin Devinsky"
+        },
+        {
+          "@type": "Person",
+          "name": "Adeen Flinker"
+        },
+        {
+          "@type": "Person",
+          "name": "Uri Hasson"
+        }
+      ],
+      "datePublished": "2024",
+      "identifier": [
+        "doi:10.1038/s41467-024-46631-y"
+      ]
+    },
+    {
+      "@id": "https://github.com/bananawalnut/memory-and-meaning#ref-0172",
+      "@type": "ScholarlyArticle",
+      "genre": "Paper",
+      "name": "A conceptual framework for astrocyte function",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10990637/",
+      "keywords": "Neurons and astrocytes",
+      "author": [
+        {
+          "@type": "Person",
+          "name": "Ciaran Murphy-Royal"
+        },
+        {
+          "@type": "Person",
+          "name": "ShiNung Ching"
+        },
+        {
+          "@type": "Person",
+          "name": "Thomas Papouin"
+        }
+      ],
+      "datePublished": "2023",
+      "identifier": [
+        "doi:10.1038/s41593-023-01448-8"
+      ]
+    },
+    {
+      "@id": "https://github.com/bananawalnut/memory-and-meaning#ref-0173",
+      "@type": "ScholarlyArticle",
+      "genre": "Paper",
+      "name": "A shared model-based linguistic space for transmitting our thoughts from brain to brain in natural conversations",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11427153/",
+      "keywords": "Brain and model alignment",
+      "author": [
+        {
+          "@type": "Person",
+          "name": "Zaid Zada"
+        },
+        {
+          "@type": "Person",
+          "name": "Ariel Goldstein"
+        },
+        {
+          "@type": "Person",
+          "name": "Sebastian Michelmann"
+        },
+        {
+          "@type": "Person",
+          "name": "Erez Simony"
+        },
+        {
+          "@type": "Person",
+          "name": "Amy Price"
+        },
+        {
+          "@type": "Person",
+          "name": "Liat Hasenfratz"
+        },
+        {
+          "@type": "Person",
+          "name": "Emily Barham"
+        },
+        {
+          "@type": "Person",
+          "name": "Asieh Zadbood"
+        },
+        {
+          "@type": "Person",
+          "name": "Werner Doyle"
+        },
+        {
+          "@type": "Person",
+          "name": "Daniel Friedman"
+        },
+        {
+          "@type": "Person",
+          "name": "Patricia Dugan"
+        },
+        {
+          "@type": "Person",
+          "name": "Lucia Melloni"
+        },
+        {
+          "@type": "Person",
+          "name": "Sasha Devore"
+        },
+        {
+          "@type": "Person",
+          "name": "Adeen Flinker"
+        },
+        {
+          "@type": "Person",
+          "name": "Orrin Devinsky"
+        },
+        {
+          "@type": "Person",
+          "name": "Samuel A Nastase"
+        },
+        {
+          "@type": "Person",
+          "name": "Uri Hasson"
+        }
+      ],
+      "datePublished": "2024",
+      "identifier": [
+        "doi:10.1016/j.neuron.2024.06.025"
+      ]
+    },
+    {
+      "@id": "https://github.com/bananawalnut/memory-and-meaning#ref-0174",
+      "@type": "ScholarlyArticle",
+      "genre": "Paper",
+      "name": "Unsupervised alignment reveals structural commonalities and differences in neural representations of natural scenes across individuals and brain areas",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12059663/",
+      "keywords": "Brain and model alignment",
+      "author": [
+        {
+          "@type": "Person",
+          "name": "Ken Takeda"
+        },
+        {
+          "@type": "Person",
+          "name": "Kota Abe"
+        },
+        {
+          "@type": "Person",
+          "name": "Jun Kitazono"
+        },
+        {
+          "@type": "Person",
+          "name": "Masafumi Oizumi"
+        }
+      ],
+      "datePublished": "2025",
+      "identifier": [
+        "doi:10.1016/j.isci.2025.112427"
+      ]
+    },
+    {
+      "@id": "https://github.com/bananawalnut/memory-and-meaning#ref-0175",
+      "@type": "ScholarlyArticle",
+      "genre": "Paper",
+      "name": "Neuron–astrocyte associative memory",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12130835/",
+      "sameAs": [
+        "https://doi.org/10.1073/pnas.2417788122"
+      ],
+      "keywords": "Neurons and astrocytes",
+      "author": [
+        {
+          "@type": "Person",
+          "name": "Leo Kozachkov"
+        },
+        {
+          "@type": "Person",
+          "name": "Jean-Jacques Slotine"
+        },
+        {
+          "@type": "Person",
+          "name": "Dmitry Krotov"
+        }
+      ],
+      "datePublished": "2025",
+      "identifier": [
+        "doi:10.1073/pnas.2417788122"
+      ]
+    },
+    {
+      "@id": "https://github.com/bananawalnut/memory-and-meaning#ref-0176",
+      "@type": "ScholarlyArticle",
+      "genre": "Paper",
+      "name": "Cell Groups Reveal Structure of Stimulus Space",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2565599/",
+      "keywords": "Topology and geometry",
+      "author": [
+        {
+          "@type": "Person",
+          "name": "Carina Curto"
+        },
+        {
+          "@type": "Person",
+          "name": "Vladimir Itskov"
+        }
+      ],
+      "datePublished": "2008",
+      "identifier": [
+        "doi:10.1371/journal.pcbi.1000205"
+      ]
+    },
+    {
+      "@id": "https://github.com/bananawalnut/memory-and-meaning#ref-0177",
+      "@type": "ScholarlyArticle",
+      "genre": "Paper",
+      "name": "Neural networks and physical systems with emergent collective computational abilities",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC346238/",
+      "keywords": "Associative memory and attention",
+      "author": [
+        {
+          "@type": "Person",
+          "name": "J J Hopfield"
+        }
+      ],
+      "datePublished": "1982",
+      "identifier": [
+        "doi:10.1073/pnas.79.8.2554"
+      ]
+    },
+    {
+      "@id": "https://github.com/bananawalnut/memory-and-meaning#ref-0178",
+      "@type": "ScholarlyArticle",
+      "genre": "Paper",
+      "name": "Hyperalignment: Modeling shared information encoded in idiosyncratic cortical topographies",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7266639/",
+      "keywords": "Brain and model alignment",
+      "author": [
+        {
+          "@type": "Person",
+          "name": "James V Haxby"
+        },
+        {
+          "@type": "Person",
+          "name": "J Swaroop Guntupalli"
+        },
+        {
+          "@type": "Person",
+          "name": "Samuel A Nastase"
+        },
+        {
+          "@type": "Person",
+          "name": "Ma Feilong"
+        }
+      ],
+      "datePublished": "2020",
+      "identifier": [
+        "doi:10.7554/eLife.56601"
+      ]
+    },
+    {
+      "@id": "https://github.com/bananawalnut/memory-and-meaning#ref-0179",
+      "@type": "ScholarlyArticle",
+      "genre": "Paper",
+      "name": "Finding Alignments Between Interpretable Causal Variables and Distributed Neural Representations",
+      "url": "https://proceedings.mlr.press/v236/geiger24a",
+      "keywords": "Brain and model alignment",
+      "author": [
+        {
+          "@type": "Person",
+          "name": "Atticus Geiger"
+        },
+        {
+          "@type": "Person",
+          "name": "Zhengxuan Wu"
+        },
+        {
+          "@type": "Person",
+          "name": "Christopher Potts"
+        },
+        {
+          "@type": "Person",
+          "name": "Thomas Icard"
+        },
+        {
+          "@type": "Person",
+          "name": "Noah Goodman"
+        }
+      ],
+      "datePublished": "2024"
+    },
+    {
+      "@id": "https://github.com/bananawalnut/memory-and-meaning#ref-0180",
+      "@type": "ScholarlyArticle",
+      "genre": "Paper",
+      "name": "Similarity of Neural Network Representations Revisited",
+      "url": "https://proceedings.mlr.press/v97/kornblith19a.html",
+      "keywords": "Brain and model alignment",
+      "author": [
+        {
+          "@type": "Person",
+          "name": "Simon Kornblith"
+        },
+        {
+          "@type": "Person",
+          "name": "Mohammad Norouzi"
+        },
+        {
+          "@type": "Person",
+          "name": "Honglak Lee"
+        },
+        {
+          "@type": "Person",
+          "name": "Geoffrey Hinton"
+        }
+      ],
+      "datePublished": "2019"
+    },
+    {
+      "@id": "https://github.com/bananawalnut/memory-and-meaning#ref-0181",
+      "@type": "LearningResource",
+      "genre": "Tutorial",
+      "name": "POT · Gromov-Wasserstein example",
+      "url": "https://pythonot.github.io/auto_examples/gromov/plot_gromov.html",
+      "learningResourceType": "Tutorial"
+    },
+    {
+      "@id": "https://github.com/bananawalnut/memory-and-meaning#ref-0182",
+      "@type": "LearningResource",
+      "genre": "Tutorial",
+      "name": "POT · Partial Wasserstein and Gromov-Wasserstein example",
+      "url": "https://pythonot.github.io/auto_examples/unbalanced-partial/plot_partial_wass_and_gromov.html",
+      "learningResourceType": "Tutorial"
+    },
+    {
+      "@id": "https://github.com/bananawalnut/memory-and-meaning#ref-0183",
+      "@type": "WebPage",
+      "genre": "Guide",
+      "name": "Scikit-learn · Leakage",
+      "url": "https://scikit-learn.org/stable/common_pitfalls.html"
+    },
+    {
+      "@id": "https://github.com/bananawalnut/memory-and-meaning#ref-0184",
+      "@type": "WebPage",
+      "genre": "Guide",
+      "name": "Group cross-validation",
+      "url": "https://scikit-learn.org/stable/modules/cross_validation.html"
+    },
+    {
+      "@id": "https://github.com/bananawalnut/memory-and-meaning#ref-0185",
+      "@type": "WebPage",
+      "genre": "Guide",
+      "name": "Nastase et al. · Narratives dataset guide",
+      "url": "https://snastase.github.io/datasets/ds002345"
+    },
+    {
+      "@id": "https://github.com/bananawalnut/memory-and-meaning#ref-0186",
+      "@type": "LearningResource",
+      "genre": "Reading",
+      "name": "The Stacks Project · 6.7 Sheaves",
+      "url": "https://stacks.math.columbia.edu/tag/006S",
+      "learningResourceType": "Reading"
+    },
+    {
+      "@id": "https://github.com/bananawalnut/memory-and-meaning#ref-0187",
+      "@type": "LearningResource",
+      "genre": "Tutorial",
+      "name": "Carpentries · 4. Tracking Changes",
+      "url": "https://swcarpentry.github.io/git-novice/04-changes.html",
+      "learningResourceType": "Tutorial"
+    },
+    {
+      "@id": "https://github.com/bananawalnut/memory-and-meaning#ref-0188",
+      "@type": "WebPage",
+      "genre": "Guide",
+      "name": "OSF · Preregistration",
+      "url": "https://www.cos.io/initiatives/prereg"
+    },
+    {
+      "@id": "https://github.com/bananawalnut/memory-and-meaning#ref-0189",
+      "@type": "ScholarlyArticle",
+      "genre": "Paper",
+      "name": "Representational similarity analysis - connecting the branches of systems neuroscience",
+      "url": "https://www.frontiersin.org/journals/systems-neuroscience/articles/10.3389/neuro.06.004.2008/full",
+      "keywords": "Brain and model alignment",
+      "author": [
+        {
+          "@type": "Person",
+          "name": "Nikolaus Kriegeskorte"
+        },
+        {
+          "@type": "Person",
+          "name": "Marieke Mur"
+        },
+        {
+          "@type": "Person",
+          "name": "Peter A Bandettini"
+        }
+      ],
+      "datePublished": "2008",
+      "identifier": [
+        "doi:10.3389/neuro.06.004.2008"
+      ]
+    },
+    {
+      "@id": "https://github.com/bananawalnut/memory-and-meaning#ref-0190",
+      "@type": "Book",
+      "genre": "Book",
+      "name": "Hernán & Robins · Causal Inference: What If",
+      "url": "https://www.hsph.harvard.edu/miguel-hernan/causal-inference-book/"
+    },
+    {
+      "@id": "https://github.com/bananawalnut/memory-and-meaning#ref-0191",
+      "@type": "Thesis",
+      "genre": "Thesis",
+      "name": "Laplacians of Cellular Sheaves: Theory and Applications",
+      "url": "https://www.jakobhansen.org/publications/thesis.pdf",
+      "sameAs": [
+        "https://www.jakobhansen.org/publications/thesis.pdf#page=37"
+      ],
+      "keywords": "Topology and geometry",
+      "author": [
+        {
+          "@type": "Person",
+          "name": "Jakob Hansen"
+        }
+      ],
+      "datePublished": "2020"
+    },
+    {
+      "@id": "https://github.com/bananawalnut/memory-and-meaning#ref-0192",
+      "@type": "ScholarlyArticle",
+      "genre": "Paper",
+      "name": "Two views on the cognitive brain",
+      "url": "https://www.nature.com/articles/s41583-021-00448-6",
+      "sameAs": [
+        "https://pubmed.ncbi.nlm.nih.gov/33859408/"
+      ],
+      "keywords": "Brain and model alignment",
+      "author": [
+        {
+          "@type": "Person",
+          "name": "David L. Barack"
+        },
+        {
+          "@type": "Person",
+          "name": "John W. Krakauer"
+        }
+      ],
+      "datePublished": "2021",
+      "identifier": [
+        "doi:10.1038/s41583-021-00448-6"
+      ]
+    },
+    {
+      "@id": "https://github.com/bananawalnut/memory-and-meaning#ref-0193",
+      "@type": "ScholarlyArticle",
+      "genre": "Paper",
+      "name": "Learning-associated astrocyte ensembles regulate memory recall",
+      "url": "https://www.nature.com/articles/s41586-024-08170-w",
+      "keywords": "Neurons and astrocytes",
+      "author": [
+        {
+          "@type": "Person",
+          "name": "Michael R. Williamson"
+        },
+        {
+          "@type": "Person",
+          "name": "Wookbong Kwon"
+        },
+        {
+          "@type": "Person",
+          "name": "Junsung Woo"
+        },
+        {
+          "@type": "Person",
+          "name": "Yeunjung Ko"
+        },
+        {
+          "@type": "Person",
+          "name": "Ehson Maleki"
+        },
+        {
+          "@type": "Person",
+          "name": "Kwanha Yu"
+        },
+        {
+          "@type": "Person",
+          "name": "Sanjana Murali"
+        },
+        {
+          "@type": "Person",
+          "name": "Debosmita Sardar"
+        },
+        {
+          "@type": "Person",
+          "name": "Benjamin Deneen"
+        }
+      ],
+      "datePublished": "2025",
+      "identifier": [
+        "doi:10.1038/s41586-024-08170-w"
+      ]
+    },
+    {
+      "@id": "https://github.com/bananawalnut/memory-and-meaning#ref-0194",
+      "@type": "ScholarlyArticle",
+      "genre": "Paper",
+      "name": "The astrocytic ensemble acts as a multiday trace to stabilize memory",
+      "url": "https://www.nature.com/articles/s41586-025-09619-2",
+      "keywords": "Neurons and astrocytes",
+      "author": [
+        {
+          "@type": "Person",
+          "name": "Ken-ichi Dewa"
+        },
+        {
+          "@type": "Person",
+          "name": "Kodai Kaseda"
+        },
+        {
+          "@type": "Person",
+          "name": "Aoi Kuwahara"
+        },
+        {
+          "@type": "Person",
+          "name": "Hideaki Kubotera"
+        },
+        {
+          "@type": "Person",
+          "name": "Ayato Yamasaki"
+        },
+        {
+          "@type": "Person",
+          "name": "Natsumi Awata"
+        },
+        {
+          "@type": "Person",
+          "name": "Atsuko Komori"
+        },
+        {
+          "@type": "Person",
+          "name": "Mika A. Holtz"
+        },
+        {
+          "@type": "Person",
+          "name": "Atsushi Kasai"
+        },
+        {
+          "@type": "Person",
+          "name": "Henrik Skibbe"
+        },
+        {
+          "@type": "Person",
+          "name": "Norio Takata"
+        },
+        {
+          "@type": "Person",
+          "name": "Tatsushi Yokoyama"
+        },
+        {
+          "@type": "Person",
+          "name": "Makoto Tsuda"
+        },
+        {
+          "@type": "Person",
+          "name": "Genri Numata"
+        },
+        {
+          "@type": "Person",
+          "name": "Shun Nakamura"
+        },
+        {
+          "@type": "Person",
+          "name": "Eiki Takimoto"
+        },
+        {
+          "@type": "Person",
+          "name": "Masayuki Sakamoto"
+        },
+        {
+          "@type": "Person",
+          "name": "Minako Ito"
+        },
+        {
+          "@type": "Person",
+          "name": "Takahiro Masuda"
+        },
+        {
+          "@type": "Person",
+          "name": "Jun Nagai"
+        }
+      ],
+      "datePublished": "2025",
+      "identifier": [
+        "doi:10.1038/s41586-025-09619-2"
+      ]
+    },
+    {
+      "@id": "https://github.com/bananawalnut/memory-and-meaning#ref-0195",
+      "@type": "ScholarlyArticle",
+      "genre": "Paper",
+      "name": "A neural manifold view of the brain",
+      "url": "https://www.nature.com/articles/s41593-025-02031-z",
+      "keywords": "Brain and model alignment",
+      "author": [
+        {
+          "@type": "Person",
+          "name": "Matthew G. Perich"
+        },
+        {
+          "@type": "Person",
+          "name": "Devika Narain"
+        },
+        {
+          "@type": "Person",
+          "name": "Juan A. Gallego"
+        }
+      ],
+      "datePublished": "2025",
+      "identifier": [
+        "doi:10.1038/s41593-025-02031-z"
+      ]
+    },
+    {
+      "@id": "https://github.com/bananawalnut/memory-and-meaning#ref-0196",
+      "@type": "ScholarlyArticle",
+      "genre": "Paper",
+      "name": "Gromov–Wasserstein unsupervised alignment reveals structural correspondences between the color similarity structures of humans and large language models",
+      "url": "https://www.nature.com/articles/s41598-024-65604-1",
+      "keywords": "Brain and model alignment",
+      "author": [
+        {
+          "@type": "Person",
+          "name": "Genji Kawakita"
+        },
+        {
+          "@type": "Person",
+          "name": "Ariel Zeleznikow-Johnston"
+        },
+        {
+          "@type": "Person",
+          "name": "Naotsugu Tsuchiya"
+        },
+        {
+          "@type": "Person",
+          "name": "Masafumi Oizumi"
+        }
+      ],
+      "datePublished": "2024",
+      "identifier": [
+        "doi:10.1038/s41598-024-65604-1"
+      ]
+    },
+    {
+      "@id": "https://github.com/bananawalnut/memory-and-meaning#ref-0197",
+      "@type": "WebPage",
+      "genre": "Guide",
+      "name": "Python for beginners",
+      "url": "https://www.python.org/about/gettingstarted/"
+    },
+    {
+      "@id": "https://github.com/bananawalnut/memory-and-meaning#ref-0198",
+      "@type": "Dataset",
+      "genre": "Data",
+      "name": "Goldstein · Source data for figures on brain and contextual embeddings",
+      "url": "https://zenodo.org/records/10658831",
+      "sameAs": [
+        "https://api.datacite.org/dois/10.5281/zenodo.10658831"
+      ],
+      "identifier": [
+        "doi:10.5281/zenodo.10658831"
+      ]
+    },
+    {
+      "@id": "https://github.com/bananawalnut/memory-and-meaning#ref-0199",
+      "@type": "Course",
+      "genre": "Course",
+      "name": "MIT 18.06SC · Linear Algebra",
+      "url": "https://ocw.mit.edu/courses/18-06sc-linear-algebra-fall-2011/"
+    },
+    {
+      "@id": "https://github.com/bananawalnut/memory-and-meaning#ref-0200",
+      "@type": "Course",
+      "genre": "Course",
+      "name": "MIT 18.01SC · Single Variable Calculus",
+      "url": "https://ocw.mit.edu/courses/18-01sc-single-variable-calculus-fall-2010/"
+    },
+    {
+      "@id": "https://github.com/bananawalnut/memory-and-meaning#ref-0201",
+      "@type": "Course",
+      "genre": "Course",
+      "name": "MIT 18.05 · Introduction to Probability and Statistics",
+      "url": "https://ocw.mit.edu/courses/18-05-introduction-to-probability-and-statistics-spring-2022/"
+    },
+    {
+      "@id": "https://github.com/bananawalnut/memory-and-meaning#ref-0202",
+      "@type": "Course",
+      "genre": "Course",
+      "name": "MIT 24.900 · Introduction to Linguistics",
+      "url": "https://ocw.mit.edu/courses/24-900-introduction-to-linguistics-spring-2022/"
+    },
+    {
+      "@id": "https://github.com/bananawalnut/memory-and-meaning#ref-0203",
+      "@type": "Course",
+      "genre": "Course",
+      "name": "MIT 9.40 · Introduction to Neural Computation",
+      "url": "https://ocw.mit.edu/courses/9-40-introduction-to-neural-computation-spring-2018/"
+    },
+    {
+      "@id": "https://github.com/bananawalnut/memory-and-meaning#ref-0204",
+      "@type": "Course",
+      "genre": "Course",
+      "name": "Neuromatch Academy · Computational Neuroscience",
+      "url": "https://compneuro.neuromatch.io/tutorials/intro.html"
+    },
+    {
+      "@id": "https://github.com/bananawalnut/memory-and-meaning#ref-0205",
+      "@type": "Book",
+      "genre": "Book",
+      "name": "Gerstner et al. · Neuronal Dynamics",
+      "url": "https://neuronaldynamics.epfl.ch/online/index.html"
+    },
+    {
+      "@id": "https://github.com/bananawalnut/memory-and-meaning#ref-0207",
+      "@type": "ScholarlyArticle",
+      "genre": "Paper",
+      "name": "Revisiting Model Stitching to Compare Neural Representations",
+      "url": "https://arxiv.org/abs/2106.07682",
+      "keywords": "Brain and model alignment",
+      "author": [
+        {
+          "@type": "Person",
+          "name": "Yamini Bansal"
+        },
+        {
+          "@type": "Person",
+          "name": "Preetum Nakkiran"
+        },
+        {
+          "@type": "Person",
+          "name": "Boaz Barak"
+        }
+      ],
+      "datePublished": "2021",
+      "identifier": [
+        "arXiv:2106.07682"
+      ]
+    },
+    {
+      "@id": "https://github.com/bananawalnut/memory-and-meaning#ref-0209",
+      "@type": "ScholarlyArticle",
+      "genre": "Paper",
+      "name": "Algebraic Topology of Spin Glasses",
+      "url": "https://arxiv.org/abs/0805.1308",
+      "keywords": "Associative memory and attention",
+      "author": [
+        {
+          "@type": "Person",
+          "name": "Tohru Koma"
+        }
+      ],
+      "datePublished": "2008",
+      "identifier": [
+        "arXiv:0805.1308"
+      ]
+    },
+    {
+      "@id": "https://github.com/bananawalnut/memory-and-meaning#ref-0212",
+      "@type": "ScholarlyArticle",
+      "genre": "Paper",
+      "name": "A Unified View on the Functorial Nerve Theorem and Its Variations",
+      "url": "https://arxiv.org/abs/2203.03571",
+      "sameAs": [
+        "https://www.sciencedirect.com/science/article/pii/S0723086923000415"
+      ],
+      "keywords": "Topology and geometry",
+      "author": [
+        {
+          "@type": "Person",
+          "name": "Ulrich Bauer"
+        },
+        {
+          "@type": "Person",
+          "name": "Michael Kerber"
+        },
+        {
+          "@type": "Person",
+          "name": "Fabian Roll"
+        },
+        {
+          "@type": "Person",
+          "name": "Alexander Rolle"
+        }
+      ],
+      "datePublished": "2023",
+      "identifier": [
+        "doi:10.1016/j.exmath.2023.04.005",
+        "arXiv:2203.03571"
+      ]
+    },
+    {
+      "@id": "https://github.com/bananawalnut/memory-and-meaning#ref-0213",
+      "@type": "ScholarlyArticle",
+      "genre": "Paper",
+      "name": "Brouwer’s Fixed Point Theorem: The Walrasian Auctioneer",
+      "url": "https://math.uchicago.edu/~may/REU2014/REUPapers/Li%2CScarlett.pdf",
+      "keywords": "Topology and geometry",
+      "author": [
+        {
+          "@type": "Person",
+          "name": "Scarlett Li"
+        }
+      ],
+      "datePublished": "2014"
+    },
+    {
+      "@id": "https://github.com/bananawalnut/memory-and-meaning#ref-0217",
+      "@type": "ScholarlyArticle",
+      "genre": "Paper",
+      "name": "Hierarchical Associative Memory",
+      "url": "https://arxiv.org/abs/2107.06446",
+      "keywords": "Associative memory and attention",
+      "author": [
+        {
+          "@type": "Person",
+          "name": "Dmitry Krotov"
+        }
+      ],
+      "datePublished": "2021",
+      "identifier": [
+        "arXiv:2107.06446"
+      ]
+    },
+    {
+      "@id": "https://github.com/bananawalnut/memory-and-meaning#ref-0218",
+      "@type": "ScholarlyArticle",
+      "genre": "Paper",
+      "name": "Evidence for the representation of non-hierarchical structures in language",
+      "url": "https://www.nature.com/articles/s41562-025-02387-z",
+      "sameAs": [
+        "https://csl-lab.psych.cornell.edu/files/2026/03/2026-nc-NHB.pdf",
+        "https://doi.org/10.1038/s41562-025-02387-z"
+      ],
+      "keywords": "Language and lexical meaning",
+      "author": [
+        {
+          "@type": "Person",
+          "name": "Yngwie A. Nielsen"
+        },
+        {
+          "@type": "Person",
+          "name": "Morten H. Christiansen"
+        }
+      ],
+      "datePublished": "2026",
+      "identifier": [
+        "doi:10.1038/s41562-025-02387-z"
+      ]
+    },
+    {
+      "@id": "https://github.com/bananawalnut/memory-and-meaning#ref-0220",
+      "@type": "Dataset",
+      "genre": "Data",
+      "name": "Nielsen & Christiansen · Study materials, data and code",
+      "url": "https://osf.io/ymndq/"
+    }
+  ]
+}

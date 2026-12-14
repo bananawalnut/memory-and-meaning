@@ -73,3 +73,23 @@ figure .sr-only{position:absolute;overflow:hidden;clip-path:inset(50%);width:1px
   #memory-spin-triangle .spin-links text{font-size:11px}
 }
 @media print{figure{break-inside:avoid}}
+
+.search:not([hidden]){display:flex;flex-wrap:wrap;align-items:center;gap:.65rem;margin:1.5rem 0;
+  font:14px/1.4 system-ui,sans-serif}
+.search label{width:100%;font-weight:650}
+.search input,.search button{font:inherit;color:var(--text);border:1px solid var(--soft);
+  border-radius:.35rem;padding:.7rem;background:var(--paper)}
+.search input{flex:1 1 16rem;min-width:0}
+.search button{cursor:pointer;background:var(--tint)}
+.search output{color:var(--soft)}
+article:has(#library) td{overflow-wrap:anywhere;min-width:6rem}
+article:has(#library) td:first-child{width:50%}
+@media(max-width:590px){
+  article:has(#library) table,article:has(#library) tbody,article:has(#library) tr:not([hidden]),
+  article:has(#library) td{display:block}
+  article:has(#library) thead{display:none}
+  article:has(#library) td,article:has(#library) td:first-child{width:100%;padding:.25rem 0;border:0}
+  article:has(#library) td:first-child{margin-top:.8rem}
+  article:has(#library) td:nth-child(3){border-bottom:1px solid var(--line);padding-bottom:.8rem}
+}
+@media print{.search:not([hidden]){display:none}}
