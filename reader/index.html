@@ -99,19 +99,38 @@ article:has(#library) td:first-child{width:50%}
   article:has(#library) td:nth-child(3){border-bottom:1px solid var(--line);padding-bottom:.8rem}
 }
 @media print{.search:not([hidden]){display:none}}
+
+/* Syllabus tables */
+.weeks td,.weeks th,.routes td,.routes th{min-width:0}
+.weeks th:first-child{width:4.8rem}
+.weeks th:nth-child(2){width:34%}
+.weeks tr:last-child{background:var(--tint)}
+.weeks td:first-child{font:600 .9rem/1.6 system-ui,sans-serif;color:var(--teal)}
+.routes th:first-child{width:30%}
+.weeks a,.routes a{overflow-wrap:anywhere}
+@media screen and (max-width:640px){
+  .weeks,.routes,.weeks tbody,.routes tbody{display:block}
+  .weeks thead,.routes thead{position:absolute;clip-path:inset(50%);width:1px;height:1px;overflow:hidden}
+  .weeks tr,.routes tr{display:grid;padding:.75rem .4rem;gap:.3rem .5rem;border-top:1px solid var(--line)}
+  .weeks tr{grid-template-columns:3.1rem minmax(0,1fr)}
+  .weeks td,.routes td{display:block;padding:0;border:0;font-size:1rem}
+  .weeks td:nth-child(2){font-weight:600}
+  .weeks td:last-child{grid-column:2}
+  .routes td:not(:first-child)::before{content:attr(data-label) " · ";font:600 .79rem system-ui,sans-serif;color:var(--soft)}
+}
 </style>
 </head>
 <body>
 <div class="cover">
 <nav id="contents" aria-label="Contents">
 <div class="book">Memory &amp; Meaning</div>
-<div class="navpart"><a class="mainlink" href="#start">Start here</a></div><div class="navpart"><a class="mainlink" href="#research">Research programme</a><a href="#research-the-question">The question</a><a href="#research-what-counts-as-evidence">What counts as evidence</a><a href="#research-mathematical-model-and-testable-alternatives">Mathematical model and testable alternatives</a><a href="#research-evidence-ledger">Evidence ledger</a><a href="#research-study-0-build-a-benchmark-that-can-expose-failure">Study 0 · Build a benchmark that can expose failure</a><a href="#research-study-1-from-geometry-to-translation">Study 1 · From geometry to translation</a><a href="#research-study-2-retrieval-trajectories-and-causal-tests">Study 2 · Retrieval, trajectories and causal tests</a><a href="#research-study-3-translation-across-people-and-measurement-systems">Study 3 · Translation across people and measurement systems</a><a href="#research-study-4-does-coupled-state-change-what-can-be-translated">Study 4 · Does coupled state change what can be translated?</a><a href="#research-study-5-local-maps-topology-and-missing-distinctions">Study 5 · Local maps, topology and missing distinctions</a><a href="#research-inference-and-decisions">Inference and decisions</a><a href="#research-milestones-people-and-costs">Milestones, people and costs</a><a href="#research-reproducibility-contract">Reproducibility contract</a></div><div class="navpart"><a class="mainlink" href="#figures">Four experiments</a><a href="#figures-which-way-is-bank">Which way is “bank”?</a><a href="#figures-which-points-determine-the-convex-hull">Which points determine the convex hull?</a><a href="#figures-when-do-three-memories-leave-a-hole">When do three memories leave a hole?</a><a href="#figures-can-every-pair-agree">Can every pair agree?</a></div><div class="navpart"><a class="mainlink" href="#core">Weekly syllabus</a><a href="#core-bridge-arithmetic-to-coordinates">Bridge · Arithmetic to coordinates</a><a href="#core-term-1-signs-programmes-and-experiments">Signs, programmes and experiments</a><a href="#core-term-2-linear-algebra-and-representational-geometry">Linear algebra and representational geometry</a><a href="#core-term-3-change-learning-and-dynamical-systems">Change, learning and dynamical systems</a><a href="#core-term-4-probability-inference-and-predictive-models">Probability, inference and predictive models</a><a href="#core-term-5-neural-computation-memory-and-glia">Neural computation, memory and glia</a><a href="#core-term-6-language-models-and-cross-system-alignment">Language models and cross-system alignment</a><a href="#core-term-7-geometry-topology-and-dynamics">Geometry, topology and dynamics</a><a href="#core-choosing-a-specialist-route">Choosing a specialist route</a></div><div class="navpart"><a class="mainlink" href="#studios">Studios &amp; capstone</a><a href="#studios-a-meaning-in-context-and-human-recordings">A · Meaning in context and human recordings</a><a href="#studios-b-associative-computation-and-model-interventions">B · Associative computation and model interventions</a><a href="#studios-c-local-geometry-topology-and-transport">C · Local geometry, topology and transport</a><a href="#studios-d-neurons-synapses-and-astrocytic-state">D · Neurons, synapses and astrocytic state</a><a href="#studios-capstone-weeks-97-108">Capstone · Weeks 97–108</a></div><div class="navpart"><a class="mainlink" href="#labs">Practical guide</a><a href="#labs-run-your-first-lab">Run your first lab</a><a href="#labs-common-vocabulary">Common vocabulary</a><a href="#labs-lab-sequence">Lab sequence</a><a href="#labs-worked-examination-clinic">Worked examination clinic</a><a href="#labs-replication-briefs">Replication briefs</a><a href="#labs-copyable-research-forms">Copyable research forms</a></div><div class="navpart"><a class="mainlink" href="#library">Resource library</a><a href="#library-papers-and-thesis">Papers and thesis</a><a href="#library-courses">Courses</a><a href="#library-lectures-and-class-sessions">Lectures and class sessions</a><a href="#library-tutorials">Tutorials</a><a href="#library-books-and-readings">Books and readings</a><a href="#library-exercises">Exercises</a><a href="#library-data-models-and-code">Data, models and code</a><a href="#library-guides-and-documentation">Guides and documentation</a></div><div class="navpart"><a class="mainlink" href="#answers">Answer book</a></div>
+<div class="navpart"><a class="mainlink" href="#start">Start here</a></div><div class="navpart"><a class="mainlink" href="#syllabus">Syllabi and starting points</a><a href="#syllabus-starting-points">Starting points</a><a href="#syllabus-maths-placement">Maths placement</a><a href="#syllabus-later-entry">Later entry</a><a href="#syllabus-maths-bridge">Maths bridge</a><a href="#syllabus-studio-choices">Studio choices</a><a href="#syllabus-capstone-original-research">Capstone · Original research</a></div><div class="navpart"><a class="mainlink" href="#research">Research programme</a><a href="#research-the-question">The question</a><a href="#research-what-counts-as-evidence">What counts as evidence</a><a href="#research-mathematical-model-and-testable-alternatives">Mathematical model and testable alternatives</a><a href="#research-evidence-ledger">Evidence ledger</a><a href="#research-study-0-build-a-benchmark-that-can-expose-failure">Study 0 · Build a benchmark that can expose failure</a><a href="#research-study-1-from-geometry-to-translation">Study 1 · From geometry to translation</a><a href="#research-study-2-retrieval-trajectories-and-causal-tests">Study 2 · Retrieval, trajectories and causal tests</a><a href="#research-study-3-translation-across-people-and-measurement-systems">Study 3 · Translation across people and measurement systems</a><a href="#research-study-4-does-coupled-state-change-what-can-be-translated">Study 4 · Does coupled state change what can be translated?</a><a href="#research-study-5-local-maps-topology-and-missing-distinctions">Study 5 · Local maps, topology and missing distinctions</a><a href="#research-inference-and-decisions">Inference and decisions</a><a href="#research-milestones-people-and-costs">Milestones, people and costs</a><a href="#research-reproducibility-contract">Reproducibility contract</a></div><div class="navpart"><a class="mainlink" href="#figures">Four experiments</a><a href="#figures-which-way-is-bank">Which way is “bank”?</a><a href="#figures-which-points-determine-the-convex-hull">Which points determine the convex hull?</a><a href="#figures-when-do-three-memories-leave-a-hole">When do three memories leave a hole?</a><a href="#figures-can-every-pair-agree">Can every pair agree?</a></div><div class="navpart"><a class="mainlink" href="#core">Core lessons</a><a href="#core-bridge-arithmetic-to-coordinates">Bridge · Arithmetic to coordinates</a><a href="#core-term-1-signs-programmes-and-experiments">Signs, programmes and experiments</a><a href="#core-term-2-linear-algebra-and-representational-geometry">Linear algebra and representational geometry</a><a href="#core-term-3-change-learning-and-dynamical-systems">Change, learning and dynamical systems</a><a href="#core-term-4-probability-inference-and-predictive-models">Probability, inference and predictive models</a><a href="#core-term-5-neural-computation-memory-and-glia">Neural computation, memory and glia</a><a href="#core-term-6-language-models-and-cross-system-alignment">Language models and cross-system alignment</a><a href="#core-term-7-geometry-topology-and-dynamics">Geometry, topology and dynamics</a><a href="#core-choosing-a-specialist-route">Choosing a specialist route</a></div><div class="navpart"><a class="mainlink" href="#studios">Studios &amp; capstone</a><a href="#studios-a-meaning-in-context-and-human-recordings">A · Meaning in context and human recordings</a><a href="#studios-b-associative-computation-and-model-interventions">B · Associative computation and model interventions</a><a href="#studios-c-local-geometry-topology-and-transport">C · Local geometry, topology and transport</a><a href="#studios-d-neurons-synapses-and-astrocytic-state">D · Neurons, synapses and astrocytic state</a><a href="#studios-capstone-weeks-97-108">Capstone · Weeks 97–108</a></div><div class="navpart"><a class="mainlink" href="#labs">Practical guide</a><a href="#labs-run-your-first-lab">Run your first lab</a><a href="#labs-common-vocabulary">Common vocabulary</a><a href="#labs-lab-sequence">Lab sequence</a><a href="#labs-worked-examination-clinic">Worked examination clinic</a><a href="#labs-replication-briefs">Replication briefs</a><a href="#labs-copyable-research-forms">Copyable research forms</a></div><div class="navpart"><a class="mainlink" href="#library">Resource library</a><a href="#library-papers-and-thesis">Papers and thesis</a><a href="#library-courses">Courses</a><a href="#library-lectures-and-class-sessions">Lectures and class sessions</a><a href="#library-tutorials">Tutorials</a><a href="#library-books-and-readings">Books and readings</a><a href="#library-exercises">Exercises</a><a href="#library-data-models-and-code">Data, models and code</a><a href="#library-guides-and-documentation">Guides and documentation</a></div><div class="navpart"><a class="mainlink" href="#answers">Answer book</a></div>
 </nav>
-<main><article><h1 id="start">Memory and Meaning</h1><div class="feature"><a href="#research">Research questions</a><a href="#figures">Four experiments</a><a href="#core">Start the course</a><a href="#labs">Run a lab</a><a href="#library">Resource library</a></div>
+<main><article><h1 id="start">Memory and Meaning</h1><div class="feature"><a href="#syllabus">Syllabi and starting points</a><a href="#research">Research questions</a><a href="#figures">Four experiments</a><a href="#core">Core lessons</a><a href="#labs">Run a lab</a><a href="#library">Resource library</a></div>
 <h2 id="start-from-a-first-equation-to-an-original-research-contribution">From a first equation to an original research contribution</h2>
 <p><strong>Can a translation carry what a concept does from one nervous system or model to another?</strong> A rotation can preserve every dot product while placing each memory at unfamiliar coordinates. A speaker can choose the right word while drawing a different distinction from a listener. This course teaches how to tell those cases apart.</p>
 <p>This is a proposed research and teaching programme for independent study or a cohort. The schedule assumes no university mathematics, programming, neuroscience or formal linguistics. It is paced for a part-time learner. The courses linked throughout supply selected public lessons. The exercises, synthetic examples, pacing, thresholds and assessment system here are original course design choices.</p>
-<p><strong>Start today.</strong> Take the placement check below. If you need the bridge, start at P01. Otherwise start W01. Read the worked lesson before the first code session. The combined reader contains the full text, answer checks and reference results. Open the labs folder in the repository to run the examples.</p>
+<p><strong>Start today.</strong> Choose a <a href="#syllabus-starting-points">starting point by background</a> or take the placement check below. If you need the bridge, <a href="#syllabus-maths-placement">match your missed questions to a lesson</a>. Otherwise begin at W01. If you have prior experience, check the <a href="#syllabus-later-entry">requirements for later entry</a>. Read the worked lesson before your first code session.</p>
 <h2 id="start-a-route-through-the-course">A route through the course</h2>
 <div class="tablebox" tabindex="0"><table>
 <thead>
@@ -162,7 +181,7 @@ article:has(#library) td:first-child{width:50%}
 </tbody>
 </table></div>
 <p>The standard route has 108 teaching weeks, about 1,284–1,560 hours of work plus 48–64 hours if taking the bridge. Schedule three 12-week terms per year. Place at least two weeks of catch-up and assessment between terms. Divide remaining weeks between rest, peer review and resits. At six hours a week divide each teaching week into two or three calendar weeks. Budget more time when the school material is unfamiliar. Experience can shorten the path by demonstration. It takes longer to become an independent expert in all four tracks.</p>
-<p><strong>Where to read.</strong> The research programme is the destination. A beginner can read its opening question and evidence table, then return to the equations after W36. The weekly syllabus contains all compulsory lessons. The studio guide and capstone take over after W84. The practical guide contains the lab instructions, worked examples, replication briefs and reusable forms. The answer book contains the checkpoints and captured run outputs.</p>
+<p><strong>Where to read.</strong> The research programme is the destination. A beginner can read its opening question and evidence table, then return to the equations after W36. The <a href="#syllabus-later-entry">weekly tables</a> link to each lesson and lab. The studio guide and capstone take over after W84. The practical guide contains the lab instructions, worked examples, replication briefs and reusable forms. The answer book contains the checkpoints and captured run outputs.</p>
 <h2 id="start-placement-without-credentials">Placement without credentials</h2>
 <p>On paper, without a calculator on the first pass, do ten short tasks.</p>
 <ol>
@@ -177,12 +196,12 @@ article:has(#library) td:first-child{width:50%}
 <li>Solve x+y=5 and x−y=3.</li>
 <li>Give the coordinates of a quarter turn anticlockwise from (1,0).</li>
 </ol>
-<p><strong>Scoring.</strong> The key is in the answer book. Begin at W01 with at least 8 correct including questions 2–5 and 8. Patch individual gaps before W13. If you miss more, follow P01–P08, beginning at the earliest gap. Require 8/10 on P08. If whole numbers are uncomfortable, complete <a href="https://openstax.org/books/elementary-algebra-2e/pages/1-1-introduction-to-whole-numbers">OpenStax · 1.1 Introduction to Whole Numbers</a> and draw integer number lines before P01. Read one lesson twice if mathematical English is new. No calculus, code or symbolic logic is assumed at placement.</p>
+<p><strong>Scoring.</strong> Check your answers against the <a href="#answers-placement-key">placement key</a>. Begin at W01 with at least 8 correct including questions 2–5 and 8. Patch individual gaps before W13. If either condition is unmet, <a href="#syllabus-maths-placement">start at your earliest gap</a> and continue through P08. On P08, score at least 8/10 including rates and equations. If whole numbers are uncomfortable, complete <a href="https://openstax.org/books/elementary-algebra-2e/pages/1-1-introduction-to-whole-numbers">OpenStax · 1.1 Introduction to Whole Numbers</a> and draw integer number lines before P01. Read one lesson twice if mathematical English is new. No calculus, code or symbolic logic is assumed at placement.</p>
 <h2 id="start-how-a-week-works">How a week works</h2>
 <p>A typical 12-hour week has two hours of assigned reading or video, two of worked mathematics, two of unaided exercises, three of practical work, one of error correction, one of peer or delayed self-review and one of write-up. In later terms put extra time into replication. Each week, produce a calculation or annotated passage, one executable or inspectable artefact, and a 150-word account of the strongest justified conclusion and one rival explanation. Store each week's materials under its own week code.</p>
 <p><strong>Use the links selectively.</strong> MIT identifiers denote the term-specific OCW pages, CS50P links supply a lecture week and open problems, Neuromatch links provide guided tutorials, and EPFL and Dive into Deep Learning supply worked chapters. Use the indicated segment first. If several are listed, devote at most 90 minutes to the first and use the rest as references. A paper assignment means its named section, figure or methods paragraph. Use the abstract plus the named figure when publisher access is limited. Downloading a ZIP from MIT may lead first to an OCW download page. The written questions can be worked independently of MATLAB. For optional D2L or Neuromatch notebooks, follow their own environment setup separately. The local labs use only Python and NumPy.</p>
 <p><strong>Reading scientific work.</strong> On a first pass write down the question, unit and outcome. On a second pass trace one result to its inputs. On a third pass ask what else could cause it. Make one evidence card per assigned primary paper. Mark each sentence as an observation, inference, modelling assumption or proposed test. Record whether you read an abstract, figure, section or full text.</p>
-<h3>First lesson to teach or study</h3>
+<h3 id="start-first-lesson-to-teach-or-study">First lesson to teach or study</h3>
 <p><strong>0–15 minutes.</strong> Read “They walked down to the bank” without additional context. Write two plausible next actions. Add “to watch the ducks” and ask which action changes. An observable answer could be choosing between “watch the water” and “ask for a loan”. The action makes interpretation testable, although a stereotype can also guide the response.</p>
 <p><strong>15–35 minutes.</strong> Underline the signifier. Draw the scene, record a candidate concept, and circle what refers to a specific thing. Compare “the bank might open tomorrow” with “the bank is eroding”. List terms that could replace the target and terms that would alter the meaning. Explain what is learned from co-occurrence and what requires task knowledge.</p>
 <p><strong>35–60 minutes.</strong> Save the following as first.py. In Python, text inside quotes is a string. An equals sign binds a name to a value. A function such as print performs an operation on its arguments. Run the file, then change the context and the answer while leaving the target fixed.</p>
@@ -293,7 +312,7 @@ print(word, context, answer)
 <td>A reviewer can name the exact observation that would reject it</td>
 </tr>
 <tr>
-<td>W108</td>
+<td>C108</td>
 <td>Original bounded finding</td>
 <td>Clean replay, limitations and an independently inspectable result</td>
 </tr>
@@ -354,7 +373,1175 @@ print(word, context, answer)
 </tr>
 </tbody>
 </table></div>
-<p>This course trains entry into collaborative research. Full mathematical proof work, clinical inference, experimental physiology and advanced causal identification require additional specialist training.</p><p class="return"><a href="#contents">Contents ↑</a></p></article><article><h1 id="research">Research programme</h1>
+<p>This course trains entry into collaborative research. Full mathematical proof work, clinical inference, experimental physiology and advanced causal identification require additional specialist training.</p><p class="return"><a href="#contents">Contents ↑</a></p></article><article><h1 id="syllabus">Syllabi and starting points</h1>
+<p>The standard route takes <strong>108 teaching weeks</strong>. Complete 84 core weeks, choose <strong>one</strong> 12-week studio, then spend 12 weeks on original research. The optional maths bridge comes before week 1.</p>
+<p><a href="#syllabus-starting-points">Starting points</a> · <a href="#syllabus-maths-placement">Maths placement</a> · <a href="#syllabus-later-entry">Later entry</a> · <a href="#syllabus-term-1-language-python-and-experiments">Week 1</a> · <a href="#syllabus-studio-choices">Studio choices</a> · <a href="#syllabus-capstone-original-research">Capstone</a></p>
+<h2 id="syllabus-starting-points">Starting points</h2>
+<p>Choose the row that fits the work you can already do. A suggested start assumes you can demonstrate the earlier material. If you are unsure, take the <a href="#start-placement-without-credentials">ten-question check</a>.</p>
+<div class="tablebox" tabindex="0"><table class="routes">
+<thead>
+<tr>
+<th>Your background</th>
+<th>Suggested start</th>
+<th>First check or action</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td data-label="Your background">I’m rusty on fractions, graphs or equations.</td>
+<td data-label="Suggested start"><a href="#syllabus-maths-placement">Maths placement</a></td>
+<td data-label="First check or action">Use your first missed skill to choose P01–P07. Finish with P08.</td>
+</tr>
+<tr>
+<td data-label="Your background">I know school algebra but I’m new to coding or to linguistics.</td>
+<td data-label="Suggested start"><a href="#syllabus-term-1-language-python-and-experiments">W01 · Language and Python</a></td>
+<td data-label="First check or action">Try the <a href="#start-first-lesson-to-teach-or-study">worked first lesson</a> on the two senses of “bank”.</td>
+</tr>
+<tr>
+<td data-label="Your background">I write Python and can design and audit a language dataset.</td>
+<td data-label="Suggested start"><a href="#syllabus-term-2-linear-algebra-and-representational-geometry">W13 · Linear algebra</a></td>
+<td data-label="First check or action">Check <a href="#week-W12">W12</a> on a new word. Can you detect a bad record and overlap between training and test data?</td>
+</tr>
+<tr>
+<td data-label="Your background">I can fit linear maps but I’m new to dynamical systems.</td>
+<td data-label="Suggested start"><a href="#syllabus-term-3-calculus-and-dynamical-systems">W25 · Calculus</a></td>
+<td data-label="First check or action">Check <a href="#week-W24">W24</a>. Recover a rotation and show what a lost dimension destroys.</td>
+</tr>
+<tr>
+<td data-label="Your background">I have a maths or physics background and need experimental statistics.</td>
+<td data-label="Suggested start"><a href="#syllabus-term-4-probability-inference-and-predictive-models">W37 · Probability</a></td>
+<td data-label="First check or action">Check <a href="#week-W36">W36</a>. Can you distinguish an unstable system from an oversized time step?</td>
+</tr>
+<tr>
+<td data-label="Your background">I work in data science or machine learning and want to understand neural memory.</td>
+<td data-label="Suggested start"><a href="#syllabus-term-5-neural-computation-memory-and-glia">W49 · Neural computation</a></td>
+<td data-label="First check or action">Check <a href="#week-W48">W48</a>. Design a grouped holdout and quantify uncertainty.</td>
+</tr>
+<tr>
+<td data-label="Your background">I know computational neuroscience and inference but I’m new to language models.</td>
+<td data-label="Suggested start"><a href="#syllabus-term-6-language-models-and-cross-system-alignment">W61 · Language models</a></td>
+<td data-label="First check or action">Check <a href="#week-W60">W60</a>. Separate a retrieval calculation from a claim about behaviour.</td>
+</tr>
+<tr>
+<td data-label="Your background">I can test whether a translated state changes a model’s decisions.</td>
+<td data-label="Suggested start"><a href="#syllabus-term-7-geometry-topology-and-dynamics">W73 · Geometry and topology</a></td>
+<td data-label="First check or action">Check <a href="#week-W72">W72</a>. Show where geometric agreement fails to predict a decision.</td>
+</tr>
+<tr>
+<td data-label="Your background">I can defend a comparison of alignment methods.</td>
+<td data-label="Suggested start"><a href="#syllabus-studio-choices">Week 85 · Choose a studio</a></td>
+<td data-label="First check or action">Complete <a href="#week-W84">W84</a> and check the prerequisites for A, B, C or D.</td>
+</tr>
+<tr>
+<td data-label="Your background">I’ve defended a studio replication and have an approved question.</td>
+<td data-label="Suggested start"><a href="#syllabus-capstone-original-research">C97 · Capstone</a></td>
+<td data-label="First check or action">Identify an independently measurable outcome and what would change your conclusion.</td>
+</tr>
+</tbody>
+</table></div>
+<h3 id="syllabus-examples-for-linguists-programmers-and-neuroscientists">Examples for linguists, programmers and neuroscientists</h3>
+<ul>
+<li><strong>A linguist new to programming</strong> can start with the <a href="#start-first-lesson-to-teach-or-study">worked first lesson</a>, then pair the W01–W06 language tasks with the linked Python exercises. At <a href="#week-W08">W08</a>, check your progress by detecting a duplicate record in a file.</li>
+<li><strong>A programmer new to linguistics</strong> can start at <a href="#week-W01">W01</a>, concentrate on the contrasts in <a href="#week-W02">W02</a>–<a href="#week-W06">W06</a> and use their own code to demonstrate the skills in <a href="#week-W07">W07</a> and <a href="#week-W08">W08</a>. The first term ends with a new word and an audited dataset at <a href="#week-W12">W12</a>.</li>
+<li><strong>A neuroscientist new to language models</strong> can aim for <a href="#week-W61">W61</a>. If trials and participants still get mixed up in the <a href="#week-W48">W48</a> assessment, work through <a href="#week-W44">W44</a>–<a href="#week-W48">W48</a> before checking <a href="#week-W60">W60</a>. After Term 7, consider Studio A for recordings or D for coupled memory.</li>
+</ul>
+<h2 id="syllabus-maths-placement">Maths placement</h2>
+<p>Take the <a href="#start-placement-without-credentials">ten-question check</a> without a calculator and compare with the <a href="#answers-placement-key">placement key</a>. Score <strong>8/10 or higher, including questions 2, 3, 4, 5 and 8</strong>, to begin <a href="#week-W01">W01</a>. Review any remaining gaps before <a href="#week-W13">W13</a>.</p>
+<p>Otherwise, begin at the earliest relevant bridge lesson below and continue through <a href="#week-P08">P08</a>. For example, if you score 9/10 but miss question 8, start at <a href="#week-P06">P06</a>.</p>
+<div class="tablebox" tabindex="0"><table class="routes">
+<thead>
+<tr>
+<th>Missed question</th>
+<th>Skill to practise</th>
+<th>First lesson</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td data-label="Missed question">1</td>
+<td data-label="Skill to practise">Signed numbers and arithmetic order</td>
+<td data-label="First lesson"><a href="#week-P01">P01</a></td>
+</tr>
+<tr>
+<td data-label="Missed question">2 or 3</td>
+<td data-label="Skill to practise">Fractions, rates and percentages</td>
+<td data-label="First lesson"><a href="#week-P02">P02</a></td>
+</tr>
+<tr>
+<td data-label="Missed question">4</td>
+<td data-label="Skill to practise">Equations</td>
+<td data-label="First lesson"><a href="#week-P03">P03</a></td>
+</tr>
+<tr>
+<td data-label="Missed question">5 or 6</td>
+<td data-label="Skill to practise">Functions and slope</td>
+<td data-label="First lesson"><a href="#week-P04">P04</a></td>
+</tr>
+<tr>
+<td data-label="Missed question">7 or 9</td>
+<td data-label="Skill to practise">Distance and simultaneous equations</td>
+<td data-label="First lesson"><a href="#week-P05">P05</a></td>
+</tr>
+<tr>
+<td data-label="Missed question">8</td>
+<td data-label="Skill to practise">Exponents and logarithms</td>
+<td data-label="First lesson"><a href="#week-P06">P06</a></td>
+</tr>
+<tr>
+<td data-label="Missed question">10</td>
+<td data-label="Skill to practise">Angles and rotations</td>
+<td data-label="First lesson"><a href="#week-P07">P07</a></td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="syllabus-later-entry">Later entry</h2>
+<p>For each core term you plan to skip, pass its final assessment on a <strong>fresh example</strong>. Work through these checks in order. Use the <a href="#start-mastery-and-assessment">mastery criteria</a> to check the work. If a task exposes a gap, study that part of the term, then retry with a new example. The last column gives the teaching time left from that point, before breaks or review.</p>
+<div class="tablebox" tabindex="0"><table class="routes">
+<thead>
+<tr>
+<th>Begin at</th>
+<th>Evidence from earlier terms</th>
+<th>Weeks left</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td data-label="Begin at"><a href="#syllabus-term-1-language-python-and-experiments">Term 1 · W01</a></td>
+<td data-label="Evidence from earlier terms">Placement check or <a href="#week-P08">P08</a></td>
+<td data-label="Weeks left">108</td>
+</tr>
+<tr>
+<td data-label="Begin at"><a href="#syllabus-term-2-linear-algebra-and-representational-geometry">Term 2 · W13</a></td>
+<td data-label="Evidence from earlier terms"><a href="#week-W12">W12</a></td>
+<td data-label="Weeks left">96</td>
+</tr>
+<tr>
+<td data-label="Begin at"><a href="#syllabus-term-3-calculus-and-dynamical-systems">Term 3 · W25</a></td>
+<td data-label="Evidence from earlier terms"><a href="#week-W12">W12</a> and <a href="#week-W24">W24</a></td>
+<td data-label="Weeks left">84</td>
+</tr>
+<tr>
+<td data-label="Begin at"><a href="#syllabus-term-4-probability-inference-and-predictive-models">Term 4 · W37</a></td>
+<td data-label="Evidence from earlier terms">Terms 1–3 through <a href="#week-W36">W36</a></td>
+<td data-label="Weeks left">72</td>
+</tr>
+<tr>
+<td data-label="Begin at"><a href="#syllabus-term-5-neural-computation-memory-and-glia">Term 5 · W49</a></td>
+<td data-label="Evidence from earlier terms">Terms 1–4 through <a href="#week-W48">W48</a></td>
+<td data-label="Weeks left">60</td>
+</tr>
+<tr>
+<td data-label="Begin at"><a href="#syllabus-term-6-language-models-and-cross-system-alignment">Term 6 · W61</a></td>
+<td data-label="Evidence from earlier terms">Terms 1–5 through <a href="#week-W60">W60</a></td>
+<td data-label="Weeks left">48</td>
+</tr>
+<tr>
+<td data-label="Begin at"><a href="#syllabus-term-7-geometry-topology-and-dynamics">Term 7 · W73</a></td>
+<td data-label="Evidence from earlier terms">Terms 1–6 through <a href="#week-W72">W72</a></td>
+<td data-label="Weeks left">36</td>
+</tr>
+<tr>
+<td data-label="Begin at"><a href="#syllabus-studio-choices">Term 8 · One studio</a></td>
+<td data-label="Evidence from earlier terms">Terms 1–7 through <a href="#week-W84">W84</a> and the studio prerequisites</td>
+<td data-label="Weeks left">24</td>
+</tr>
+<tr>
+<td data-label="Begin at"><a href="#syllabus-capstone-original-research">Term 9 · C97</a></td>
+<td data-label="Evidence from earlier terms">Studio defence and an approved question with an independent outcome</td>
+<td data-label="Weeks left">12</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>Using the tables.</strong> Select a lesson title to open its readings, lectures and full exercise. A lab link goes to the instructions and worked example. Use the <a href="#answers">answer book</a> after trying the work. See <a href="#start-how-a-week-works">how a week works</a> for the weekly portfolio.</p>
+<h2 id="syllabus-maths-bridge">Maths bridge</h2>
+<p><strong>Before week 1 · 6–8 hours per week</strong> · <a href="#core-bridge-arithmetic-to-coordinates">Full brief</a></p>
+<p>Practise the maths needed for the first experiments. If you take the bridge, score at least 8/10 on P08, including rates and equations, before starting Term 1.</p>
+<div class="tablebox" tabindex="0"><table class="weeks">
+<thead>
+<tr>
+<th>Week</th>
+<th>Lesson</th>
+<th>What you’ll do</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td data-label="Week">P01</td>
+<td data-label="Lesson"><a href="#week-P01">Quantities and signs</a></td>
+<td data-label="What you’ll do">Mark signed quantities on a number line and evaluate three expressions.</td>
+</tr>
+<tr>
+<td data-label="Week">P02</td>
+<td data-label="Lesson"><a href="#week-P02">Fractions, rates and percentages</a></td>
+<td data-label="What you’ll do">Compare pooled and average success rates on a bar chart.</td>
+</tr>
+<tr>
+<td data-label="Week">P03</td>
+<td data-label="Lesson"><a href="#week-P03">Equations and inequalities</a></td>
+<td data-label="What you’ll do">Solve an equation, an inequality and a budget problem.</td>
+</tr>
+<tr>
+<td data-label="Week">P04</td>
+<td data-label="Lesson"><a href="#week-P04">Functions and graphs</a></td>
+<td data-label="What you’ll do">Plot a line and find its slope, intercept and inverse.</td>
+</tr>
+<tr>
+<td data-label="Week">P05</td>
+<td data-label="Lesson"><a href="#week-P05">Systems, squares and roots</a></td>
+<td data-label="What you’ll do">Solve two equations and measure the distance between two points.</td>
+</tr>
+<tr>
+<td data-label="Week">P06</td>
+<td data-label="Lesson"><a href="#week-P06">Powers, logs and scale</a></td>
+<td data-label="What you’ll do">Tabulate repeated halving and read a logarithmic scale.</td>
+</tr>
+<tr>
+<td data-label="Week">P07</td>
+<td data-label="Lesson"><a href="#week-P07">Angles and coordinates</a></td>
+<td data-label="What you’ll do">Rotate a point and check whether its length changes.</td>
+</tr>
+<tr>
+<td data-label="Week"><strong>P08</strong></td>
+<td data-label="Lesson"><a href="#week-P08">Bridge examination</a></td>
+<td data-label="What you’ll do">Complete the ten bridge problems, including rates and equations.</td>
+</tr>
+</tbody>
+</table></div>
+<p>Next · <a href="#syllabus-term-1-language-python-and-experiments">Term 1</a> · <a href="#syllabus-starting-points">Starting points</a></p>
+<h2 id="syllabus-term-1-language-python-and-experiments">Term 1 · Language, Python and experiments</h2>
+<p><strong>Weeks 1–12 · 10–12 hours per week</strong> · <a href="#core-term-1-signs-programmes-and-experiments">Full brief</a></p>
+<p>Turn a difference in meaning into a labelled example. Build a Python program that checks the data before you draw conclusions.</p>
+<div class="tablebox" tabindex="0"><table class="weeks">
+<thead>
+<tr>
+<th>Week</th>
+<th>Lesson</th>
+<th>What you’ll do</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td data-label="Week">W01</td>
+<td data-label="Lesson"><a href="#week-W01">Form, concept and referent</a></td>
+<td data-label="What you’ll do">Label two senses of “bank” and print an uncertain case in Python.</td>
+</tr>
+<tr>
+<td data-label="Week">W02</td>
+<td data-label="Lesson"><a href="#week-W02">Relational value and decisions</a></td>
+<td data-label="What you’ll do">Classify an animal or food from context and handle conflicting cues.</td>
+</tr>
+<tr>
+<td data-label="Week">W03</td>
+<td data-label="Lesson"><a href="#week-W03">Morphology and counting</a></td>
+<td data-label="What you’ll do">Count word forms and lemmas separately.</td>
+</tr>
+<tr>
+<td data-label="Week">W04</td>
+<td data-label="Lesson"><a href="#week-W04">Syntax, order and meaning</a></td>
+<td data-label="What you’ll do">Find two sentences with the same tokens but different implications.</td>
+</tr>
+<tr>
+<td data-label="Week">W05</td>
+<td data-label="Lesson"><a href="#week-W05">Substitution and context</a></td>
+<td data-label="What you’ll do">Tabulate substitutions and test entailment in both directions.</td>
+</tr>
+<tr>
+<td data-label="Week">W06</td>
+<td data-label="Lesson"><a href="#week-W06">Community and measurement</a></td>
+<td data-label="What you’ll do">Write four contrast pairs and check whether a second reading agrees.</td>
+</tr>
+<tr>
+<td data-label="Week">W07</td>
+<td data-label="Lesson"><a href="#week-W07">Functions, libraries and tests</a></td>
+<td data-label="What you’ll do">Test a token overlap function, including empty inputs. <a href="#lab-01">Lab 01</a></td>
+</tr>
+<tr>
+<td data-label="Week">W08</td>
+<td data-label="Lesson"><a href="#week-W08">Files and reproducible changes</a></td>
+<td data-label="What you’ll do">Read the pilot file and show that your check rejects a duplicate ID. <a href="#lab-00">Lab 00</a></td>
+</tr>
+<tr>
+<td data-label="Week">W09</td>
+<td data-label="Lesson"><a href="#week-W09">Evidence and counterexamples</a></td>
+<td data-label="What you’ll do">Refute a claim about word identity and draw a possible confound.</td>
+</tr>
+<tr>
+<td data-label="Week">W10</td>
+<td data-label="Lesson"><a href="#week-W10">Groups and leakage</a></td>
+<td data-label="What you’ll do">Compare two data splits and test for shared lemmas. <a href="#lab-00">Lab 00</a></td>
+</tr>
+<tr>
+<td data-label="Week">W11</td>
+<td data-label="Lesson"><a href="#week-W11">First baseline on real data</a></td>
+<td data-label="What you’ll do">Run the lexical baseline and identify five possible shortcuts. <a href="#lab-02">Lab 02</a></td>
+</tr>
+<tr>
+<td data-label="Week"><strong>W12</strong></td>
+<td data-label="Lesson"><a href="#week-W12">Transfer assessment 1</a></td>
+<td data-label="What you’ll do">Audit 12 new records with a codebook, four checks and a split policy.</td>
+</tr>
+</tbody>
+</table></div>
+<p>Next · <a href="#syllabus-term-2-linear-algebra-and-representational-geometry">Term 2</a> · <a href="#syllabus-starting-points">Starting points</a></p>
+<h2 id="syllabus-term-2-linear-algebra-and-representational-geometry">Term 2 · Linear algebra and representational geometry</h2>
+<p><strong>Weeks 13–24 · 10–12 hours per week</strong> · <a href="#core-term-2-linear-algebra-and-representational-geometry">Full brief</a></p>
+<p>Represent observations as vectors. Learn a transformation and identify information that no inverse can recover.</p>
+<div class="tablebox" tabindex="0"><table class="weeks">
+<thead>
+<tr>
+<th>Week</th>
+<th>Lesson</th>
+<th>What you’ll do</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td data-label="Week">W13</td>
+<td data-label="Lesson"><a href="#week-W13">Vectors as observations</a></td>
+<td data-label="What you’ll do">Arrange observations in an array and compute a displacement.</td>
+</tr>
+<tr>
+<td data-label="Week">W14</td>
+<td data-label="Lesson"><a href="#week-W14">Angles and similarity</a></td>
+<td data-label="What you’ll do">Compare dot product and cosine after rescaling a vector. <a href="#lab-01">Lab 01</a></td>
+</tr>
+<tr>
+<td data-label="Week">W15</td>
+<td data-label="Lesson"><a href="#week-W15">Linear maps and composition</a></td>
+<td data-label="What you’ll do">Apply a rotation and a stretch in both orders.</td>
+</tr>
+<tr>
+<td data-label="Week">W16</td>
+<td data-label="Lesson"><a href="#week-W16">Rank and information loss</a></td>
+<td data-label="What you’ll do">Find different inputs with the same output and an unreachable target.</td>
+</tr>
+<tr>
+<td data-label="Week">W17</td>
+<td data-label="Lesson"><a href="#week-W17">Basis and latent dimension</a></td>
+<td data-label="What you’ll do">Change basis, reconstruct the point and explain the alignment assumption.</td>
+</tr>
+<tr>
+<td data-label="Week">W18</td>
+<td data-label="Lesson"><a href="#week-W18">Projections and residuals</a></td>
+<td data-label="What you’ll do">Project a point and check that the residual is perpendicular.</td>
+</tr>
+<tr>
+<td data-label="Week">W19</td>
+<td data-label="Lesson"><a href="#week-W19">Orthogonal transformations</a></td>
+<td data-label="What you’ll do">Prove dot product preservation and test which maps change neighbours.</td>
+</tr>
+<tr>
+<td data-label="Week">W20</td>
+<td data-label="Lesson"><a href="#week-W20">Eigenvectors and iteration</a></td>
+<td data-label="What you’ll do">Trace growing and shrinking directions under repeated multiplication.</td>
+</tr>
+<tr>
+<td data-label="Week">W21</td>
+<td data-label="Lesson"><a href="#week-W21">Singular values and PCA</a></td>
+<td data-label="What you’ll do">Recover a principal axis and the fraction of variance it explains.</td>
+</tr>
+<tr>
+<td data-label="Week">W22</td>
+<td data-label="Lesson"><a href="#week-W22">Geometry without coordinates</a></td>
+<td data-label="What you’ll do">Compare distance matrices under rotation and relabelling.</td>
+</tr>
+<tr>
+<td data-label="Week">W23</td>
+<td data-label="Lesson"><a href="#week-W23">Fitting a translation</a></td>
+<td data-label="What you’ll do">Fit a map on paired anchors and compare it with shuffled pairings. <a href="#lab-03">Lab 03</a></td>
+</tr>
+<tr>
+<td data-label="Week"><strong>W24</strong></td>
+<td data-label="Lesson"><a href="#week-W24">Transfer assessment 2</a></td>
+<td data-label="What you’ll do">Recover a 3D rotation on held-out points and exhibit information loss.</td>
+</tr>
+</tbody>
+</table></div>
+<p>Next · <a href="#syllabus-term-3-calculus-and-dynamical-systems">Term 3</a> · <a href="#syllabus-starting-points">Starting points</a></p>
+<h2 id="syllabus-term-3-calculus-and-dynamical-systems">Term 3 · Calculus and dynamical systems</h2>
+<p><strong>Weeks 25–36 · 10–12 hours per week</strong> · <a href="#core-term-3-change-learning-and-dynamical-systems">Full brief</a></p>
+<p>Follow a model as its state changes. Distinguish genuine instability from a numerical error.</p>
+<div class="tablebox" tabindex="0"><table class="weeks">
+<thead>
+<tr>
+<th>Week</th>
+<th>Lesson</th>
+<th>What you’ll do</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td data-label="Week">W25</td>
+<td data-label="Lesson"><a href="#week-W25">Limits and slope</a></td>
+<td data-label="What you’ll do">Estimate a derivative using three step sizes.</td>
+</tr>
+<tr>
+<td data-label="Week">W26</td>
+<td data-label="Lesson"><a href="#week-W26">Rules of change</a></td>
+<td data-label="What you’ll do">Check the chain rule against a numerical derivative.</td>
+</tr>
+<tr>
+<td data-label="Week">W27</td>
+<td data-label="Lesson"><a href="#week-W27">Exponential response</a></td>
+<td data-label="What you’ll do">Derive the sigmoid slope and explain saturation.</td>
+</tr>
+<tr>
+<td data-label="Week">W28</td>
+<td data-label="Lesson"><a href="#week-W28">Integration and observation</a></td>
+<td data-label="What you’ll do">Estimate area two ways and explain what time averaging hides.</td>
+</tr>
+<tr>
+<td data-label="Week">W29</td>
+<td data-label="Lesson"><a href="#week-W29">Partial derivatives</a></td>
+<td data-label="What you’ll do">Take a gradient step and recompute the loss.</td>
+</tr>
+<tr>
+<td data-label="Week">W30</td>
+<td data-label="Lesson"><a href="#week-W30">Composition and curvature</a></td>
+<td data-label="What you’ll do">Derive the gradient, curvature and minimiser of a squared loss.</td>
+</tr>
+<tr>
+<td data-label="Week">W31</td>
+<td data-label="Lesson"><a href="#week-W31">Convexity and stability of softmax</a></td>
+<td data-label="What you’ll do">Find mixture weights and prove why shifting logits preserves softmax.</td>
+</tr>
+<tr>
+<td data-label="Week">W32</td>
+<td data-label="Lesson"><a href="#week-W32">Continuous dynamics</a></td>
+<td data-label="What you’ll do">Compare continuous decay with two numerical step sizes. <a href="#lab-04">Lab 04</a></td>
+</tr>
+<tr>
+<td data-label="Week">W33</td>
+<td data-label="Lesson"><a href="#week-W33">Fixed points and phase lines</a></td>
+<td data-label="What you’ll do">Track the distance to a fixed point under two updates.</td>
+</tr>
+<tr>
+<td data-label="Week">W34</td>
+<td data-label="Lesson"><a href="#week-W34">Phase portraits</a></td>
+<td data-label="What you’ll do">Sketch a saddle and relate the trajectories to eigenvalues.</td>
+</tr>
+<tr>
+<td data-label="Week">W35</td>
+<td data-label="Lesson"><a href="#week-W35">Nonlinear attractors</a></td>
+<td data-label="What you’ll do">Vary feedback gain and test stability near zero. <a href="#lab-04">Lab 04</a></td>
+</tr>
+<tr>
+<td data-label="Week"><strong>W36</strong></td>
+<td data-label="Lesson"><a href="#week-W36">Transfer assessment 3</a></td>
+<td data-label="What you’ll do">Distinguish decay, cycling and attraction with a step-size check.</td>
+</tr>
+</tbody>
+</table></div>
+<p>Next · <a href="#syllabus-term-4-probability-inference-and-predictive-models">Term 4</a> · <a href="#syllabus-starting-points">Starting points</a></p>
+<h2 id="syllabus-term-4-probability-inference-and-predictive-models">Term 4 · Probability, inference and predictive models</h2>
+<p><strong>Weeks 37–48 · 12–15 hours per week</strong> · <a href="#core-term-4-probability-inference-and-predictive-models">Full brief</a></p>
+<p>Decide what counts as an independent observation. Estimate performance on new groups without using test results to tune the model.</p>
+<div class="tablebox" tabindex="0"><table class="weeks">
+<thead>
+<tr>
+<th>Week</th>
+<th>Lesson</th>
+<th>What you’ll do</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td data-label="Week">W37</td>
+<td data-label="Lesson"><a href="#week-W37">Events and base rates</a></td>
+<td data-label="What you’ll do">Score a majority classifier with accuracy and both class recalls.</td>
+</tr>
+<tr>
+<td data-label="Week">W38</td>
+<td data-label="Lesson"><a href="#week-W38">Conditional probability</a></td>
+<td data-label="What you’ll do">Compute the probability of a true case after a positive result.</td>
+</tr>
+<tr>
+<td data-label="Week">W39</td>
+<td data-label="Lesson"><a href="#week-W39">Random variables and risk</a></td>
+<td data-label="What you’ll do">Calculate expected cost and variance under asymmetric errors.</td>
+</tr>
+<tr>
+<td data-label="Week">W40</td>
+<td data-label="Lesson"><a href="#week-W40">Sampling distributions</a></td>
+<td data-label="What you’ll do">Simulate sample proportions with independent and duplicated trials.</td>
+</tr>
+<tr>
+<td data-label="Week">W41</td>
+<td data-label="Lesson"><a href="#week-W41">Covariance, correlation and confounding</a></td>
+<td data-label="What you’ll do">Compare correlation with prediction error and draw a common cause.</td>
+</tr>
+<tr>
+<td data-label="Week">W42</td>
+<td data-label="Lesson"><a href="#week-W42">Likelihood and Bayesian updating</a></td>
+<td data-label="What you’ll do">Compare a likelihood estimate with a Bayesian estimate.</td>
+</tr>
+<tr>
+<td data-label="Week">W43</td>
+<td data-label="Lesson"><a href="#week-W43">Tests and randomisation</a></td>
+<td data-label="What you’ll do">Enumerate sign changes and justify a paired test. <a href="#lab-05">Lab 05</a></td>
+</tr>
+<tr>
+<td data-label="Week">W44</td>
+<td data-label="Lesson"><a href="#week-W44">Uncertainty with clusters</a></td>
+<td data-label="What you’ll do">Compare resampling trials with resampling people. <a href="#lab-05">Lab 05</a></td>
+</tr>
+<tr>
+<td data-label="Week">W45</td>
+<td data-label="Lesson"><a href="#week-W45">Regression and regularisation</a></td>
+<td data-label="What you’ll do">Fit ridge slopes at three penalty strengths.</td>
+</tr>
+<tr>
+<td data-label="Week">W46</td>
+<td data-label="Lesson"><a href="#week-W46">Classification and calibration</a></td>
+<td data-label="What you’ll do">Compare log loss before and after changing one label.</td>
+</tr>
+<tr>
+<td data-label="Week">W47</td>
+<td data-label="Lesson"><a href="#week-W47">Model selection without leakage</a></td>
+<td data-label="What you’ll do">Design nested validation folds that keep participants separate.</td>
+</tr>
+<tr>
+<td data-label="Week"><strong>W48</strong></td>
+<td data-label="Lesson"><a href="#week-W48">Transfer assessment 4</a></td>
+<td data-label="What you’ll do">Write a comparison protocol and implement a grouped bootstrap.</td>
+</tr>
+</tbody>
+</table></div>
+<p>Next · <a href="#syllabus-term-5-neural-computation-memory-and-glia">Term 5</a> · <a href="#syllabus-starting-points">Starting points</a></p>
+<h2 id="syllabus-term-5-neural-computation-memory-and-glia">Term 5 · Neural computation, memory and glia</h2>
+<p><strong>Weeks 49–60 · 12–15 hours per week</strong> · <a href="#core-term-5-neural-computation-memory-and-glia">Full brief</a></p>
+<p>Connect neural measurements to retrieval models. Track the evidence for each claim about memory.</p>
+<div class="tablebox" tabindex="0"><table class="weeks">
+<thead>
+<tr>
+<th>Week</th>
+<th>Lesson</th>
+<th>What you’ll do</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td data-label="Week">W49</td>
+<td data-label="Lesson"><a href="#week-W49">What a neural recording measures</a></td>
+<td data-label="What you’ll do">Trace what each measurement retains from a neural signal.</td>
+</tr>
+<tr>
+<td data-label="Week">W50</td>
+<td data-label="Lesson"><a href="#week-W50">Integration and threshold</a></td>
+<td data-label="What you’ll do">Update a model neuron until threshold and specify its reset.</td>
+</tr>
+<tr>
+<td data-label="Week">W51</td>
+<td data-label="Lesson"><a href="#week-W51">Synapses and plasticity</a></td>
+<td data-label="What you’ll do">Compute a synaptic trace and distinguish current from efficacy.</td>
+</tr>
+<tr>
+<td data-label="Week">W52</td>
+<td data-label="Lesson"><a href="#week-W52">Population codes and time</a></td>
+<td data-label="What you’ll do">Construct two spike trains with the same rate but different timing.</td>
+</tr>
+<tr>
+<td data-label="Week">W53</td>
+<td data-label="Lesson"><a href="#week-W53">Recurrent computation</a></td>
+<td data-label="What you’ll do">Vary recurrent gain and track how long an input persists.</td>
+</tr>
+<tr>
+<td data-label="Week">W54</td>
+<td data-label="Lesson"><a href="#week-W54">Classical associative memory</a></td>
+<td data-label="What you’ll do">Repair a corrupted bit and compare the two energies.</td>
+</tr>
+<tr>
+<td data-label="Week">W55</td>
+<td data-label="Lesson"><a href="#week-W55">Frustration and phases</a></td>
+<td data-label="What you’ll do">Enumerate eight spin states and count frustrated connections. <a href="#lab-06">Lab 06</a></td>
+</tr>
+<tr>
+<td data-label="Week">W56</td>
+<td data-label="Lesson"><a href="#week-W56">Dense memories and the convex hull</a></td>
+<td data-label="What you’ll do">Compare overlap powers and draw the hull of three memories.</td>
+</tr>
+<tr>
+<td data-label="Week">W57</td>
+<td data-label="Lesson"><a href="#week-W57">Modern Hopfield update</a></td>
+<td data-label="What you’ll do">Derive retrieval for two memories and test rotation versus stretch. <a href="#lab-07">Lab 07</a></td>
+</tr>
+<tr>
+<td data-label="Week">W58</td>
+<td data-label="Lesson"><a href="#week-W58">Coupled state and partial observation</a></td>
+<td data-label="What you’ll do">Compare storage costs and the information in a trace versus history. <a href="#lab-08">Lab 08</a></td>
+</tr>
+<tr>
+<td data-label="Week">W59</td>
+<td data-label="Lesson"><a href="#week-W59">What the mouse studies support</a></td>
+<td data-label="What you’ll do">Compare two mouse studies by intervention, timing and claim.</td>
+</tr>
+<tr>
+<td data-label="Week"><strong>W60</strong></td>
+<td data-label="Lesson"><a href="#week-W60">Transfer assessment 5</a></td>
+<td data-label="What you’ll do">Test a model invariant and separate computational, animal and human claims.</td>
+</tr>
+</tbody>
+</table></div>
+<p>Next · <a href="#syllabus-term-6-language-models-and-cross-system-alignment">Term 6</a> · <a href="#syllabus-starting-points">Starting points</a></p>
+<h2 id="syllabus-term-6-language-models-and-cross-system-alignment">Term 6 · Language models and cross-system alignment</h2>
+<p><strong>Weeks 61–72 · 12–15 hours per week</strong> · <a href="#core-term-6-language-models-and-cross-system-alignment">Full brief</a></p>
+<p>Translate a representation between systems. Test what a recipient can do with the translated state.</p>
+<div class="tablebox" tabindex="0"><table class="weeks">
+<thead>
+<tr>
+<th>Week</th>
+<th>Lesson</th>
+<th>What you’ll do</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td data-label="Week">W61</td>
+<td data-label="Lesson"><a href="#week-W61">Optimisation and a learned unit</a></td>
+<td data-label="What you’ll do">Compute a binary loss gradient and update one weight.</td>
+</tr>
+<tr>
+<td data-label="Week">W62</td>
+<td data-label="Lesson"><a href="#week-W62">Generalisation and embeddings</a></td>
+<td data-label="What you’ll do">Trace a word from characters through tokens to a contextual vector.</td>
+</tr>
+<tr>
+<td data-label="Week">W63</td>
+<td data-label="Lesson"><a href="#week-W63">Attention by hand</a></td>
+<td data-label="What you’ll do">Compute attention weights and repeat with a masked position.</td>
+</tr>
+<tr>
+<td data-label="Week">W64</td>
+<td data-label="Lesson"><a href="#week-W64">Context and readout location</a></td>
+<td data-label="What you’ll do">Trace which context a causal model can use at the target word.</td>
+</tr>
+<tr>
+<td data-label="Week">W65</td>
+<td data-label="Lesson"><a href="#week-W65">Extraction protocol</a></td>
+<td data-label="What you’ll do">Specify a feature extraction protocol and test padding exclusion.</td>
+</tr>
+<tr>
+<td data-label="Week">W66</td>
+<td data-label="Lesson"><a href="#week-W66">Similarity and invariance</a></td>
+<td data-label="What you’ll do">Compare two distance matrices against a permutation baseline. <a href="#lab-03">Lab 03</a></td>
+</tr>
+<tr>
+<td data-label="Week">W67</td>
+<td data-label="Lesson"><a href="#week-W67">Shared subspaces across brains</a></td>
+<td data-label="What you’ll do">Design a cross-person alignment with separate calibration data.</td>
+</tr>
+<tr>
+<td data-label="Week">W68</td>
+<td data-label="Lesson"><a href="#week-W68">Relative representations</a></td>
+<td data-label="What you’ll do">Rotate shared anchors and test what duplicate anchors conceal. <a href="#lab-01">Lab 01</a></td>
+</tr>
+<tr>
+<td data-label="Week">W69</td>
+<td data-label="Lesson"><a href="#week-W69">Frozen model transfer</a></td>
+<td data-label="What you’ll do">Compare native, translated and shuffled states with a fixed readout. <a href="#lab-10">Lab 10</a></td>
+</tr>
+<tr>
+<td data-label="Week">W70</td>
+<td data-label="Lesson"><a href="#week-W70">Interventions and causal abstraction</a></td>
+<td data-label="What you’ll do">Compare a targeted edit with an equally large orthogonal edit. <a href="#lab-10">Lab 10</a></td>
+</tr>
+<tr>
+<td data-label="Week">W71</td>
+<td data-label="Lesson"><a href="#week-W71">Language in brains</a></td>
+<td data-label="What you’ll do">Align stimulus and recording times and reproduce or simulate a figure.</td>
+</tr>
+<tr>
+<td data-label="Week"><strong>W72</strong></td>
+<td data-label="Lesson"><a href="#week-W72">Transfer assessment 6</a></td>
+<td data-label="What you’ll do">Compare geometry, coordinate error, decisions and intervention effects.</td>
+</tr>
+</tbody>
+</table></div>
+<p>Next · <a href="#syllabus-term-7-geometry-topology-and-dynamics">Term 7</a> · <a href="#syllabus-starting-points">Starting points</a></p>
+<h2 id="syllabus-term-7-geometry-topology-and-dynamics">Term 7 · Geometry, topology and dynamics</h2>
+<p><strong>Weeks 73–84 · 12–15 hours per week</strong> · <a href="#core-term-7-geometry-topology-and-dynamics">Full brief</a></p>
+<p>Compare global and local mappings. Identify cases where several explanations fit the same observations.</p>
+<div class="tablebox" tabindex="0"><table class="weeks">
+<thead>
+<tr>
+<th>Week</th>
+<th>Lesson</th>
+<th>What you’ll do</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td data-label="Week">W73</td>
+<td data-label="Lesson"><a href="#week-W73">Sets, maps and equivalence</a></td>
+<td data-label="What you’ll do">Test whether approximate agreement defines an equivalence relation.</td>
+</tr>
+<tr>
+<td data-label="Week">W74</td>
+<td data-label="Lesson"><a href="#week-W74">Smooth manifolds and distances</a></td>
+<td data-label="What you’ll do">Compare a circle’s chord and arc and find a chart boundary.</td>
+</tr>
+<tr>
+<td data-label="Week">W75</td>
+<td data-label="Lesson"><a href="#week-W75">Local metric and curvature</a></td>
+<td data-label="What you’ll do">Calculate how local speed changes along a curved map.</td>
+</tr>
+<tr>
+<td data-label="Week">W76</td>
+<td data-label="Lesson"><a href="#week-W76">Optimal transport</a></td>
+<td data-label="What you’ll do">Compare three transport plans and check their mass constraints.</td>
+</tr>
+<tr>
+<td data-label="Week">W77</td>
+<td data-label="Lesson"><a href="#week-W77">Matching without labels</a></td>
+<td data-label="What you’ll do">Enumerate triangle matchings and test how an anchor reduces ambiguity.</td>
+</tr>
+<tr>
+<td data-label="Week">W78</td>
+<td data-label="Lesson"><a href="#week-W78">Complexes and the nerve</a></td>
+<td data-label="What you’ll do">Derive when two or three memory regions overlap. <a href="#lab-09">Lab 09</a></td>
+</tr>
+<tr>
+<td data-label="Week">W79</td>
+<td data-label="Lesson"><a href="#week-W79">Chains, boundaries and holes</a></td>
+<td data-label="What you’ll do">Compute components and holes before and after filling a triangle.</td>
+</tr>
+<tr>
+<td data-label="Week">W80</td>
+<td data-label="Lesson"><a href="#week-W80">Persistence and energy barriers</a></td>
+<td data-label="What you’ll do">Track connected components as an energy threshold rises.</td>
+</tr>
+<tr>
+<td data-label="Week">W81</td>
+<td data-label="Lesson"><a href="#week-W81">Signed graphs, sections and gluing</a></td>
+<td data-label="What you’ll do">Propagate sign constraints around a cycle and test consistency. <a href="#lab-09">Lab 09</a></td>
+</tr>
+<tr>
+<td data-label="Week">W82</td>
+<td data-label="Lesson"><a href="#week-W82">Sheaf Laplacians and local maps</a></td>
+<td data-label="What you’ll do">Compute a sheaf Laplacian and compare agreement with prediction. <a href="#lab-11">Lab 11</a></td>
+</tr>
+<tr>
+<td data-label="Week">W83</td>
+<td data-label="Lesson"><a href="#week-W83">Dynamical correspondence</a></td>
+<td data-label="What you’ll do">Measure the error from translating before versus after an update. <a href="#lab-07">Lab 07</a></td>
+</tr>
+<tr>
+<td data-label="Week"><strong>W84</strong></td>
+<td data-label="Lesson"><a href="#week-W84">Qualifying project</a></td>
+<td data-label="What you’ll do">Predict and replay a disagreement between methods, then choose a studio.</td>
+</tr>
+</tbody>
+</table></div>
+<p>Next · <a href="#syllabus-studio-choices">Choose a studio</a> · <a href="#syllabus-starting-points">Starting points</a></p>
+<h2 id="syllabus-studio-choices">Studio choices</h2>
+<p><strong>Term 8 · Weeks 85–96 · 14–16 hours per week.</strong> Choose one row after <a href="#week-W84">W84</a>. Each studio has a synthetic route. A documented failed replication can receive full credit if you isolate the discrepancy. A second studio adds 12 weeks.</p>
+<div class="tablebox" tabindex="0"><table class="routes">
+<thead>
+<tr>
+<th>Studio</th>
+<th>Check these lessons</th>
+<th>What you defend</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td data-label="Studio"><a href="#syllabus-studio-a-meaning-in-context-and-human-recordings">A · Language and recordings</a></td>
+<td data-label="Check these lessons"><a href="#week-W48">W48</a>, <a href="#week-W65">W65</a>, <a href="#week-W71">W71</a></td>
+<td data-label="What you defend">A lexical baseline, a replicated or simulated figure and an audit of alignment in time</td>
+</tr>
+<tr>
+<td data-label="Studio"><a href="#syllabus-studio-b-associative-computation-and-model-interventions">B · Model interventions</a></td>
+<td data-label="Check these lessons"><a href="#week-W57">W57</a>, <a href="#week-W72">W72</a></td>
+<td data-label="What you defend">A retrieval derivation, a frozen readout and a controlled edit</td>
+</tr>
+<tr>
+<td data-label="Studio"><a href="#syllabus-studio-c-local-geometry-topology-and-transport">C · Geometry and transport</a></td>
+<td data-label="Check these lessons"><a href="#week-W77">W77</a>–<a href="#week-W84">W84</a></td>
+<td data-label="What you defend">A case with ambiguous matches and a comparison of local and global maps</td>
+</tr>
+<tr>
+<td data-label="Studio"><a href="#syllabus-studio-d-neurons-synapses-and-astrocytic-state">D · Neurons and astrocytes</a></td>
+<td data-label="Check these lessons"><a href="#week-W54">W54</a>–<a href="#week-W60">W60</a>, <a href="#week-W83">W83</a></td>
+<td data-label="What you defend">A comparison of memory mechanisms, resource costs and limits of the evidence</td>
+</tr>
+</tbody>
+</table></div>
+<p>Every studio runs in the same slot. For example, A01 and D01 both correspond to week 85. After the defence go directly to the <a href="#syllabus-capstone-original-research">capstone</a>. Codes C01–C12 belong to Studio C. Codes C97–C108 are the capstone for <strong>all</strong> studios.</p>
+<h2 id="syllabus-studio-a-meaning-in-context-and-human-recordings">Studio A · Meaning in context and human recordings</h2>
+<p><strong>Weeks 85–96 · 14–16 hours per week</strong> · <a href="#studios-a-meaning-in-context-and-human-recordings">Full brief</a></p>
+<p>Test how much agreement between language and brain measurements can be explained by word choice and timing.</p>
+<div class="tablebox" tabindex="0"><table class="weeks">
+<thead>
+<tr>
+<th>Week</th>
+<th>Lesson</th>
+<th>What you’ll do</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td data-label="Week">85</td>
+<td data-label="Lesson"><a href="#week-A01">A01 · Define the linguistic contrast</a></td>
+<td data-label="What you’ll do">Design judgment and action tests for a cross-language contrast.</td>
+</tr>
+<tr>
+<td data-label="Week">86</td>
+<td data-label="Lesson"><a href="#week-A02">A02 · Audit the codebook</a></td>
+<td data-label="What you’ll do">Audit class balance, token overlap, duplicate contexts and uncertain spans. <a href="#lab-02">Lab 02</a></td>
+</tr>
+<tr>
+<td data-label="Week">87</td>
+<td data-label="Lesson"><a href="#week-A03">A03 · Reconstruct a shortcut</a></td>
+<td data-label="What you’ll do">Rebuild the overlap baseline and compare predictions before changing it. <a href="#lab-02">Lab 02</a></td>
+</tr>
+<tr>
+<td data-label="Week">88</td>
+<td data-label="Lesson"><a href="#week-A04">A04 · Representational test</a></td>
+<td data-label="What you’ll do">Compare three word representations against a nuisance predictor.</td>
+</tr>
+<tr>
+<td data-label="Week">89</td>
+<td data-label="Lesson"><a href="#week-A05">A05 · Human data inventory</a></td>
+<td data-label="What you’ll do">Trace one figure series back to its files, units and transformations.</td>
+</tr>
+<tr>
+<td data-label="Week">90</td>
+<td data-label="Lesson"><a href="#week-A06">A06 · Panel replication</a></td>
+<td data-label="What you’ll do">Reconstruct a plot or simulate its timing and compare fixed landmarks.</td>
+</tr>
+<tr>
+<td data-label="Week">91</td>
+<td data-label="Lesson"><a href="#week-A07">A07 · Clock alignment</a></td>
+<td data-label="What you’ll do">Locate lag windows that cross a block boundary.</td>
+</tr>
+<tr>
+<td data-label="Week">92</td>
+<td data-label="Lesson"><a href="#week-A08">A08 · Models of a recording</a></td>
+<td data-label="What you’ll do">Compare timing-only and representation models on the same observations.</td>
+</tr>
+<tr>
+<td data-label="Week">93</td>
+<td data-label="Lesson"><a href="#week-A09">A09 · Individual differences</a></td>
+<td data-label="What you’ll do">Hold out people and stories separately and mark calibration data.</td>
+</tr>
+<tr>
+<td data-label="Week">94</td>
+<td data-label="Lesson"><a href="#week-A10">A10 · Speaker and listener</a></td>
+<td data-label="What you’ll do">Test whether shared input explains speaker–listener agreement.</td>
+</tr>
+<tr>
+<td data-label="Week">95</td>
+<td data-label="Lesson"><a href="#week-A11">A11 · Uncertainty and audit</a></td>
+<td data-label="What you’ll do">Examine influential people and stories and document data access. <a href="#lab-05">Lab 05</a></td>
+</tr>
+<tr>
+<td data-label="Week"><strong>96</strong></td>
+<td data-label="Lesson"><a href="#week-A12">A12 · Defend the replication</a></td>
+<td data-label="What you’ll do">Defend the replication, controls, uncertainty and strongest supported claim.</td>
+</tr>
+</tbody>
+</table></div>
+<p>Next · <a href="#syllabus-capstone-original-research">Capstone</a> · <a href="#syllabus-starting-points">Starting points</a></p>
+<h2 id="syllabus-studio-b-associative-computation-and-model-interventions">Studio B · Associative computation and model interventions</h2>
+<p><strong>Weeks 85–96 · 14–16 hours per week</strong> · <a href="#studios-b-associative-computation-and-model-interventions">Full brief</a></p>
+<p>Test whether a translated state can carry a specific intervention into another model.</p>
+<div class="tablebox" tabindex="0"><table class="weeks">
+<thead>
+<tr>
+<th>Week</th>
+<th>Lesson</th>
+<th>What you’ll do</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td data-label="Week">85</td>
+<td data-label="Lesson"><a href="#week-B01">B01 · Specify the system</a></td>
+<td data-label="What you’ll do">Label dimensions in the retrieval equation and convert to row notation. <a href="#lab-07">Lab 07</a></td>
+</tr>
+<tr>
+<td data-label="Week">86</td>
+<td data-label="Lesson"><a href="#week-B02">B02 · Derive the update</a></td>
+<td data-label="What you’ll do">Derive a retrieval step and check it by numerical differentiation.</td>
+</tr>
+<tr>
+<td data-label="Week">87</td>
+<td data-label="Lesson"><a href="#week-B03">B03 · Exact symmetry</a></td>
+<td data-label="What you’ll do">Test rotations and a shear across 20 memory banks. <a href="#lab-07">Lab 07</a></td>
+</tr>
+<tr>
+<td data-label="Week">88</td>
+<td data-label="Lesson"><a href="#week-B04">B04 · Temperature and interference</a></td>
+<td data-label="What you’ll do">Plot retrieval outcomes across temperatures and iteration counts.</td>
+</tr>
+<tr>
+<td data-label="Week">89</td>
+<td data-label="Lesson"><a href="#week-B05">B05 · Learn the bridge</a></td>
+<td data-label="What you’ll do">Fit three maps and test what rank-deficient anchors conceal. <a href="#lab-03">Lab 03</a></td>
+</tr>
+<tr>
+<td data-label="Week">90</td>
+<td data-label="Lesson"><a href="#week-B06">B06 · Functional test</a></td>
+<td data-label="What you’ll do">Compare four inputs to the same frozen recipient. <a href="#lab-10">Lab 10</a></td>
+</tr>
+<tr>
+<td data-label="Week">91</td>
+<td data-label="Lesson"><a href="#week-B07">B07 · Controlled editing</a></td>
+<td data-label="What you’ll do">Test a translated edit against native and random-direction edits.</td>
+</tr>
+<tr>
+<td data-label="Week">92</td>
+<td data-label="Lesson"><a href="#week-B08">B08 · Conditioning and causation</a></td>
+<td data-label="What you’ll do">Compare identical state sets traversed in different orders.</td>
+</tr>
+<tr>
+<td data-label="Week">93</td>
+<td data-label="Lesson"><a href="#week-B09">B09 · Semantic challenge</a></td>
+<td data-label="What you’ll do">Test a new word family with action prompts and nuisance controls.</td>
+</tr>
+<tr>
+<td data-label="Week">94</td>
+<td data-label="Lesson"><a href="#week-B10">B10 · Layer and anchor uncertainty</a></td>
+<td data-label="What you’ll do">Quantify bias from choosing a layer on the test set.</td>
+</tr>
+<tr>
+<td data-label="Week">95</td>
+<td data-label="Lesson"><a href="#week-B11">B11 · Transport under loss</a></td>
+<td data-label="What you’ll do">Delete a feature and plot error against retained coverage. <a href="#lab-11">Lab 11</a></td>
+</tr>
+<tr>
+<td data-label="Week"><strong>96</strong></td>
+<td data-label="Lesson"><a href="#week-B12">B12 · Defend the replication</a></td>
+<td data-label="What you’ll do">Defend the derivation, an intervention and a failure case.</td>
+</tr>
+</tbody>
+</table></div>
+<p>Next · <a href="#syllabus-capstone-original-research">Capstone</a> · <a href="#syllabus-starting-points">Starting points</a></p>
+<h2 id="syllabus-studio-c-local-geometry-topology-and-transport">Studio C · Local geometry, topology and transport</h2>
+<p><strong>Weeks 85–96 · 14–16 hours per week</strong> · <a href="#studios-c-local-geometry-topology-and-transport">Full brief</a></p>
+<p>Find cases where local maps agree but no unique global translation is identifiable.</p>
+<div class="tablebox" tabindex="0"><table class="weeks">
+<thead>
+<tr>
+<th>Week</th>
+<th>Lesson</th>
+<th>What you’ll do</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td data-label="Week">85</td>
+<td data-label="Lesson"><a href="#week-C01">C01 · Symmetry and identifiability</a></td>
+<td data-label="What you’ll do">Count square symmetries before and after fixing corners.</td>
+</tr>
+<tr>
+<td data-label="Week">86</td>
+<td data-label="Lesson"><a href="#week-C02">C02 · Transport plan</a></td>
+<td data-label="What you’ll do">Construct a transport plan with three sources and two targets.</td>
+</tr>
+<tr>
+<td data-label="Week">87</td>
+<td data-label="Lesson"><a href="#week-C03">C03 · Relational matching</a></td>
+<td data-label="What you’ll do">Enumerate five-point matchings and compare the two best costs.</td>
+</tr>
+<tr>
+<td data-label="Week">88</td>
+<td data-label="Lesson"><a href="#week-C04">C04 · Unmatched mass</a></td>
+<td data-label="What you’ll do">Remove one category and measure the effect of allowing unmatched items.</td>
+</tr>
+<tr>
+<td data-label="Week">89</td>
+<td data-label="Lesson"><a href="#week-C05">C05 · Persistence by hand</a></td>
+<td data-label="What you’ll do">Derive when triangle edges and the common face appear. <a href="#lab-09">Lab 09</a></td>
+</tr>
+<tr>
+<td data-label="Week">90</td>
+<td data-label="Lesson"><a href="#week-C06">C06 · Noise and stability</a></td>
+<td data-label="What you’ll do">Compare a noisy circle with a filled disk or use the paper exercise.</td>
+</tr>
+<tr>
+<td data-label="Week">91</td>
+<td data-label="Lesson"><a href="#week-C07">C07 · Energy topology</a></td>
+<td data-label="What you’ll do">Sketch how energy shifts, sign changes and adjacency affect merge trees.</td>
+</tr>
+<tr>
+<td data-label="Week">92</td>
+<td data-label="Lesson"><a href="#week-C08">C08 · Transport around a cycle</a></td>
+<td data-label="What you’ll do">Change a local sign convention and verify the cycle product.</td>
+</tr>
+<tr>
+<td data-label="Week">93</td>
+<td data-label="Lesson"><a href="#week-C09">C09 · Local compatibility</a></td>
+<td data-label="What you’ll do">Calculate the rank and dimension of compatible local assignments.</td>
+</tr>
+<tr>
+<td data-label="Week">94</td>
+<td data-label="Lesson"><a href="#week-C10">C10 · Fit patchwise maps</a></td>
+<td data-label="What you’ll do">Compare local and global maps on shared and unshared items. <a href="#lab-11">Lab 11</a></td>
+</tr>
+<tr>
+<td data-label="Week">95</td>
+<td data-label="Lesson"><a href="#week-C11">C11 · Consistency trade-off</a></td>
+<td data-label="What you’ll do">Vary the agreement penalty and report error, coverage and variance.</td>
+</tr>
+<tr>
+<td data-label="Week"><strong>96</strong></td>
+<td data-label="Lesson"><a href="#week-C12">C12 · Defend the replication</a></td>
+<td data-label="What you’ll do">Defend a local mapping benchmark and a failure of identification.</td>
+</tr>
+</tbody>
+</table></div>
+<p>Next · <a href="#syllabus-capstone-original-research">Capstone</a> · <a href="#syllabus-starting-points">Starting points</a></p>
+<h2 id="syllabus-studio-d-neurons-synapses-and-astrocytic-state">Studio D · Neurons, synapses and astrocytic state</h2>
+<p><strong>Weeks 85–96 · 14–16 hours per week</strong> · <a href="#studios-d-neurons-synapses-and-astrocytic-state">Full brief</a></p>
+<p>Test whether a coupled model predicts delayed recall better than a simpler history of past inputs.</p>
+<div class="tablebox" tabindex="0"><table class="weeks">
+<thead>
+<tr>
+<th>Week</th>
+<th>Lesson</th>
+<th>What you’ll do</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td data-label="Week">85</td>
+<td data-label="Lesson"><a href="#week-D01">D01 · Separate the endpoints</a></td>
+<td data-label="What you’ll do">Separate learning, immediate recall and delayed retention on a timeline.</td>
+</tr>
+<tr>
+<td data-label="Week">86</td>
+<td data-label="Lesson"><a href="#week-D02">D02 · Inventory a model</a></td>
+<td data-label="What you’ll do">Match the variables in a published update to its implementation.</td>
+</tr>
+<tr>
+<td data-label="Week">87</td>
+<td data-label="Lesson"><a href="#week-D03">D03 · Reduction and approximation</a></td>
+<td data-label="What you’ll do">Derive a steady state and identify where the approximation fails.</td>
+</tr>
+<tr>
+<td data-label="Week">88</td>
+<td data-label="Lesson"><a href="#week-D04">D04 · Tensor costs</a></td>
+<td data-label="What you’ll do">Compare storage costs and implement a factored contraction.</td>
+</tr>
+<tr>
+<td data-label="Week">89</td>
+<td data-label="Lesson"><a href="#week-D05">D05 · Paper replay</a></td>
+<td data-label="What you’ll do">Replay a completion result or document the narrower algebraic check.</td>
+</tr>
+<tr>
+<td data-label="Week">90</td>
+<td data-label="Lesson"><a href="#week-D06">D06 · Model competing histories</a></td>
+<td data-label="What you’ll do">Compare switches and repeats after changing how often context shifts. <a href="#lab-08">Lab 08</a></td>
+</tr>
+<tr>
+<td data-label="Week">91</td>
+<td data-label="Lesson"><a href="#week-D07">D07 · Implement a coupled recurrence</a></td>
+<td data-label="What you’ll do">Trace one pulse and match observations across the controls. <a href="#lab-12">Lab 12</a></td>
+</tr>
+<tr>
+<td data-label="Week">92</td>
+<td data-label="Lesson"><a href="#week-D08">D08 · Interference and reinstatement</a></td>
+<td data-label="What you’ll do">Vary the reliability of a context cue and measure recall over time. <a href="#lab-12">Lab 12</a></td>
+</tr>
+<tr>
+<td data-label="Week">93</td>
+<td data-label="Lesson"><a href="#week-D09">D09 · Resource matching</a></td>
+<td data-label="What you’ll do">Match model size and runtime separately and report costs.</td>
+</tr>
+<tr>
+<td data-label="Week">94</td>
+<td data-label="Lesson"><a href="#week-D10">D10 · Observability</a></td>
+<td data-label="What you’ll do">Test current, lagged and coupled measurements under smoothing.</td>
+</tr>
+<tr>
+<td data-label="Week">95</td>
+<td data-label="Lesson"><a href="#week-D11">D11 · Specificity and ablation</a></td>
+<td data-label="What you’ll do">Swap, reset and scramble traces to test which specific errors change.</td>
+</tr>
+<tr>
+<td data-label="Week"><strong>96</strong></td>
+<td data-label="Lesson"><a href="#week-D12">D12 · Defend the replication</a></td>
+<td data-label="What you’ll do">Defend the recall and cost tables against a rival explanation.</td>
+</tr>
+</tbody>
+</table></div>
+<p>Next · <a href="#syllabus-capstone-original-research">Capstone</a> · <a href="#syllabus-starting-points">Starting points</a></p>
+<h2 id="syllabus-capstone-original-research">Capstone · Original research</h2>
+<p><strong>Weeks 97–108 · 15–18 hours per week</strong> · <a href="#studios-capstone-weeks-97-108">Full brief</a></p>
+<p>Start with a defended studio and an approved question. Write the protocol before viewing held-out outcomes. A well-tested negative finding is a valid outcome.</p>
+<div class="tablebox" tabindex="0"><table class="weeks">
+<thead>
+<tr>
+<th>Week</th>
+<th>Lesson</th>
+<th>What you’ll do</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td data-label="Week">97</td>
+<td data-label="Lesson"><a href="#week-C97">C97 · Scope and novelty</a></td>
+<td data-label="What you’ll do">Identify a gap in prior work and a result that could resolve it.</td>
+</tr>
+<tr>
+<td data-label="Week">98</td>
+<td data-label="Lesson"><a href="#week-C98">C98 · Operational definition</a></td>
+<td data-label="What you’ll do">Define the primary quantity and two observations that could refute the claim.</td>
+</tr>
+<tr>
+<td data-label="Week">99</td>
+<td data-label="Lesson"><a href="#week-C99">C99 · Feasibility and access</a></td>
+<td data-label="What you’ll do">Freeze data permissions and group IDs and estimate costs from a pilot.</td>
+</tr>
+<tr>
+<td data-label="Week">100</td>
+<td data-label="Lesson"><a href="#week-C100">C100 · Precision and plan</a></td>
+<td data-label="What you’ll do">Simulate three scenarios and date the decision and stopping rules.</td>
+</tr>
+<tr>
+<td data-label="Week">101</td>
+<td data-label="Lesson"><a href="#week-C101">C101 · Blind baseline</a></td>
+<td data-label="What you’ll do">Replay the strongest simple baseline and a positive control.</td>
+</tr>
+<tr>
+<td data-label="Week">102</td>
+<td data-label="Lesson"><a href="#week-C102">C102 · Counterexample</a></td>
+<td data-label="What you’ll do">Introduce a known failure and show which diagnostic detects it.</td>
+</tr>
+<tr>
+<td data-label="Week">103</td>
+<td data-label="Lesson"><a href="#week-C103">C103 · Implement the extension</a></td>
+<td data-label="What you’ll do">Fit the extension within budget and save the full configuration.</td>
+</tr>
+<tr>
+<td data-label="Week">104</td>
+<td data-label="Lesson"><a href="#week-C104">C104 · Independent gate review</a></td>
+<td data-label="What you’ll do">Audit the split and freeze the report and exclusions before testing.</td>
+</tr>
+<tr>
+<td data-label="Week">105</td>
+<td data-label="Lesson"><a href="#week-C105">C105 · Confirmatory run</a></td>
+<td data-label="What you’ll do">Run the locked comparison once and record uncertainty and failures.</td>
+</tr>
+<tr>
+<td data-label="Week">106</td>
+<td data-label="Lesson"><a href="#week-C106">C106 · Robustness and rival explanations</a></td>
+<td data-label="What you’ll do">Test planned alternatives and separate exploratory findings.</td>
+</tr>
+<tr>
+<td data-label="Week">107</td>
+<td data-label="Lesson"><a href="#week-C107">C107 · Independent replay</a></td>
+<td data-label="What you’ll do">Rebuild from scratch and submit the report and plain-language abstract.</td>
+</tr>
+<tr>
+<td data-label="Week"><strong>108</strong></td>
+<td data-label="Lesson"><a href="#week-C108">C108 · Defence and handover</a></td>
+<td data-label="What you’ll do">Defend the finding, hand over the work and propose the next experiment.</td>
+</tr>
+</tbody>
+</table></div>
+<p>Review · <a href="#start-mastery-and-assessment">assessment rubric</a> · <a href="#syllabus-starting-points">Starting points</a></p><p class="return"><a href="#contents">Contents ↑</a></p></article><article><h1 id="research">Research programme</h1>
 <h2 id="research-the-question">The question</h2>
 <p><strong>When two systems organise their internal states differently, what can a translation preserve about how they distinguish, retrieve and use a concept?</strong> The proposed object of study is a repeatable pattern of distinctions and responses across contexts. A successful translation should predict something about a new situation. Fitting a convenient picture after seeing all the labels is easy.</p>
 <p>Consider two sentences. “She spread the blanket on the bank.” “She moved her savings to the bank.” Both end with the same letters. A learner can place a blanket on a riverbank, withdraw money from a financial institution, and reject the crossed alternatives. A stronger test changes the words, the setting, the distractors and the required action. We want to know which differences between the responses survive all those changes, and what a map between systems has to do to preserve them.</p>
@@ -1029,6 +2216,7 @@ print(word, context, answer)
 </div>
 </figure>
 <p>The three stored patterns are (−1, +1, +1), (+1, −1, +1) and (+1, +1, −1). For each pair we sum the products of its two signs across the selected patterns and divide by three. With all three patterns every pair prefers opposite signs. Once A and B differ and B and C differ, A and C must agree. This conflict is called <em>frustration</em>. One frustrated triangle alone cannot establish a spin-glass phase. See W54–W55 and Lab 06.</p><p class="return"><a href="#contents">Contents ↑</a></p></article><article><h1 id="core">Weekly syllabus</h1>
+<p><a href="#syllabus-starting-points">Choose a starting point</a> · <a href="#syllabus-maths-bridge">Bridge table</a> · <a href="#syllabus-later-entry">Term tables</a></p>
 <p>Each week starts with a question. Read or watch the indicated selection, work the problem without a key, then submit the requested object with a short explanation. The matching checks are in the answer book. Week codes are unique across the programme. The term briefs specify which lab to open. Every twelfth week is a transfer assessment using a changed example. See Start here for time budgets, gate rubrics and resubmission.</p>
 <h2 id="core-bridge-arithmetic-to-coordinates">Bridge · Arithmetic to coordinates</h2>
 <p><strong>Entry.</strong> You can count, read a sentence, operate a browser and work with files. Otherwise begin with whole-number examples in <a href="https://openstax.org/books/elementary-algebra-2e/pages/1-1-introduction-to-whole-numbers">OpenStax · 1.1 Introduction to Whole Numbers</a> and have a partner demonstrate saving and reopening a file. Take as many extra practice weeks as needed. <strong>Exit.</strong> Evaluate a formula, solve for an unknown, interpret a graph and express a rotation or a rate in words. Work 6–8 hours a week.</p>
@@ -1340,6 +2528,7 @@ print(word, context, answer)
 <p>Submit one shared stimulus set where two methods disagree. Predict the disagreement before running, verify it, defend which conclusion survives and choose your specialisation. Include a peer replay or delayed self-replay.</p><details class="key"><summary>Check your work</summary><p>One solution rotates an asymmetric point cloud but swaps the trained orientation. Distances agree, direct predictions fail. Explain identifiability, preserve the split and propose a stronger test.</p></details>
 <h2 id="core-choosing-a-specialist-route">Choosing a specialist route</h2>
 <p>Complete <strong>one</strong> 12-week studio next. A second studio adds twelve weeks. Studio A fits language and human observation, B fits causal model transfer, C fits topology and local alignment, and D fits coupled associative memory. All routes share a final 12-week capstone. A candidate may join earlier with equivalent evidence by passing the prior transfer assessments on fresh examples.</p><p class="return"><a href="#contents">Contents ↑</a></p></article><article><h1 id="studios">Specialist studios and capstone</h1>
+<p><a href="#syllabus-studio-choices">Compare the four studio syllabi</a> · <a href="#syllabus-capstone-original-research">Capstone table</a></p>
 <p>Choose A, B, C or D for programme weeks 85–96. Budget 14–16 hours per week. A studio produces a replication, a documented failed attempt or a defensible alternative analysis. Each ends with a defence. Then everyone completes weeks 97–108. The final project asks an original question beyond the replication. All human data work uses released material within its terms. A synthetic track is available in every studio.</p>
 <h2 id="studios-a-meaning-in-context-and-human-recordings">A · Meaning in context and human recordings</h2>
 <p><strong>Question.</strong> How much of the cross-system signal can lexical cues and common timing explain? Prerequisites are W48, W65 and W71. Deliver a benchmark, a figure-level reproduction or simulation clearly identified as such, and a calibrated encoding audit. Competence means being able to defend the independence of a stimulus and a person.</p>
@@ -2169,7 +3358,7 @@ if __name__ == "__main__":
 </tbody>
 </table></div>
 <h2 id="labs-copyable-research-forms">Copyable research forms</h2>
-<h3>Evidence card</h3>
+<h3 id="labs-evidence-card">Evidence card</h3>
 <ul>
 <li>Full source, version, date, section and figure</li>
 <li>What was observed, simulated or derived</li>
@@ -2178,7 +3367,7 @@ if __name__ == "__main__":
 <li>Alternative explanation and one discriminating observation</li>
 <li>Open inputs, restrictions, missing steps and proposed replication level</li>
 </ul>
-<h3>Preregistration</h3>
+<h3 id="labs-preregistration">Preregistration</h3>
 <ul>
 <li>Study identifier, date, owner, question and closest prior work</li>
 <li>Primary contrast, metric, direction, minimum effect and uncertainty method</li>
@@ -2188,7 +3377,7 @@ if __name__ == "__main__":
 <li>Action for material gain, small gain, uncertainty, failure or invalid controls</li>
 <li>Locked result shell and permitted exploratory analyses</li>
 </ul>
-<h3>Data and run card</h3>
+<h3 id="labs-data-and-run-card">Data and run card</h3>
 <ul>
 <li>Rights, permitted use, de-identification, access route and redistribution limits</li>
 <li>Row schema, units, exclusions, missingness, duplicate families and counts by split</li>
@@ -2197,7 +3386,7 @@ if __name__ == "__main__":
 <li>Predictions or permitted aggregates, effect with interval, error strata, file digests</li>
 <li>Independent reviewer, replay date, deviations, failed runs and reproducibility decision</li>
 </ul>
-<h3>Result shell</h3>
+<h3 id="labs-result-shell">Result shell</h3>
 <div class="tablebox" tabindex="0"><table>
 <thead>
 <tr>
@@ -2238,7 +3427,7 @@ if __name__ == "__main__":
 <p>Browse <strong>212 resources</strong>, including <strong>35 papers</strong>, <strong>1 thesis</strong> and <strong>62 lectures and class sessions</strong>. Follow a title to its source or a week code back to the lesson. Further reading includes material beyond the assigned lessons.</p>
 <p>Dates refer to the listed edition, preprint or conference. Hosted material may require access through the publisher. Alternate links lead to the same work.</p>
 <h2 id="library-papers-and-thesis">Papers and thesis</h2>
-<h3>Associative memory and attention</h3>
+<h3 id="library-associative-memory-and-attention">Associative memory and attention</h3>
 <div class="tablebox" tabindex="0"><table>
 <thead>
 <tr>
@@ -2290,7 +3479,7 @@ if __name__ == "__main__":
 </tr>
 </tbody>
 </table></div>
-<h3>Brain and model alignment</h3>
+<h3 id="library-brain-and-model-alignment">Brain and model alignment</h3>
 <div class="tablebox" tabindex="0"><table>
 <thead>
 <tr>
@@ -2377,7 +3566,7 @@ if __name__ == "__main__":
 </tr>
 </tbody>
 </table></div>
-<h3>Language and lexical meaning</h3>
+<h3 id="library-language-and-lexical-meaning">Language and lexical meaning</h3>
 <div class="tablebox" tabindex="0"><table>
 <thead>
 <tr>
@@ -2399,7 +3588,7 @@ if __name__ == "__main__":
 </tr>
 </tbody>
 </table></div>
-<h3>Neurons and astrocytes</h3>
+<h3 id="library-neurons-and-astrocytes">Neurons and astrocytes</h3>
 <div class="tablebox" tabindex="0"><table>
 <thead>
 <tr>
@@ -2431,7 +3620,7 @@ if __name__ == "__main__":
 </tr>
 </tbody>
 </table></div>
-<h3>Topology and geometry</h3>
+<h3 id="library-topology-and-geometry">Topology and geometry</h3>
 <div class="tablebox" tabindex="0"><table>
 <thead>
 <tr>

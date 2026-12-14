@@ -1,5 +1,7 @@
 # Weekly syllabus
 
+[Choose a starting point](README.md#starting-points) · [Bridge table](README.md#maths-bridge) · [Term tables](README.md#later-entry)
+
 Each week starts with a question. Read or watch the indicated selection, work the problem without a key, then submit the requested object with a short explanation. The matching checks are in the answer book. Week codes are unique across the programme. The term briefs specify which lab to open. Every twelfth week is a transfer assessment using a changed example. See Start here for time budgets, gate rubrics and resubmission.
 
 ## Bridge · Arithmetic to coordinates

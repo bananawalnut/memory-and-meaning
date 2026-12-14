@@ -1,5 +1,7 @@
 # Specialist studios and capstone
 
+[Compare the four studio syllabi](README.md#studio-choices) · [Capstone table](README.md#capstone--original-research)
+
 Choose A, B, C or D for programme weeks 85–96. Budget 14–16 hours per week. A studio produces a replication, a documented failed attempt or a defensible alternative analysis. Each ends with a defence. Then everyone completes weeks 97–108. The final project asks an original question beyond the replication. All human data work uses released material within its terms. A synthetic track is available in every studio.
 
 ## A · Meaning in context and human recordings

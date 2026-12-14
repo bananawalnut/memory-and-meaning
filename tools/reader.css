@@ -93,3 +93,22 @@ article:has(#library) td:first-child{width:50%}
   article:has(#library) td:nth-child(3){border-bottom:1px solid var(--line);padding-bottom:.8rem}
 }
 @media print{.search:not([hidden]){display:none}}
+
+/* Syllabus tables */
+.weeks td,.weeks th,.routes td,.routes th{min-width:0}
+.weeks th:first-child{width:4.8rem}
+.weeks th:nth-child(2){width:34%}
+.weeks tr:last-child{background:var(--tint)}
+.weeks td:first-child{font:600 .9rem/1.6 system-ui,sans-serif;color:var(--teal)}
+.routes th:first-child{width:30%}
+.weeks a,.routes a{overflow-wrap:anywhere}
+@media screen and (max-width:640px){
+  .weeks,.routes,.weeks tbody,.routes tbody{display:block}
+  .weeks thead,.routes thead{position:absolute;clip-path:inset(50%);width:1px;height:1px;overflow:hidden}
+  .weeks tr,.routes tr{display:grid;padding:.75rem .4rem;gap:.3rem .5rem;border-top:1px solid var(--line)}
+  .weeks tr{grid-template-columns:3.1rem minmax(0,1fr)}
+  .weeks td,.routes td{display:block;padding:0;border:0;font-size:1rem}
+  .weeks td:nth-child(2){font-weight:600}
+  .weeks td:last-child{grid-column:2}
+  .routes td:not(:first-child)::before{content:attr(data-label) " · ";font:600 .79rem system-ui,sans-serif;color:var(--soft)}
+}

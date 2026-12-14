@@ -50,12 +50,16 @@ def slug(text):
     return re.sub(r"[^a-z0-9]+", "-", text.lower()).strip("-")
 
 
+def github_slug(title):
+    return re.sub(r"[^\w -]", "", title.lower()).replace(" ", "-")
+
+
 def section_info(section, name, path, heading):
     """Return a display label, a repository location and a reader destination."""
     if heading is None:
         return name, path, section
     title = heading.get_text()
-    github = re.sub(r"[^\w -]", "", title.lower()).replace(" ", "-")
+    github = github_slug(title)
     anchor = f"{section}-{slug(title)}"
     label = title.split(" · ")[0]
     if re.fullmatch(r"[A-Z]\d{2,3}", label):

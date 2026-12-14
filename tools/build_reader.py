@@ -3,16 +3,18 @@ import argparse
 import re
 from html import escape
 from pathlib import Path
+from urllib.parse import urlsplit
 
 import markdown
 from bs4 import BeautifulSoup, Comment
 
-from library import build_library, slug
+from library import build_library, github_slug, slug
 
 ROOT = Path(__file__).resolve().parents[1]
 OUTPUT = ROOT / "reader/index.html"
 CHAPTERS = [
     ("start", "Start here", "course/start-here.md"),
+    ("syllabus", "Syllabi and starting points", "course/README.md"),
     ("research", "Research programme", "research/programme.md"),
     ("figures", "Four experiments", "course/illustrations.md"),
     ("core", "Weekly syllabus", "course/common-core.md"),
@@ -78,13 +80,22 @@ def add_figures(doc):
 
 def chapter(section, name, path, answers, library):
     doc = fragment(markdown.markdown(
-        library if section == "library" else read(path), extensions=["tables", "fenced_code", "sane_lists"]
+        library if section == "library" else read(path),
+        extensions=["tables", "fenced_code", "sane_lists"]
     ))
+    # Keep the GitHub heading text before lesson codes are restyled.
+    headings = [(h, h.get_text()) for h in doc.select("h1, h2, h3")]
+    # Capture only source links. The generated navigation already uses reader IDs.
+    source_links = [] if section == "library" else doc.select("a[href]")
     doc.h1["id"] = section
+    if section == "core":
+        name = "Core lessons"
     links = [f'<a class="mainlink" href="#{section}">{escape(name)}</a>']
     for heading in doc.find_all("h2"):
         text = heading.get_text()
         heading["id"] = f"{section}-{slug(text)}"
+        if section == "syllabus" and " · " in text and text.startswith(("Term ", "Studio ")):
+            continue
         if section not in ("start", "answers"):
             if section == "core" and text.startswith("Term"):
                 text = text.split(" · ")[-1]
@@ -98,11 +109,18 @@ def chapter(section, name, path, answers, library):
             add_lab(heading)
         elif section == "answers" and label.endswith(".py"):
             heading["id"] = f"run-{label[:2]}"
+        else:
+            heading["id"] = f"{section}-{slug(label)}"
+
+    targets = {path: section}
+    for heading, text in headings:
+        targets[f"{path}#{github_slug(text)}"] = heading["id"]
 
     if section == "start":
         doc.h1.insert_after(fragment(
-            '<div class="feature"><a href="#research">Research questions</a>'
-            '<a href="#figures">Four experiments</a><a href="#core">Start the course</a>'
+            '<div class="feature"><a href="#syllabus">Syllabi and starting points</a>'
+            '<a href="#research">Research questions</a>'
+            '<a href="#figures">Four experiments</a><a href="#core">Core lessons</a>'
             '<a href="#labs">Run a lab</a>'
             '<a href="#library">Resource library</a></div>'
         ))
@@ -122,11 +140,37 @@ def chapter(section, name, path, answers, library):
             fragment(f'<div class="labindex">{index}</div>')
         )
     for table in doc.find_all("table"):
+        if section == "syllabus":
+            table["class"] = "weeks" if table.th.get_text() == "Week" else "routes"
+            for row in table.select("tbody tr"):
+                for cell, title in zip(row.find_all("td"), table.thead.find_all("th")):
+                    cell["data-label"] = title.get_text()
         table.wrap(doc.new_tag("div", attrs={"class": "tablebox", "tabindex": "0"}))
 
     nav = '<div class="navpart">' + "".join(links) + "</div>"
-    back = '<p class="return"><a href="#contents">Contents ↑</a></p>'
-    return nav, f"<article>{doc}{back}</article>"
+    return nav, doc, targets, source_links
+
+
+def render_chapters(answers, library):
+    # Resolve relative Markdown links only after all destination IDs are known.
+    chapters = [chapter(*item, answers, library) for item in CHAPTERS]
+    targets = {key: value for _, _, lookup, _ in chapters for key, value in lookup.items()}
+    articles = []
+    for (_, _, path), (_, doc, _, source_links) in zip(CHAPTERS, chapters, strict=True):
+        for link in source_links:
+            href = link["href"]
+            url = urlsplit(href)
+            if url.scheme or url.netloc:
+                continue
+            target = str(Path(path).parent / url.path) if url.path else path
+            if url.fragment:
+                target += "#" + url.fragment
+            if target not in targets:
+                raise ValueError(f"Unresolved link {href} in {path}")
+            link["href"] = "#" + targets[target]
+        back = '<p class="return"><a href="#contents">Contents ↑</a></p>'
+        articles.append(f"<article>{doc}{back}</article>")
+    return [part[0] for part in chapters], articles
 
 
 def build():
@@ -136,7 +180,7 @@ def build():
     if len(answers) != len(pairs):
         raise ValueError("Duplicate answer keys")
     library, outputs = build_library(ROOT, CHAPTERS)
-    nav, articles = zip(*(chapter(*item, answers, library) for item in CHAPTERS))
+    nav, articles = render_chapters(answers, library)
     if answers:
         raise ValueError(f"Unused answers: {list(answers)}")
     html = f"""<!doctype html>

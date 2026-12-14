@@ -6,7 +6,7 @@
 
 This is a proposed research and teaching programme for independent study or a cohort. The schedule assumes no university mathematics, programming, neuroscience or formal linguistics. It is paced for a part-time learner. The courses linked throughout supply selected public lessons. The exercises, synthetic examples, pacing, thresholds and assessment system here are original course design choices.
 
-**Start today.** Take the placement check below. If you need the bridge, start at P01. Otherwise start W01. Read the worked lesson before the first code session. The combined reader contains the full text, answer checks and reference results. Open the labs folder in the repository to run the examples.
+**Start today.** Choose a [starting point by background](README.md#starting-points) or take the placement check below. If you need the bridge, [match your missed questions to a lesson](README.md#maths-placement). Otherwise begin at W01. If you have prior experience, check the [requirements for later entry](README.md#later-entry). Read the worked lesson before your first code session.
 
 ## A route through the course
 
@@ -21,7 +21,7 @@ This is a proposed research and teaching programme for independent study or a co
 
 The standard route has 108 teaching weeks, about 1,284–1,560 hours of work plus 48–64 hours if taking the bridge. Schedule three 12-week terms per year. Place at least two weeks of catch-up and assessment between terms. Divide remaining weeks between rest, peer review and resits. At six hours a week divide each teaching week into two or three calendar weeks. Budget more time when the school material is unfamiliar. Experience can shorten the path by demonstration. It takes longer to become an independent expert in all four tracks.
 
-**Where to read.** The research programme is the destination. A beginner can read its opening question and evidence table, then return to the equations after W36. The weekly syllabus contains all compulsory lessons. The studio guide and capstone take over after W84. The practical guide contains the lab instructions, worked examples, replication briefs and reusable forms. The answer book contains the checkpoints and captured run outputs.
+**Where to read.** The research programme is the destination. A beginner can read its opening question and evidence table, then return to the equations after W36. The [weekly tables](README.md#later-entry) link to each lesson and lab. The studio guide and capstone take over after W84. The practical guide contains the lab instructions, worked examples, replication briefs and reusable forms. The answer book contains the checkpoints and captured run outputs.
 
 ## Placement without credentials
 
@@ -38,7 +38,7 @@ On paper, without a calculator on the first pass, do ten short tasks.
 9. Solve x+y=5 and x−y=3.
 10. Give the coordinates of a quarter turn anticlockwise from (1,0).
 
-**Scoring.** The key is in the answer book. Begin at W01 with at least 8 correct including questions 2–5 and 8. Patch individual gaps before W13. If you miss more, follow P01–P08, beginning at the earliest gap. Require 8/10 on P08. If whole numbers are uncomfortable, complete [OpenStax · 1.1 Introduction to Whole Numbers](https://openstax.org/books/elementary-algebra-2e/pages/1-1-introduction-to-whole-numbers) and draw integer number lines before P01. Read one lesson twice if mathematical English is new. No calculus, code or symbolic logic is assumed at placement.
+**Scoring.** Check your answers against the [placement key](answer-book.md#placement-key). Begin at W01 with at least 8 correct including questions 2–5 and 8. Patch individual gaps before W13. If either condition is unmet, [start at your earliest gap](README.md#maths-placement) and continue through P08. On P08, score at least 8/10 including rates and equations. If whole numbers are uncomfortable, complete [OpenStax · 1.1 Introduction to Whole Numbers](https://openstax.org/books/elementary-algebra-2e/pages/1-1-introduction-to-whole-numbers) and draw integer number lines before P01. Read one lesson twice if mathematical English is new. No calculus, code or symbolic logic is assumed at placement.
 
 ## How a week works
 
@@ -104,7 +104,7 @@ Each of Terms 1–7 has a portfolio worth 25 points, unaided derivation or reaso
 | W60 | A paper-to-equation check | Assumptions, units, version and error are visible |
 | W72 | A frozen-receiver or figure replay | Original scope, tolerance and observed deviations are reported |
 | W84 | Studio proposal with matched baseline | A reviewer can name the exact observation that would reject it |
-| W108 | Original bounded finding | Clean replay, limitations and an independently inspectable result |
+| C108 | Original bounded finding | Clean replay, limitations and an independently inspectable result |
 
 ## Map from mathematics to the research questions
 
