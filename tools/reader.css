@@ -1,0 +1,75 @@
+*{box-sizing:border-box}
+:root{--paper:#fcfbf7;--text:#192c2e;--soft:#486064;--teal:#006353;--line:#c9d8d3;--tint:#e9f2ec}
+html{scroll-padding:1.6rem}
+body{margin:0;background:var(--paper);color:var(--text);font:17px/1.67 "Iowan Old Style",Palatino,Georgia,serif}
+.cover{max-width:1360px;margin:auto;display:grid;grid-template-columns:275px minmax(0,1fr);gap:clamp(28px,5vw,86px);padding:0 4vw}
+nav,.feature,h2,h3,th,details,code,.labindex,.reading,.return{font-family:system-ui,-apple-system,sans-serif}
+nav{position:sticky;top:0;max-height:100vh;overflow-y:auto;padding:40px 20px 40px 0;border-right:1px solid var(--line);font-size:13px;line-height:1.42;scrollbar-width:thin}
+.book{font:600 22px/1.2 Georgia,serif;letter-spacing:-.025em;color:var(--teal);margin-bottom:30px}
+a{color:var(--teal);text-decoration-thickness:1px;text-underline-offset:3px}
+a:hover{text-decoration-thickness:2px}
+nav a{display:block;color:var(--soft);padding:4px 0;text-decoration:none}
+nav a:hover{color:var(--teal);text-decoration:underline}
+nav .mainlink{font-weight:650;color:var(--text);font-size:14px}
+.navpart{margin:0 0 14px}
+main{min-width:0;max-width:865px;padding:50px 0 120px}
+article{margin:0 auto 88px}
+h1,h2,h3{line-height:1.24;text-wrap:balance;scroll-margin-top:1rem}
+h1{margin:.1em 0 .45em;font-size:clamp(2.1rem,4.8vw,4rem);letter-spacing:-.04em;font-weight:500}
+h2{font-weight:620;font-size:clamp(1.3rem,2.2vw,1.8rem);letter-spacing:-.03em;margin:2em 0 .7em}
+h3{font-size:1.12rem;margin:1.8em 0 .66em;letter-spacing:-.018em}
+.article-title,.eq{font-size:1.2em}
+.feature,.labindex{display:flex;flex-wrap:wrap;gap:8px 22px;font-size:14px;padding:12px 0 20px;border-bottom:1px solid var(--line)}
+.feature+h2{margin-top:1.4em}
+p{margin:.7em 0 .92em}
+li{margin:.35em 0}
+ol,ul{padding-left:1.45em}
+strong{font-weight:650}
+.tablebox{overflow-x:auto;margin:1.3rem 0 2rem}
+table{width:100%;border-collapse:collapse;text-align:left;font-size:.92em;line-height:1.45}
+th,td{padding:11px 13px;min-width:125px;border-bottom:1px solid var(--line);vertical-align:top;overflow-wrap:break-word}
+th{font-size:.85em;color:var(--teal);background:var(--tint)}
+td:first-child{font-weight:600}
+.reading{font-size:.86em;line-height:1.65;color:var(--soft)}
+.reading strong{margin-right:6px}
+.lesson{padding-top:1.7rem;border-top:1px solid var(--line);margin-top:1.55rem}
+.code{font-size:.8em;font-weight:650;color:var(--teal);display:inline-block;margin-right:9px;font-variant-numeric:tabular-nums}
+.key{font-size:.87em;color:var(--soft);margin-bottom:1.2rem}
+.key summary{cursor:pointer;color:var(--teal);font-weight:580}
+.key[open]{padding:12px 16px;background:var(--tint);border-left:3px solid var(--teal)}
+.key p{margin-bottom:0}
+pre{max-width:100%;padding:15px 17px;background:var(--tint);overflow:auto;line-height:1.45;font-size:14px;tab-size:4}
+code{font-family:ui-monospace,Menlo,monospace}
+.return{font-size:.88em;margin-top:2em}
+:target{scroll-margin-top:1rem}
+:focus-visible{outline:3px solid var(--teal);outline-offset:3px}
+@media(max-width:880px){.cover{display:block;padding:0 5vw}nav{position:static;padding:16px 0;border-right:0;border-bottom:1px solid var(--line);overflow:visible;max-height:none;display:flex;flex-wrap:wrap;gap:4px 18px}.book{width:100%;margin-bottom:6px}.navpart{margin:0}.navpart>a:not(.mainlink){display:none}nav .mainlink{font-size:13px;text-decoration:underline}main{padding-top:28px}body{font-size:16px}th,td{padding:9px 8px}.key{font-size:.9em}article{margin-bottom:58px}}
+@media print{.cover{display:block;padding:0}nav,.return,.feature,.key,.labindex{display:none}main{padding:0;max-width:none}article{break-before:page;margin:0}article:first-child{break-before:auto}body{font-size:10.5pt;background:white;color:#111}h1,h2,h3{break-after:avoid}h1{font-size:30pt}h2{font-size:17pt}tr,pre{break-inside:avoid}pre{white-space:pre-wrap;overflow-wrap:anywhere}.tablebox{overflow:visible}th,td{min-width:auto;padding:5pt;overflow-wrap:anywhere}table{font-size:9pt}a{color:#144b43}}
+
+/* Controls shared by the four interactive figures. */
+figure{
+  --font-size-base:16px;--foreground:var(--text);--background:var(--paper);
+  --muted-foreground:var(--soft);--border:var(--line);--viz-series-1:var(--teal);
+  --viz-series-2:#a64322;margin:1.25rem 0;padding:1.25rem 0;
+  border-block:1px solid var(--line);font:15px/1.5 system-ui,sans-serif;
+  accent-color:var(--teal)
+}
+figure h3{margin:0 0 .5rem;font-size:1rem}
+figure .text-small,figure svg text{font-size:13px}
+figure .text-muted{color:var(--soft)}
+figure .tabular-nums{font-variant-numeric:tabular-nums}
+figure button,figure select{background:var(--paper);color:var(--text);font:inherit;
+  border:1px solid var(--soft);padding:.55rem .7rem;border-radius:.4rem;cursor:pointer}
+figure .btn:hover{background:var(--tint)}
+figure .btn{min-width:68px;min-height:44px}
+figure .form-label,figure .spin-result{font-weight:600}
+figure .form-select,figure .form-range{display:block;width:100%;margin:.5rem 0}
+figure .form-range{cursor:pointer;height:26px}
+figure .sr-only{position:absolute;overflow:hidden;clip-path:inset(50%);width:1px;height:1px}
+@media(max-width:520px){
+  #signified-spaces .pair,#memory-overlaps .panels{grid-template-columns:minmax(0,1fr)}
+  #signified-spaces .space{height:200px}
+  figure .form-select{font-size:14px;padding:.45rem .3rem}
+  #memory-spin-triangle .spin-links text{font-size:11px}
+}
+@media print{figure{break-inside:avoid}}

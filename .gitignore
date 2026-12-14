@@ -1,0 +1,24 @@
+# Local environments and caches
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.pytest_cache/
+.DS_Store
+.env
+.env.*
+
+# Downloaded datasets, unpublished work and local runs
+*.zip
+*.tar.gz
+data/
+datasets/
+private/
+_private/
+runs/
+scratch/
+checkpoints/
+*.npy
+*.npz
+*.safetensors

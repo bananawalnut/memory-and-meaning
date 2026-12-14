@@ -1,0 +1,175 @@
+"""Build the offline edition from the repository's Markdown, figures and labs."""
+import argparse
+import re
+from html import escape
+from pathlib import Path
+
+import markdown
+from bs4 import BeautifulSoup, Comment
+
+ROOT = Path(__file__).resolve().parents[1]
+OUTPUT = ROOT / "reader/index.html"
+CHAPTERS = [
+    ("start", "Start here", "course/start-here.md"),
+    ("research", "Research programme", "research/programme.md"),
+    ("figures", "Four experiments", "course/illustrations.md"),
+    ("core", "Weekly syllabus", "course/common-core.md"),
+    ("studios", "Studios & capstone", "course/studios-and-capstone.md"),
+    ("labs", "Practical guide", "course/practical-guide.md"),
+    ("answers", "Answer book", "course/answer-book.md"),
+]
+
+
+def read(path):
+    return (ROOT / path).read_text(encoding="utf-8")
+
+
+def fragment(html):
+    return BeautifulSoup(html, "html.parser")
+
+
+def add_lesson(heading, answers):
+    label = heading.get_text()
+    code, title = label.split(" · ", 1)
+    answer = answers.pop(label)
+    heading["id"] = f"week-{code}"
+    heading["class"] = "lesson"
+    heading.clear()
+    heading.append(fragment(f'<span class="code">{code}</span> {escape(title)}'))
+    study = heading.find_next_sibling()
+    if study.name != "p" or not study.get_text().startswith("Study"):
+        raise ValueError(f"Expected reading list after {code}")
+    study["class"] = "reading"
+    task = study.find_next_sibling()
+    if task.name != "p":
+        raise ValueError(f"Expected exercise after {code}")
+    task.insert_after(fragment(
+        '<details class="key"><summary>Check your work</summary>'
+        f'<p>{escape(answer)}</p></details>'
+    ))
+
+
+def add_lab(heading):
+    number = heading.get_text()[4:6]
+    heading["id"] = f"lab-{number}"
+    script, = (ROOT / "labs").glob(f"{number}_*.py")
+    label = script.name
+    code = read(script)
+    if number == "00":
+        label += " and pilot.tsv"
+        code += "\n\n" + read("labs/pilot.tsv")
+    next_heading = heading.find_next_sibling(["h2", "h3"])
+    next_heading.insert_before(fragment(
+        f'<details class="key source"><summary>Inspect {escape(label)}</summary>'
+        f'<pre><code>{escape(code)}</code></pre></details>'
+    ))
+
+
+def add_figures(doc):
+    for comment in doc.find_all(string=lambda s: isinstance(s, Comment)):
+        match = re.fullmatch(r"figure: ([a-z-]+)", comment.strip())
+        if match:
+            source = read(f"figures/{match[1]}.html")
+            comment.replace_with(fragment(f"<figure>{source}</figure>"))
+
+
+def chapter(section, name, path, answers):
+    doc = fragment(markdown.markdown(
+        read(path), extensions=["tables", "fenced_code", "sane_lists"]
+    ))
+    doc.h1["id"] = section
+    links = [f'<a class="mainlink" href="#{section}">{escape(name)}</a>']
+    for heading in doc.find_all("h2"):
+        text = heading.get_text()
+        slug = re.sub(r"[^a-z0-9]+", "-", text.lower()).strip("-")
+        heading["id"] = f"{section}-{slug}"
+        if section not in ("start", "answers"):
+            if section == "core" and text.startswith("Term"):
+                text = text.split(" · ")[-1]
+            links.append(f'<a href="#{heading["id"]}">{escape(text)}</a>')
+
+    for heading in doc.find_all("h3"):
+        label = heading.get_text()
+        if section in ("core", "studios") and re.match(r"^[A-Z]\d+ · ", label):
+            add_lesson(heading, answers)
+        elif section == "labs" and label.startswith("Lab "):
+            add_lab(heading)
+        elif section == "answers" and label.endswith(".py"):
+            heading["id"] = f"run-{label[:2]}"
+
+    if section == "start":
+        doc.h1.insert_after(fragment(
+            '<div class="feature"><a href="#research">Research questions</a>'
+            '<a href="#figures">Four experiments</a><a href="#core">Start the course</a>'
+            '<a href="#labs">Run a lab</a></div>'
+        ))
+    if section == "figures":
+        add_figures(doc)
+    if section == "labs":
+        index = "".join(f'<a href="#{h["id"]}">{h["id"][4:]}</a>'
+                        for h in doc.select('h3[id^="lab-"]'))
+        doc.find("h2", string="Lab sequence").insert_after(
+            fragment(f'<div class="labindex">{index}</div>')
+        )
+    for table in doc.find_all("table"):
+        table.wrap(doc.new_tag("div", attrs={"class": "tablebox", "tabindex": "0"}))
+
+    nav = '<div class="navpart">' + "".join(links) + "</div>"
+    back = '<p class="return"><a href="#contents">Contents ↑</a></p>'
+    return nav, f"<article>{doc}{back}</article>"
+
+
+def build():
+    pairs = re.findall(r"^\*\*([A-Z]\d+ · .+?)\*\*  (.+)$",
+                       read("course/answer-book.md"), re.MULTILINE)
+    answers = dict(pairs)
+    if len(answers) != len(pairs):
+        raise ValueError("Duplicate answer keys")
+    nav, articles = zip(*(chapter(*item, answers) for item in CHAPTERS))
+    if answers:
+        raise ValueError(f"Unused answers: {list(answers)}")
+    html = f"""<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Memory and Meaning · Research programme &amp; course</title>
+<style>{read("tools/reader.css")}</style>
+</head>
+<body>
+<div class="cover">
+<nav id="contents" aria-label="Contents">
+<div class="book">Memory &amp; Meaning</div>
+{"".join(nav)}
+</nav>
+<main>{"".join(articles)}</main>
+</div>
+</body>
+</html>
+"""
+    doc = fragment(html)
+    ids = [el["id"] for el in doc.select("[id]")]
+    if len(ids) != len(set(ids)):
+        raise ValueError("Duplicate element IDs")
+    for link in doc.select('a[href^="#"]'):
+        if link["href"][1:] not in ids:
+            raise ValueError(f'Broken internal link {link["href"]}')
+    for selector, count in [("h3.lesson", 152), ("details.source", 13), ("figure", 4)]:
+        if len(doc.select(selector)) != count:
+            raise ValueError(f"Expected {count} elements matching {selector}")
+    return html
+
+
+if __name__ == "__main__":
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument("--check", action="store_true", help="Verify the checked-in edition")
+    args = parser.parse_args()
+    result = build()
+    if args.check:
+        if not OUTPUT.exists() or read(OUTPUT) != result:
+            raise SystemExit("Reader is out of date. Run tools/build_reader.py.")
+        print("Reader is current.")
+    else:
+        OUTPUT.parent.mkdir(exist_ok=True)
+        OUTPUT.write_text(result, encoding="utf-8", newline="\n")
+        print("Built reader/index.html")

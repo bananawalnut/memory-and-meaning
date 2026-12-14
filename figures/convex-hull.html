@@ -1,0 +1,111 @@
+<div id="pin-hull" role="group" aria-label="Convex hull of six movable points">
+  <style>
+    #pin-hull .board { position: relative; height: clamp(222px, 42vw, 310px); }
+    #pin-hull .shape { display: block; width: 100%; height: 100%; color: var(--viz-series-1); pointer-events: none; }
+    #pin-hull .pin {
+      position: absolute; transform: translate(-50%, -50%);
+      display: grid; place-items: center; width: 44px; height: 44px;
+      border: none; padding: 0; background: transparent; border-radius: 50%;
+      color: var(--viz-series-1); touch-action: none; cursor: grab;
+    }
+    #pin-hull .pin:active { cursor: grabbing; }
+    #pin-hull .pin::before {
+      content: ""; width: 13px; height: 13px; border-radius: 50%;
+      background: currentColor; box-shadow: 0 0 0 2px var(--background);
+    }
+    #pin-hull .ring::before {
+      width: 18px; height: 18px; box-sizing: border-box;
+      border: 3px solid var(--foreground); background: var(--background);
+    }
+    #pin-hull .pin:is(:hover,:focus-visible,:active)::before {
+      box-shadow: 0 0 0 6px color-mix(in srgb, currentColor 19%, transparent);
+    }
+  </style>
+  <div class="board">
+    <svg class="shape" role="img" aria-label="The shaded region includes the boundary and everything inside it.">
+      <polygon fill="currentColor" fill-opacity=".14" stroke="currentColor" stroke-width="2.5" stroke-linejoin="round"></polygon>
+    </svg>
+  </div>
+  <div aria-live="polite" class="text-muted text-small tabular-nums" data-status></div>
+  <script>
+  (() => {
+    const root = document.getElementById('pin-hull');
+    const board = root.querySelector('.board');
+    const shape = root.querySelector('polygon');
+    const status = root.querySelector('[data-status]');
+    const initial = [[.035,.53],[.27,.045],[.71,.15],[.94,.68],[.42,.97],[.51,.51]];
+    const ring = initial.length - 1;
+    const points = initial.map(pair => pair.slice());
+    function turn(a, b, c) {
+      return (b[0]-a[0])*(c[1]-a[1]) - (b[1]-a[1])*(c[0]-a[0]);
+    }
+    function chain(sorted) {
+      const side = [];
+      for (const p of sorted) {
+        while (side.length >= 2 && turn(side.at(-2), side.at(-1), p) <= 0) side.pop();
+        side.push(p);
+      }
+      return side.slice(0,-1);
+    }
+    function corners() {
+      const sorted = points.slice().sort((a,b) => a[0]-b[0] || a[1]-b[1]);
+      return chain(sorted).concat(chain(sorted.reverse()));
+    }
+    function position([x,y]) {
+      return [22 + x*(board.clientWidth-44), 22 + y*(board.clientHeight-44)];
+    }
+    function draw() {
+      const hull = corners();
+      shape.setAttribute('points', hull.map(p => position(p).join(',')).join(' '));
+      points.forEach((p,i) => {
+        const [x,y] = position(p);
+        pins[i].style.left = x+'px';
+        pins[i].style.top = y+'px';
+      });
+      const message = hull.length + ' corners · Hollow point ' +
+        (hull.includes(points[ring]) ? 'forms a corner' : 'adds no corner');
+      if (status.textContent !== message) status.textContent = message;
+    }
+    function move(i,x,y) {
+      const clamp = v => Math.max(0, Math.min(1, v));
+      const next = [clamp((x-22)/(board.clientWidth-44)), clamp((y-22)/(board.clientHeight-44))];
+      const [nx,ny] = position(next);
+      const near = points.some((p,j) => {
+        const [px,py] = position(p);
+        return i!==j && Math.hypot(nx-px,ny-py) < 44;
+      });
+      if (near) return;
+      points[i] = next;
+      draw();
+    }
+    const pins = points.map((p,i) => {
+      const pin = document.createElement('button');
+      pin.type = 'button';
+      pin.className = 'pin cursor-interaction' + (i === ring ? ' ring' : '');
+      pin.setAttribute('aria-label', (i === ring ? 'Hollow point' : 'Point '+(i+1)) + '. Drag or move with arrow keys.');
+      let drag;
+      pin.addEventListener('pointerdown', event => {
+        if (event.button !== 0) return;
+        const [x,y] = position(points[i]);
+        drag = {id:event.pointerId, dx:x-event.clientX, dy:y-event.clientY};
+        pin.setPointerCapture(event.pointerId);
+      });
+      pin.addEventListener('pointermove', event => {
+        if (drag?.id === event.pointerId) move(i,event.clientX+drag.dx,event.clientY+drag.dy);
+      });
+      pin.addEventListener('lostpointercapture', () => { drag = null; });
+      pin.addEventListener('keydown', event => {
+        const delta = {ArrowLeft:[-1,0],ArrowRight:[1,0],ArrowUp:[0,-1],ArrowDown:[0,1]}[event.key];
+        if (!delta) return;
+        event.preventDefault();
+        const [x,y] = position(points[i]);
+        move(i,x+delta[0]*6,y+delta[1]*6);
+      });
+      board.append(pin);
+      return pin;
+    });
+    draw();
+    new ResizeObserver(draw).observe(board);
+  })();
+  </script>
+</div>

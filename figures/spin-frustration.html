@@ -1,0 +1,91 @@
+<div id="memory-spin-triangle" role="group" aria-label="Three binary Hopfield neurons with connections computed from one or three patterns">
+  <style>
+    #memory-spin-triangle .spin-options { display:flex; justify-content:center; }
+    #memory-spin-triangle .spin-plane { position:relative; height:214px; }
+    #memory-spin-triangle .spin-links { display:block; width:100%; height:100%; }
+    #memory-spin-triangle .spin-links line { stroke:var(--viz-series-1); stroke-width:2.5; }
+    #memory-spin-triangle .spin-links line.missed { stroke:var(--viz-series-2); stroke-dasharray:5 4; }
+    #memory-spin-triangle .spin-links text { text-anchor:middle; dominant-baseline:central; fill:var(--foreground); }
+    #memory-spin-triangle .spin-anchor { position:absolute; transform:translate(-50%,-50%); }
+    #memory-spin-triangle .spin-result { text-align:center; }
+  </style>
+  <div class="spin-options">
+    <label class="form-check form-switch">
+      <input class="form-check-input" type="checkbox" checked>
+      <span class="form-check-label">Use all three patterns</span>
+    </label>
+  </div>
+  <div class="spin-plane">
+    <svg class="spin-links" role="img" aria-label="Each edge gives the preferred relation between the two spins. Dashed edges violate that preference.">
+      <line></line><line></line><line></line>
+      <text></text><text></text><text></text>
+    </svg>
+    <div class="spin-anchor"><button type="button" class="btn"></button></div>
+    <div class="spin-anchor"><button type="button" class="btn"></button></div>
+    <div class="spin-anchor"><button type="button" class="btn"></button></div>
+  </div>
+  <div class="spin-result tabular-nums" aria-live="polite"></div>
+  <script>
+    (() => {
+      const root = document.getElementById('memory-spin-triangle');
+      const toggle = root.querySelector('input');
+      const plane = root.querySelector('.spin-plane');
+      const anchors = root.querySelectorAll('.spin-anchor');
+      const buttons = root.querySelectorAll('button');
+      const lines = root.querySelectorAll('line');
+      const labels = root.querySelectorAll('text');
+      const result = root.querySelector('.spin-result');
+      const patterns = [[-1,1,1],[1,-1,1],[1,1,-1]];
+      const edges = [[0,1],[0,2],[1,2]];
+      const spins = patterns[0].slice();
+      function layout() {
+        const mid = plane.clientWidth/2;
+        const span = Math.min(157,mid-44);
+        const positions = [[mid,35],[mid-span,158],[mid+span,158]];
+        positions.forEach(([x,y],i) => {
+          anchors[i].style.left = x+'px';
+          anchors[i].style.top = y+'px';
+        });
+        edges.forEach(([i,j],e) => {
+          const [x,y] = positions[i], [u,v] = positions[j];
+          const line = lines[e];
+          line.setAttribute('x1',x);
+          line.setAttribute('y1',y);
+          line.setAttribute('x2',u);
+          line.setAttribute('y2',v);
+          labels[e].setAttribute('x',(x+u)/2 + [-46,46,0][e]);
+          labels[e].setAttribute('y',e === 2 ? 190 : 76);
+        });
+      }
+      function draw() {
+        const selected = toggle.checked ? patterns : patterns.slice(0,1);
+        const names = ['A','B','C'];
+        buttons.forEach((button,i) => {
+          button.textContent = names[i] + (spins[i] === 1 ? '  +1' : '  −1');
+          button.setAttribute('aria-label','Flip spin '+names[i]+', currently '+spins[i]);
+        });
+        let satisfied = 0;
+        let energyThirds = 0;
+        edges.forEach(([i,j],e) => {
+          const coupling = selected.reduce((sum,p) => sum + p[i]*p[j],0);
+          const alignment = coupling*spins[i]*spins[j];
+          const met = alignment > 0;
+          if (met) satisfied++;
+          energyThirds -= alignment;
+          lines[e].classList.toggle('missed',!met);
+          labels[e].textContent = (coupling>0 ? 'Same' : 'Opposite') + (met ? ' ✓' : ' ×');
+        });
+        const energy = {'-3':'−1','-1':'−⅓','1':'⅓','3':'1'}[energyThirds];
+        result.textContent = satisfied + ' of 3 preferences met  ·  Energy ' + energy;
+      }
+      buttons.forEach((button,i) => button.addEventListener('click', () => {
+        spins[i] *= -1;
+        draw();
+      }));
+      toggle.addEventListener('change', draw);
+      draw();
+      layout();
+      new ResizeObserver(layout).observe(plane);
+    })();
+  </script>
+</div>

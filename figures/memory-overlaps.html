@@ -1,0 +1,96 @@
+<div id="memory-overlaps" role="group" aria-label="Three memory weights and their overlap pattern">
+  <style>
+    #memory-overlaps .panels { display:grid; grid-template-columns: 1fr 1fr; gap: calc(var(--font-size-base) * .5); text-align:center; }
+    #memory-overlaps .diagram { display:block; width:100%; height:clamp(140px,36vw,235px); color:var(--viz-series-1); overflow:visible; }
+    #memory-overlaps .diagram text { fill:var(--foreground); text-anchor:middle; dominant-baseline:middle; }
+    #memory-overlaps .axes { stroke:var(--muted-foreground); stroke-opacity:.5; stroke-width:1; fill:none; }
+    #memory-overlaps .patch { fill:currentColor; fill-opacity:.27; stroke:currentColor; stroke-width:1.6; stroke-linejoin:round; }
+    #memory-overlaps .controls { margin-top:calc(var(--font-size-base)*.75); }
+    #memory-overlaps .readout { display:flex; align-items:baseline; flex-wrap:wrap; justify-content:space-between; gap:calc(var(--font-size-base)*.35); }
+    #memory-overlaps .panels h3 { margin-bottom:calc(var(--font-size-base)*.25); }
+  </style>
+  <div class="panels">
+    <div>
+      <h3>Memory mixtures</h3>
+      <svg class="diagram" role="img" aria-label="The three corners represent pure memories A, B and C. Each shaded triangle shows where that memory reaches the cutoff.">
+        <polygon class="axes"></polygon>
+        <polygon class="patch"></polygon>
+        <polygon class="patch"></polygon>
+        <polygon class="patch"></polygon>
+        <text>A</text><text>B</text><text>C</text>
+      </svg>
+    </div>
+    <div>
+      <h3>Overlap pattern</h3>
+      <svg class="diagram" role="img" aria-label="An edge marks a pairwise overlap. The face fills when all three regions intersect.">
+        <polygon stroke="currentColor" stroke-width="2" fill="currentColor" stroke-linejoin="round"></polygon>
+        <circle r="5" fill="currentColor"></circle>
+        <circle r="5" fill="currentColor"></circle>
+        <circle r="5" fill="currentColor"></circle>
+        <text>A</text><text>B</text><text>C</text>
+      </svg>
+    </div>
+  </div>
+  <div class="controls">
+    <div class="readout">
+      <label class="form-label" for="memory-cutoff">Minimum weight <span class="tabular-nums" data-weight></span></label>
+      <span class="tabular-nums" data-counts aria-live="polite"></span>
+    </div>
+    <input id="memory-cutoff" class="form-range" type="range" min="20" max="70" step="1" value="45">
+  </div>
+  <script>
+    (() => {
+      const root = document.getElementById('memory-overlaps');
+      const [mixtures, nerve] = root.querySelectorAll('.diagram');
+      const patches = mixtures.querySelectorAll('.patch');
+      const outline = mixtures.querySelector('.axes');
+      const face = nerve.querySelector('polygon');
+      const nodes = nerve.querySelectorAll('circle');
+      const slider = root.querySelector('input');
+      const weight = root.querySelector('[data-weight]');
+      const counts = root.querySelector('[data-counts]');
+      const coordinates = points => points.map(p => p.join(',')).join(' ');
+      function vertices(svg) {
+        const w = svg.clientWidth, h = svg.clientHeight;
+        const side = Math.max(0, Math.min(w - 40, (h - 46) / Math.sqrt(.75)));
+        const height = side * Math.sqrt(.75);
+        const top = (h - height) / 2 + 2;
+        const corners = [[w/2,top],[(w-side)/2,top+height],[(w+side)/2,top+height]];
+        const offsets = [[0,-16],[-11,12],[11,12]];
+        svg.querySelectorAll('text').forEach((text,i) => {
+          text.setAttribute('x',corners[i][0]+offsets[i][0]);
+          text.setAttribute('y',corners[i][1]+offsets[i][1]);
+        });
+        return corners;
+      }
+      function draw() {
+        const cutoff = Number(slider.value);
+        const t = cutoff / 100;
+        const corners = vertices(mixtures);
+        outline.setAttribute('points',coordinates(corners));
+        patches.forEach((patch,i) => {
+          const [x,y] = corners[i];
+          const region = corners.map(([u,v]) => [x*t+u*(1-t), y*t+v*(1-t)]);
+          patch.setAttribute('points',coordinates(region));
+        });
+        const positions = vertices(nerve);
+        nodes.forEach((node,i) => {
+          node.setAttribute('cx',positions[i][0]);
+          node.setAttribute('cy',positions[i][1]);
+        });
+        const pairs = 2*cutoff <= 100;
+        const triple = 3*cutoff <= 100;
+        face.setAttribute('points',coordinates(positions));
+        face.setAttribute('stroke-opacity',pairs ? 1 : 0);
+        face.setAttribute('fill-opacity',triple ? .28 : 0);
+        weight.textContent = cutoff + '%';
+        slider.setAttribute('aria-valuetext',weight.textContent);
+        const next = !pairs ? '3 pieces · 0 holes' : triple ? '1 piece · 0 holes' : '1 piece · 1 hole';
+        if (next !== counts.textContent) counts.textContent = next;
+      }
+      slider.addEventListener('input', draw);
+      draw();
+      new ResizeObserver(draw).observe(mixtures);
+    })();
+  </script>
+</div>

@@ -1,0 +1,101 @@
+<div id="signified-spaces" role="group" aria-label="Two synthetic memory spaces with the same retrieval weights">
+  <style>
+    #signified-spaces .pair { display:grid; grid-template-columns:minmax(0,1fr) minmax(0,1fr); gap:calc(var(--font-size-base)*.5); margin:var(--font-size-base) 0 calc(var(--font-size-base)*.5); }
+    #signified-spaces h3 { text-align:center; }
+    #signified-spaces .space { width:100%; height:clamp(155px,36vw,238px); display:block; }
+    #signified-spaces .space text { text-anchor:middle; dominant-baseline:central; fill:var(--foreground); }
+    #signified-spaces .space .axis { stroke:var(--border); stroke-width:1; }
+    #signified-spaces .space .orbit { fill:none; stroke:var(--muted-foreground); stroke-opacity:.35; }
+    #signified-spaces .space .ray { stroke:var(--viz-series-1); stroke-width:2; }
+    #signified-spaces .space .cue { fill:var(--viz-series-1); }
+    #signified-spaces .space .memory { fill:var(--foreground); }
+    #signified-spaces .space .weight { fill:var(--muted-foreground); }
+  </style>
+  <label for="sentence-choice" class="form-label">Context for “bank”</label>
+  <select class="form-select" id="sentence-choice">
+    <option value="river">We watched the ducks from the bank.</option>
+    <option value="finance">We applied for a mortgage at the bank.</option>
+  </select>
+  <div class="pair">
+    <div><h3>System A</h3><svg class="space" role="img"></svg></div>
+    <div><h3>System B</h3><svg class="space" role="img"></svg></div>
+  </div>
+  <label class="form-label" for="rotate-memory">Rotation of B <span class="tabular-nums" data-angle></span></label>
+  <input id="rotate-memory" type="range" min="0" max="360" value="125" step="1" class="form-range">
+  <span class="sr-only" aria-live="polite" data-summary></span>
+  <script>
+  (() => {
+    const root = document.getElementById('signified-spaces');
+    const context = root.querySelector('select');
+    const rotation = root.querySelector('input');
+    const angleReadout = root.querySelector('[data-angle]');
+    const summary = root.querySelector('[data-summary]');
+    const memories = [['shore',-45],['water',45],['cash',135],['loan',225]];
+    function element(svg,tag,style) {
+      const el = document.createElementNS('http://www.w3.org/2000/svg',tag);
+      el.setAttribute('class',style);
+      svg.append(el);
+      return el;
+    }
+    function set(el,attrs) {
+      for (const [key,value] of Object.entries(attrs)) el.setAttribute(key,value);
+    }
+    function diagram(svg) {
+      const horizontal = element(svg,'line','axis');
+      const vertical = element(svg,'line','axis');
+      const orbit = element(svg,'circle','orbit');
+      const ray = element(svg,'line','ray');
+      const cue = element(svg,'polygon','cue');
+      const anchors = memories.map(([name]) => {
+        const dot = element(svg,'circle','memory');
+        const label = element(svg,'text','text-small');
+        const weight = element(svg,'text','weight text-small tabular-nums');
+        label.textContent = name;
+        return {dot,label,weight};
+      });
+      return (angle,query) => {
+        const cx = svg.clientWidth/2, cy = svg.clientHeight/2;
+        const radius = Math.max(20,Math.min(cx-58,cy-48));
+        const radians = degrees => degrees*Math.PI/180;
+        const vector = degrees => [Math.cos(radians(degrees)),Math.sin(radians(degrees))];
+        set(horizontal,{x1:cx-radius-6,x2:cx+radius+6,y1:cy,y2:cy});
+        set(vertical,{x1:cx,x2:cx,y1:cy-radius-6,y2:cy+radius+6});
+        set(orbit,{cx,cy,r:radius});
+        const [qx,qy] = vector(query+angle);
+        const x = cx+radius*qx, y = cy+radius*qy;
+        set(ray,{x1:cx,y1:cy,x2:x,y2:y});
+        set(cue,{points:[[x,y-5],[x+5,y],[x,y+5],[x-5,y]].map(p=>p.join(',')).join(' ')});
+        const vectors = memories.map(([,a])=>vector(a+angle));
+        const scores = vectors.map(([u,v])=>Math.exp(2.5*(u*qx+v*qy)));
+        const total = scores.reduce((sum,s)=>sum+s,0);
+        const weights = scores.map(s=>s/total);
+        const readings = anchors.map(({dot,label,weight},i) => {
+          const [u,v] = vectors[i];
+          set(dot,{cx:cx+radius*u,cy:cy+radius*v,r:3.5});
+          const tx = cx+(radius+32)*u, ty = cy+(radius+29)*v;
+          set(label,{x:tx,y:ty-7});
+          set(weight,{x:tx,y:ty+7});
+          weight.textContent = (100*weights[i]).toFixed(1)+'%';
+          return label.textContent+' '+weight.textContent;
+        });
+        svg.setAttribute('aria-label','Rotation '+angle+' degrees. Retrieval weights for bank, '+readings.join(', '));
+        return readings.join(', ');
+      };
+    }
+    const [first,second] = Array.from(root.querySelectorAll('.space'),diagram);
+    function draw() {
+      const angle = Number(rotation.value);
+      const query = context.value==='river' ? -12 : 196;
+      const readings = first(0,query);
+      second(angle,query);
+      angleReadout.textContent = angle+'°';
+      rotation.setAttribute('aria-valuetext',angle+' degrees');
+      if (summary.textContent!==readings) summary.textContent = readings;
+    }
+    context.addEventListener('change', draw);
+    rotation.addEventListener('input', draw);
+    draw();
+    new ResizeObserver(draw).observe(root.querySelector('.space'));
+  })();
+  </script>
+</div>

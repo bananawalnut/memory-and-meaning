@@ -1,0 +1,13 @@
+id	lemma	family	sense	text	action
+01	bank	picnic	river	We spread our blanket on the bank beside the reeds.	Step onto land
+02	bank	landing	river	The rower tied the canoe to the bank.	Step onto land
+03	bank	savings	finance	She deposited her wages at the bank.	Request a balance
+04	bank	mortgage	finance	They asked the bank to finance a flat.	Request a balance
+05	branch	orchard	tree	An apple hung from the lowest branch.	Pick fruit
+06	branch	nest	tree	The robin built a nest on a branch.	Look for leaves
+07	branch	hours	office	Our nearest branch closes at noon.	Check opening hours
+08	branch	service	office	The clerk transferred to a local branch.	Meet staff
+09	bat	pitch	sports	The hitter gripped the bat before the pitch.	Swing equipment
+10	bat	cricket	sports	She knocked the ball over the rope with her bat.	Swing equipment
+11	bat	cave	animal	The bat slept upside down in a cave.	Watch flight
+12	bat	dusk	animal	At dusk a bat swooped over the garden.	Watch flight
