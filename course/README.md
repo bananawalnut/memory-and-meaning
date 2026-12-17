@@ -208,10 +208,10 @@ Translate a representation between systems. Test what a recipient can do with th
 | W63 | [Attention by hand](common-core.md#w63--attention-by-hand) | Compute attention weights and repeat with a masked position. |
 | W64 | [Context and readout location](common-core.md#w64--context-and-readout-location) | Trace which context a causal model can use at the target word. |
 | W65 | [Extraction protocol](common-core.md#w65--extraction-protocol) | Specify a feature extraction protocol and test padding exclusion. |
-| W66 | [Similarity and invariance](common-core.md#w66--similarity-and-invariance) | Compare two distance matrices against a permutation baseline. [Lab 03](practical-guide.md#lab-03--geometry-versus-accurate-translation) |
+| W66 | [Similarity and invariance](common-core.md#w66--similarity-and-invariance) | Read Balestriero & LeCun’s Theorem 1 and compare two distance matrices against a permutation baseline. [Lab 03](practical-guide.md#lab-03--geometry-versus-accurate-translation) |
 | W67 | [Shared subspaces across brains](common-core.md#w67--shared-subspaces-across-brains) | Design a cross-person alignment with separate calibration data. |
 | W68 | [Relative representations](common-core.md#w68--relative-representations) | Rotate shared anchors and test what duplicate anchors conceal. [Lab 01](practical-guide.md#lab-01--a-concept-through-its-neighbours) |
-| W69 | [Frozen model transfer](common-core.md#w69--frozen-model-transfer) | Compare native, translated and shuffled states with a fixed readout. [Lab 10](practical-guide.md#lab-10--readout-and-intervention) |
+| W69 | [Frozen model transfer](common-core.md#w69--frozen-model-transfer) | Trace the JEPA captioner and compare native, translated and shuffled states with a fixed readout. [Lab 10](practical-guide.md#lab-10--readout-and-intervention) |
 | W70 | [Interventions and causal abstraction](common-core.md#w70--interventions-and-causal-abstraction) | Compare a targeted edit with an equally large orthogonal edit. [Lab 10](practical-guide.md#lab-10--readout-and-intervention) |
 | W71 | [Language in brains](common-core.md#w71--language-in-brains) | Align stimulus and recording times and reproduce or simulate a figure. |
 | **W72** | [Transfer assessment 6](common-core.md#w72--transfer-assessment-6) | Compare geometry, coordinate error, decisions and intervention effects. |

@@ -513,9 +513,9 @@ Specify revisions, feature dimension, layer, mask, pooling and eval mode. With a
 
 ### W66 · Similarity and invariance
 
-**Study**  [Kriegeskorte et al. · RSA](https://www.frontiersin.org/journals/systems-neuroscience/articles/10.3389/neuro.06.004.2008/full) methods · [Kornblith et al. · Similarity of neural representations](https://proceedings.mlr.press/v97/kornblith19a.html) linear CKA · Lab 03
+**Study**  [Kriegeskorte et al. · RSA](https://www.frontiersin.org/journals/systems-neuroscience/articles/10.3389/neuro.06.004.2008/full) methods · [Kornblith et al. · Similarity of neural representations](https://proceedings.mlr.press/v97/kornblith19a.html) linear CKA · Lab 03 · **Required reading.** [Balestriero & LeCun (2026) · Proving and Improving the Platonic Representation Hypothesis with JEPAs](https://arxiv.org/pdf/2610.39302v1), §2.1 and the limitations in §7
 
-Build one dissimilarity matrix per system. Compute upper-triangle correlation. Describe what rotation, scale and axis deletion do. Use joint row-column permutation to build a null.
+Identify the assumption in Theorem 1 that Proposition 1 proves in a special case. Which distances does the resulting map preserve? Build one dissimilarity matrix per system. Compute upper-triangle correlation. Describe what rotation, scale and axis deletion do. Use joint row-column permutation to build a null.
 
 ### W67 · Shared subspaces across brains
 
@@ -531,9 +531,9 @@ Express a point through cosines with shared anchors. Rotate query and anchors to
 
 ### W69 · Frozen model transfer
 
-**Study**  [Chen et al. · Feature transfer](https://papers.neurips.cc/paper_files/paper/2025/hash/4569a868e7aa891248832ec08445d071-Abstract-Conference.html) methods · Lab 10
+**Study**  [Chen et al. · Feature transfer](https://papers.neurips.cc/paper_files/paper/2025/hash/4569a868e7aa891248832ec08445d071-Abstract-Conference.html) methods · Lab 10 · **Required reading.** [Balestriero & LeCun (2026)](https://arxiv.org/pdf/2610.39302v1), §5.1 and the end of §2.2
 
-Fit the affine or linear bridge on training items. Route fresh states through a fixed target readout. Compare native, translated and shuffled outcomes. Report target norm drift.
+Trace one photograph through the captioner. Which component was fitted on image–caption pairs? Explain why the map between unequal dimensions needs separate analysis. Fit the affine or linear bridge on training items. Route fresh states through a fixed target readout. Compare native, translated and shuffled outcomes. Report target norm drift.
 
 ### W70 · Interventions and causal abstraction
 

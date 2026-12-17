@@ -2648,6 +2648,34 @@
       "genre": "Data",
       "name": "Nielsen & Christiansen · Study materials, data and code",
       "url": "https://osf.io/ymndq/"
+    },
+    {
+      "@id": "https://github.com/bananawalnut/memory-and-meaning#ref-0221",
+      "@type": "ScholarlyArticle",
+      "genre": "Paper",
+      "name": "Proving and Improving the Platonic Representation Hypothesis with JEPAs",
+      "url": "https://arxiv.org/abs/2610.39302",
+      "sameAs": [
+        "https://arxiv.org/pdf/2610.39302v1",
+        "https://arxiv.org/html/2610.39302v1",
+        "https://doi.org/10.48550/arXiv.2610.39302"
+      ],
+      "keywords": "Brain and model alignment",
+      "author": [
+        {
+          "@type": "Person",
+          "name": "Randall Balestriero"
+        },
+        {
+          "@type": "Person",
+          "name": "Yann LeCun"
+        }
+      ],
+      "datePublished": "2026",
+      "identifier": [
+        "arXiv:2610.39302",
+        "doi:10.48550/arXiv.2610.39302"
+      ]
     }
   ]
 }

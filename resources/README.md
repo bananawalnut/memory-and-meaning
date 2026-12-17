@@ -1,6 +1,6 @@
 # Resource library
 
-Browse **212 resources**, including **35 papers**, **1 thesis** and **62 lectures and class sessions**. Follow a title to its source or a week code back to the lesson. Further reading includes material beyond the assigned lessons.
+Browse **213 resources**, including **36 papers**, **1 thesis** and **62 lectures and class sessions**. Follow a title to its source or a week code back to the lesson. Further reading includes material beyond the assigned lessons.
 
 Dates refer to the listed edition, preprint or conference. Hosted material may require access through the publisher. Alternate links lead to the same work.
 
@@ -42,6 +42,7 @@ Dates refer to the listed edition, preprint or conference. Hosted material may r
 | [A neural manifold view of the brain](https://www.nature.com/articles/s41593-025-02031-z) | Matthew G. Perich et al. (2025) | [W74](../course/common-core.md#w74--smooth-manifolds-and-distances) |
 | [Transferring Linear Features Across Language Models With Model Stitching](https://papers.neurips.cc/paper_files/paper/2025/hash/4569a868e7aa891248832ec08445d071-Abstract-Conference.html) | Alan Chen et al. (2025) | [Evidence ledger](../research/programme.md#evidence-ledger), [Study 2](../research/programme.md#study-2--retrieval-trajectories-and-causal-tests), [W69](../course/common-core.md#w69--frozen-model-transfer), [W72](../course/common-core.md#w72--transfer-assessment-6), [B06](../course/studios-and-capstone.md#b06--functional-test) |
 | [Unsupervised alignment reveals structural commonalities and differences in neural representations of natural scenes across individuals and brain areas](https://pmc.ncbi.nlm.nih.gov/articles/PMC12059663/) | Ken Takeda et al. (2025) | [Evidence ledger](../research/programme.md#evidence-ledger), [W67](../course/common-core.md#w67--shared-subspaces-across-brains), [W77](../course/common-core.md#w77--matching-without-labels), [A09](../course/studios-and-capstone.md#a09--individual-differences), [C03](../course/studios-and-capstone.md#c03--relational-matching) |
+| [Proving and Improving the Platonic Representation Hypothesis with JEPAs](https://arxiv.org/abs/2610.39302) · [PDF](https://arxiv.org/pdf/2610.39302v1) · [HTML](https://arxiv.org/html/2610.39302v1) · [DOI](https://doi.org/10.48550/arXiv.2610.39302) | Randall Balestriero &amp; Yann LeCun (2026) | [Study 1](../research/programme.md#study-1--from-geometry-to-translation), [Study 2](../research/programme.md#study-2--retrieval-trajectories-and-causal-tests), [W66](../course/common-core.md#w66--similarity-and-invariance), [W69](../course/common-core.md#w69--frozen-model-transfer) |
 
 ### Language and lexical meaning
 

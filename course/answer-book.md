@@ -175,13 +175,13 @@ Use the key only after an unaided attempt. A qualitative answer gives a minimum 
 
 **W65 · Extraction protocol**  Mean (3,3). A padded mean (2,2) is wrong here. Record truncation and absent spans instead of silently using other positions.
 
-**W66 · Similarity and invariance**  Rigid alignment preserves Euclidean distances. Uniform positive scale preserves Pearson distance correlation. Nonuniform scaling need not. Reorder both axes with the same permutation.
+**W66 · Similarity and invariance**  Theorem 1 assumes all optimal embeddings agree up to an orthogonal map. Proposition 1 proves this for squared error with whitening and a gap after the last retained eigenvalue. Rigid alignment preserves Euclidean distances. Uniform positive scale preserves Pearson distance correlation. Nonuniform scaling need not. Reorder both axes with the same permutation.
 
 **W67 · Shared subspaces across brains**  A perfect high-dimensional training correlation may be spurious. Shared time on a separate calibration story is a supervision source and should be reported.
 
 **W68 · Relative representations**  (1,1) and (1,−1) have equal cosine to repeated (1,0) anchors. Duplicate landmarks cannot identify the sign of the second coordinate.
 
-**W69 · Frozen model transfer**  Correct paired fit restores the designed logit. The shuffle has nonzero error. A good probe on each system alone would not prove transfer.
+**W69 · Frozen model transfer**  The image encoder supplies features, a linear map fitted on pairs takes them into text coordinates, and a decoder trained on text produces a caption. A map with fewer output dimensions can erase distinctions between inputs. Correct paired fit restores the designed logit. The shuffle has nonzero error. A good probe on each system alone would not prove transfer.
 
 **W70 · Interventions and causal abstraction**  The matched target logit changes by 1 and approximately 0 respectively. An actual language model also needs on-distribution and unrelated-task controls.
 

@@ -69,6 +69,8 @@ These accounts can coexist. The controls change which explanation is economical 
 
 ## Study 1 · From geometry to translation
 
+**Required reading.** [Balestriero & LeCun (2026) · Proving and Improving the Platonic Representation Hypothesis with JEPAs](https://arxiv.org/pdf/2610.39302v1), §§2.1–2.3 and §7. Before fitting a map, record what counts as a positive pair for each encoder. Separate assumptions about the distribution of pairs from evidence that a single orthogonal map works on unseen examples.
+
 **Question.** Does matching the relational structure of activations transfer a contextual distinction to an unseen lemma? Start with deterministic synthetic rotations, scalings, dimension loss, random correspondence and a square with rotational symmetry. Then use the published WiC training split for development, or Study 0 for confirmation. Two feasible frozen encoders are [BERT base, uncased](https://huggingface.co/google-bert/bert-base-uncased) and [DistilBERT base, uncased](https://huggingface.co/distilbert/distilbert-base-uncased). They share training lineage, so successful transfer between them warrants an independent family as a follow-up.
 
 **Recipe.** Pin revisions, tokenizer, evaluation mode, layer and pooling. Save character spans and verify subword offsets on 20 examples. Average the target's subword states. Compare a context mean with the target excluded. Centre and choose dimensions using training rows alone. Begin with a preselected middle layer per model. For a sweep, select layer and rank on validation only. For a CPU pilot use 200 paired contexts and save a compact array. A 2,000 × 768 array in float32 needs about 6.1 MB per layer, excluding model and indexing overhead.
@@ -78,6 +80,8 @@ These accounts can coexist. The controls change which explanation is economical 
 **Decision.** Primary contrast is translated BA minus the best prespecified nuisance baseline selected on validation. Report the gain above a shuffled map as an additional required control. If geometry survives while transfer fails despite a reliable native readout, retain H1 only. If a native readout fails, diagnose label quality and signal availability before judging the map.
 
 ## Study 2 · Retrieval, trajectories and causal tests
+
+**Required reading.** [Balestriero & LeCun (2026)](https://arxiv.org/pdf/2610.39302v1), §§5.1–5.2. Compare the captioners with and without paired calibration. Identify what the decoder learned from text and what the map supplies. Predict how changing retrieval selectivity could affect recall while leaving the stored points fixed.
 
 **Design.** Generate 32-dimensional tied memories under orthogonal rotation, stretch, deletion of a signal direction and different dynamics on identical point sets. Pilot 8, 16 and 32 memories, noise standard deviations 0.05, 0.15 and 0.30 per coordinate on unit memories, β in {1, 4, 16}, and 12 updates. Use the identical query realisations across methods, keep new memory banks for test and plot per-bank effects. First reproduce the exact rotation identity. Compare different β with identical anchors as the geometry-only challenge. A matched clock is one update in each tied model.
 

@@ -248,47 +248,54 @@
           "@type": "ListItem",
           "position": 1,
           "item": {
-            "@id": "https://github.com/bananawalnut/memory-and-meaning#ref-0057"
+            "@id": "https://github.com/bananawalnut/memory-and-meaning#ref-0221"
           }
         },
         {
           "@type": "ListItem",
           "position": 2,
           "item": {
-            "@id": "https://github.com/bananawalnut/memory-and-meaning#ref-0056"
+            "@id": "https://github.com/bananawalnut/memory-and-meaning#ref-0057"
           }
         },
         {
           "@type": "ListItem",
           "position": 3,
           "item": {
-            "@id": "https://github.com/bananawalnut/memory-and-meaning#ref-0189"
+            "@id": "https://github.com/bananawalnut/memory-and-meaning#ref-0056"
           }
         },
         {
           "@type": "ListItem",
           "position": 4,
           "item": {
-            "@id": "https://github.com/bananawalnut/memory-and-meaning#ref-0008"
+            "@id": "https://github.com/bananawalnut/memory-and-meaning#ref-0189"
           }
         },
         {
           "@type": "ListItem",
           "position": 5,
           "item": {
-            "@id": "https://github.com/bananawalnut/memory-and-meaning#ref-0178"
+            "@id": "https://github.com/bananawalnut/memory-and-meaning#ref-0008"
           }
         },
         {
           "@type": "ListItem",
           "position": 6,
           "item": {
-            "@id": "https://github.com/bananawalnut/memory-and-meaning#ref-0170"
+            "@id": "https://github.com/bananawalnut/memory-and-meaning#ref-0178"
           }
         },
         {
           "@type": "ListItem",
           "position": 7,
+          "item": {
+            "@id": "https://github.com/bananawalnut/memory-and-meaning#ref-0170"
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 8,
           "item": {
             "@id": "https://github.com/bananawalnut/memory-and-meaning#ref-0180"
           }
@@ -305,19 +312,26 @@
           "@type": "ListItem",
           "position": 1,
           "item": {
-            "@id": "https://github.com/bananawalnut/memory-and-meaning#ref-0167"
+            "@id": "https://github.com/bananawalnut/memory-and-meaning#ref-0221"
           }
         },
         {
           "@type": "ListItem",
           "position": 2,
           "item": {
-            "@id": "https://github.com/bananawalnut/memory-and-meaning#ref-0179"
+            "@id": "https://github.com/bananawalnut/memory-and-meaning#ref-0167"
           }
         },
         {
           "@type": "ListItem",
           "position": 3,
+          "item": {
+            "@id": "https://github.com/bananawalnut/memory-and-meaning#ref-0179"
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 4,
           "item": {
             "@id": "https://github.com/bananawalnut/memory-and-meaning#ref-0009"
           }
@@ -2340,6 +2354,13 @@
           "item": {
             "@id": "https://github.com/bananawalnut/memory-and-meaning#ref-0180"
           }
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "item": {
+            "@id": "https://github.com/bananawalnut/memory-and-meaning#ref-0221"
+          }
         }
       ]
     },
@@ -2398,6 +2419,13 @@
           "position": 1,
           "item": {
             "@id": "https://github.com/bananawalnut/memory-and-meaning#ref-0167"
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "item": {
+            "@id": "https://github.com/bananawalnut/memory-and-meaning#ref-0221"
           }
         }
       ]
